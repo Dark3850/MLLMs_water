@@ -1,0 +1,9 @@
+# Lightweight repository utilities (not the LLaVA model dependencies).
+numpy>=1.23,<2
+matplotlib>=3.7,<4
+pandas>=1.5,<3
+Pillow>=9,<10
+protobuf>=3.20.3,<5
+requests>=2.31,<3
+seaborn>=0.12,<1
+wandb==0.17.9

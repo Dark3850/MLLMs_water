@@ -1,0 +1,23 @@
+# BAGEL's official Python 3.10 / CUDA 12.4 inference stack.
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.5.1+cu124
+torchvision==0.20.1+cu124
+flash-attn @ https://github.com/Dao-AILab/flash-attention/releases/download/v2.7.4.post1/flash_attn-2.7.4.post1%2Bcu12torch2.5cxx11abiFALSE-cp310-cp310-linux_x86_64.whl
+accelerate==1.7.0
+bitsandbytes>=0.45,<1
+einops==0.8.1
+huggingface-hub==0.29.1
+numpy==1.24.4
+opencv-python==4.7.0.72
+pillow>=10,<12
+safetensors==0.4.5
+sentencepiece==0.1.99
+transformers==4.49.0
+tqdm>=4.66,<5
+
+# Shared benchmark analysis and W&B monitoring.
+matplotlib==3.7.0
+pandas>=1.5,<3
+protobuf>=3.20.3,<5
+seaborn>=0.12,<1
+wandb==0.17.9

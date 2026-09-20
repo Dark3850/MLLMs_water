@@ -1,0 +1,27 @@
+# MammothModa2-Dev official inference stack; use a separate Python 3.11 env.
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0+cu124
+torchvision==0.21.0+cu124
+accelerate==1.7.0
+addict==2.4.0
+diffusers==0.35.1
+einops==0.8.1
+flash-attn @ https://github.com/Dao-AILab/flash-attention/releases/download/v2.7.4.post1/flash_attn-2.7.4.post1%2Bcu12torch2.6cxx11abiFALSE-cp311-cp311-linux_x86_64.whl
+loguru==0.7.3
+numpy==1.26.4
+pillow==11.2.1
+psutil==6.0.0
+qwen-vl-utils==0.0.14
+safetensors==0.5.3
+tiktoken==0.11.0
+torchdiffeq==0.2.5
+transformers==4.57.1
+setuptools>=80.9.0
+bitsandbytes>=0.46,<1
+
+# Benchmark analysis and W&B monitoring.
+matplotlib>=3.7,<4
+pandas>=1.5,<3
+protobuf>=3.20.3,<5
+seaborn>=0.12,<1
+wandb==0.17.9

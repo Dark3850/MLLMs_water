@@ -1,0 +1,9 @@
+# Official SenseNova package and its pinned Transformers inference stack.
+-e ./models/SenseNova-U1
+
+# Benchmark monitoring, evaluation, and plotting dependencies.
+matplotlib>=3.7,<4
+pandas>=1.5,<3
+protobuf>=3.20.3,<5
+seaborn>=0.12,<1
+wandb==0.17.9

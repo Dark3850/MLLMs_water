@@ -1,0 +1,7 @@
+# Initial public skeleton: keep the existing local content private.
+*
+!*/
+!/.gitignore
+!/README.md
+!/requirements*.txt
+!**/.gitkeep
