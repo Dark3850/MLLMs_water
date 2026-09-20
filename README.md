@@ -1,3 +1,8 @@
+# MLLM Project
+
+Placeholder for content.
+
+<!--
 # Ocean-image distortion benchmark
 
 Reproducibility package for the paper's distortion assessment and image-restoration experiments. This is a copy of the experiment materials; the working IBEX files were not moved or changed.
@@ -40,3 +45,4 @@ Model checkpoints (hundreds of GB in total), the approximately 2.2 GB image/refe
 Before public release, review the one retained free-text annotation note and add a project license; neither decision is made by this packaging step.
 
 The public copy replaces the original account-specific project paths with repository-relative paths and the few environment-specific interpreter examples with `python`. The annotation CSVs retain all ratings but replace the three annotator IDs with `1`–`3` and omit their timestamp column. `data/release_redactions.csv` and `data/annotation_privacy_audit.csv` record the file-hash changes; completion receipts and analysis provenance refer to the public-copy hashes. The saved JSONL predictions otherwise differ from the originals only by path substitutions. Input, reference, and restored-image hashes were not changed. Set your own model/data paths before new inference.
+-->
