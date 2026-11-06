@@ -1,0 +1,63 @@
+{
+  "prompt_id": "P2_structured_physical_rubric",
+  "task": "distortion_diagnosis",
+  "temperature": 0,
+  "system": "You are a scientific image-quality assessor for UAV shallow-water restoration. Return only valid JSON. Do not provide free-form commentary.",
+  "user": [
+    {
+      "type": "text",
+      "text": "Assess the image using the following physical rubric:\n\n1. Caustics: bright curved or net-like illumination patterns caused by wave focusing.\n2. Refraction: spatial displacement, bending, stretching, or wavy deformation of seabed structures.\n3. Sun glint: saturated or mirror-like surface reflections, usually very bright and locally overexposed.\n4. Turbidity: reduced visibility, haziness, low local contrast, or scattering-like veil.\n5. Light absorption: global color cast, darkening, loss of red/yellow components, or depth-related attenuation.\n6. None: use only if no meaningful water-induced distortion is visible.\n\nFor each distortion, assign severity: none, low, medium, or high. Also estimate spatial extent as a percentage of the image. Return only valid JSON."
+    },
+    {
+      "type": "image",
+      "image": "{{IMAGE_INPUT}}"
+    }
+  ],
+  "expected_output_schema": {
+    "image_id": "{{IMAGE_ID}}",
+    "distortion_assessment": [
+      {
+        "type": "caustics",
+        "present": true,
+        "severity": "none|low|medium|high",
+        "confidence": 0.0,
+        "spatial_extent_percent": 0,
+        "evidence": "short cue"
+      },
+      {
+        "type": "refraction",
+        "present": true,
+        "severity": "none|low|medium|high",
+        "confidence": 0.0,
+        "spatial_extent_percent": 0,
+        "evidence": "short cue"
+      },
+      {
+        "type": "sun_glint",
+        "present": true,
+        "severity": "none|low|medium|high",
+        "confidence": 0.0,
+        "spatial_extent_percent": 0,
+        "evidence": "short cue"
+      },
+      {
+        "type": "turbidity",
+        "present": true,
+        "severity": "none|low|medium|high",
+        "confidence": 0.0,
+        "spatial_extent_percent": 0,
+        "evidence": "short cue"
+      },
+      {
+        "type": "light_absorption",
+        "present": true,
+        "severity": "none|low|medium|high",
+        "confidence": 0.0,
+        "spatial_extent_percent": 0,
+        "evidence": "short cue"
+      }
+    ],
+    "none_detected": false,
+    "overall_comment": "one short sentence"
+  }
+}

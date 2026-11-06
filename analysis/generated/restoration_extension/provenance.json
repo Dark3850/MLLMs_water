@@ -1,0 +1,270 @@
+{
+  "baseline_audits": {
+    "instructir": {
+      "repeats": 3,
+      "outputs_per_repeat": 400,
+      "all_hashes_verified": true,
+      "all_repeats_identical": true,
+      "frozen_protocol": {
+        "backend": "instructir",
+        "base_seed": 42,
+        "seed_policy": "base_seed + selection_rank - 1; same seeds and hyperparameters in repeats 1-3",
+        "manifest_sha256": "821c897868d20bda9c184f4a213790c9fed360b6193d07add8b0d47923992166",
+        "compact_prompt_sha256": "b062b7d155e3576131d52fd18c879eff56137e7082d92e08915f06334b3be6e8",
+        "original_prompt_sha256": "ee40216888f9b7469da46b0213d1249d733c083ecfaffe39ba30586597ae1a3e",
+        "prompt_ids": [
+          "R0_priority_direct",
+          "R1_expert_optics",
+          "R2_reasoning_guided",
+          "R3_conservative_constraints"
+        ],
+        "source_commit": "3c0299ff6dc32cdd218ec02abbb92febab6fcfb2",
+        "promptfix_steps": 20,
+        "promptfix_text_cfg": 6.5,
+        "promptfix_image_cfg": 1.25,
+        "size_policy": "strict native dimensions; padding and crop only; no resampling",
+        "model_revision": "f28d8f0f66ff57449ebe2be52241dfdd53a3dfab1003d63e65493f96ea152fd0",
+        "weight_hashes": {
+          "models/InstructIR/models/im_instructir-7d.pt": "f28d8f0f66ff57449ebe2be52241dfdd53a3dfab1003d63e65493f96ea152fd0",
+          "models/InstructIR/models/lm_instructir-7d.pt": "b239e5d5dbc811813a90e709f9647dead0e35a96a294a7d6c5263da549016fe6"
+        }
+      }
+    },
+    "promptfix": {
+      "repeats": 3,
+      "outputs_per_repeat": 400,
+      "all_hashes_verified": true,
+      "all_repeats_identical": true,
+      "frozen_protocol": {
+        "backend": "promptfix",
+        "base_seed": 42,
+        "seed_policy": "base_seed + selection_rank - 1; same seeds and hyperparameters in repeats 1-3",
+        "manifest_sha256": "821c897868d20bda9c184f4a213790c9fed360b6193d07add8b0d47923992166",
+        "compact_prompt_sha256": "b062b7d155e3576131d52fd18c879eff56137e7082d92e08915f06334b3be6e8",
+        "original_prompt_sha256": "ee40216888f9b7469da46b0213d1249d733c083ecfaffe39ba30586597ae1a3e",
+        "prompt_ids": [
+          "R0_priority_direct",
+          "R1_expert_optics",
+          "R2_reasoning_guided",
+          "R3_conservative_constraints"
+        ],
+        "source_commit": "5c8a34db6a38b865a28ec194b1c1765b910cf102",
+        "promptfix_resolution": 640,
+        "promptfix_steps": 20,
+        "promptfix_text_cfg": 6.5,
+        "promptfix_image_cfg": 1.25,
+        "size_policy": "official PromptFix 640-pixel preprocessing plus declared Lanczos return to source size",
+        "model_revision": "d259cfcd53012cb93c535bfd920bb439c3cd99d3ac07317bd83dcf8a70e21e49",
+        "weight_hashes": {
+          "models/PromptFix/checkpoints/promptfix.ckpt": "d259cfcd53012cb93c535bfd920bb439c3cd99d3ac07317bd83dcf8a70e21e49"
+        },
+        "checkpoint_load_notes": {
+          "accepted_missing_keys": [
+            "alphas_cumprod",
+            "alphas_cumprod_prev",
+            "betas",
+            "log_one_minus_alphas_cumprod",
+            "posterior_log_variance_clipped",
+            "posterior_mean_coef1",
+            "posterior_mean_coef2",
+            "posterior_variance",
+            "sqrt_alphas_cumprod",
+            "sqrt_one_minus_alphas_cumprod",
+            "sqrt_recip_alphas_cumprod",
+            "sqrt_recipm1_alphas_cumprod"
+          ],
+          "reason": "Diffusion schedule buffers are reconstructed deterministically from the pinned YAML before checkpoint loading."
+        }
+      }
+    }
+  },
+  "metric_sources": [
+    {
+      "model": "BAGEL",
+      "aggregate": "results/evaluation/restoration/bagel_7b_mot_restoration_benchmark100x4_wandb_offline_v2/restoration_metrics_aggregate.csv",
+      "aggregate_sha256": "bc0e6c3d78804069d968ad75481075a354705f0c8dd006ab59304919adb1218c",
+      "per_image_sha256": "a4270e5afa5e8fe421940a3ac8453f495b95a7688ddd5a4b8fa30f7276b834ba"
+    },
+    {
+      "model": "InternVL-U",
+      "aggregate": "results/evaluation/restoration/internvlu_4b_restoration_benchmark100x4_wandb_v1/restoration_metrics_aggregate.csv",
+      "aggregate_sha256": "6ede8bf9756a3e28fc6504921c14ed0d9124653c87f3fd28ead82bd4acf55397",
+      "per_image_sha256": "09de7493f2c0e254763448503d111cf2506fd351d3f8c47bcd0d3e586d7bc03d"
+    },
+    {
+      "model": "MammothModa2",
+      "aggregate": "results/evaluation/restoration/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat1/restoration_metrics_aggregate.csv",
+      "aggregate_sha256": "ece8494b5da2e95eaaca9b337be6711fd4789a63f4e064a35a52e80e8cfa7f63",
+      "per_image_sha256": "8545cb791c40e0afd1e56dae3fa803eb73db409b68de96b0d92cdbdd68939248"
+    },
+    {
+      "model": "S1-Omni-Image",
+      "aggregate": "results/evaluation/restoration/s1_omni_image_54b_restoration_benchmark100x4_wandb_v1/restoration_metrics_aggregate.csv",
+      "aggregate_sha256": "cbbaab427e1ed49f476f928a194f0740c96733d065200601a70feada971e969a",
+      "per_image_sha256": "c6c61d798d96148510a707994f7a7115dcb08da048c0ef4c4545fd0f172d5f90"
+    },
+    {
+      "model": "SenseNova-U1",
+      "aggregate": "results/evaluation/restoration/sensenova_u1_8b_mot_sft_restoration_benchmark100x4_wandb_v1/restoration_metrics_aggregate.csv",
+      "aggregate_sha256": "d2a4ca4be34a96f188a59b29a280b716d0c7b93ae345b721e6eba5a6f2ae76f2",
+      "per_image_sha256": "e15b2f4138895c0aab408496ab6b2fb8cfacdb12c51bed06761afd9eb40e7056"
+    },
+    {
+      "model": "InstructIR",
+      "aggregate": "results/evaluation/restoration/instructir_restoration_benchmark100x4_v1_repeat1/restoration_metrics_aggregate.csv",
+      "aggregate_sha256": "df55872edbb9034245af45f00b4a7a20133958f1237bf59e51c3426d4f5857e3",
+      "per_image_sha256": "759a712f72470bfd70e4c5f84dabc9b0d697da66806913f135a44a195add0828"
+    },
+    {
+      "model": "PromptFix",
+      "aggregate": "results/evaluation/restoration/promptfix_restoration_benchmark100x4_v1_repeat1/restoration_metrics_aggregate.csv",
+      "aggregate_sha256": "d33a1b8ec4de8405a87a7a3538aef1fcf686eccc5e05247cdacbbda6f303f641",
+      "per_image_sha256": "d6a80ec5df218b3b03644096fe105b25c25b942aac6c0cdc57a27c17d9efce47"
+    }
+  ],
+  "gallery": {
+    "prompt": "R0_priority_direct",
+    "repeat": 1,
+    "common_images": 100,
+    "selection": "Five previously fixed scenes retained without quality-based reselection; all are in the common 100-image cohort.",
+    "rows": [
+      {
+        "image_id": "0277_s",
+        "selection_rank": 6,
+        "source": "Sea_Undistort",
+        "paths": [
+          "data/restoration_benchmark100/images/0277_s.png",
+          "data/restoration_benchmark100/gt/0277_s.png",
+          "results/restoration/bagel_7b_mot_restoration_benchmark100x4_wandb_offline_v2/0277_s/0277_s_R0_priority_direct.png",
+          "results/restoration/internvlu_4b_restoration_benchmark100x4_wandb_v1/0277_s/0277_s_R0_priority_direct.png",
+          "results/restoration/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat1/0277_s/0277_s_R0_priority_direct.png",
+          "results/restoration/s1_omni_image_54b_restoration_benchmark100x4_wandb_v1/0277_s/0277_s_R0_priority_direct.png",
+          "results/restoration/sensenova_u1_8b_mot_sft_restoration_benchmark100x4_wandb_v1/0277_s/0277_s_R0_priority_direct.png",
+          "results/restoration/instructir_restoration_benchmark100x4_v1_repeat1/0277_s/0277_s_R0_priority_direct.png",
+          "results/restoration/promptfix_restoration_benchmark100x4_v1_repeat1/0277_s/0277_s_R0_priority_direct.png"
+        ],
+        "sha256": [
+          "3b2d18e0eebaa1941e85aca063999ee74abf21d3f2a86a99d148e666430470c0",
+          "de5ad5c19d49e67d2ed0b7ef7f1da24a75b07f541575cda903e613323142a3a1",
+          "9a557401a96f494ff6b5ee98475311700da0166dd1d5d380b161635089a835dc",
+          "20fd0e34c4a361bd67ac42655ced5626d0a2dd5cf113f445f24d43ab7df288c4",
+          "d66e00f8d4895e27a0a6f07b67a155da6771628d9ec46d80643dbb9931dba3cb",
+          "6d029bd890eb0f0ffbe0d29f99a653d1029232ad345f468137b4f312e8dd73a8",
+          "5697418a8e1261b144463b3ed630f542263e7ff2754066b1db9ffb23040df190",
+          "e922aa832e60038031157414b56546e94a4053d0ef6420e44c4f564ea46f4556",
+          "f873c85cce1c4f55798461bfaa26b5c689dd5d52a2d3d0550e7424337cc1fa3e"
+        ]
+      },
+      {
+        "image_id": "0198_s",
+        "selection_rank": 28,
+        "source": "Sea_Undistort",
+        "paths": [
+          "data/restoration_benchmark100/images/0198_s.png",
+          "data/restoration_benchmark100/gt/0198_s.png",
+          "results/restoration/bagel_7b_mot_restoration_benchmark100x4_wandb_offline_v2/0198_s/0198_s_R0_priority_direct.png",
+          "results/restoration/internvlu_4b_restoration_benchmark100x4_wandb_v1/0198_s/0198_s_R0_priority_direct.png",
+          "results/restoration/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat1/0198_s/0198_s_R0_priority_direct.png",
+          "results/restoration/s1_omni_image_54b_restoration_benchmark100x4_wandb_v1/0198_s/0198_s_R0_priority_direct.png",
+          "results/restoration/sensenova_u1_8b_mot_sft_restoration_benchmark100x4_wandb_v1/0198_s/0198_s_R0_priority_direct.png",
+          "results/restoration/instructir_restoration_benchmark100x4_v1_repeat1/0198_s/0198_s_R0_priority_direct.png",
+          "results/restoration/promptfix_restoration_benchmark100x4_v1_repeat1/0198_s/0198_s_R0_priority_direct.png"
+        ],
+        "sha256": [
+          "8988dfce3cbb1d2208c202f21b3ab1c7a9df1b7700ba082c5b7075b7f47d3e42",
+          "6e126a0b5abc0d0a12d949a6df35f301e811f935dc872f6991a50e7fd0840b8a",
+          "dcec05896977353f1786840f9d1fc35a85effa0d727c59bf65b84e610830e5d3",
+          "ef01cf7b384c23d6d1b0ea828c04767b8076f477651fcc8c32ee937a7a62bdc8",
+          "c449b831d167c9a533b60e29c34f5f47061e8638284672e7e3927af5f2098454",
+          "d11c095af3c6580b443faed0248a9e554f32ddf54d614434a8438ccab1e28a1a",
+          "db791a700dc50173b62cf93f83e690f29836b8318c54188a1e683e1352b15b52",
+          "251d67022e4d9b7256d54a9abec0b46740f48fb6a805a2d02f6341b9a2a11520",
+          "cc71792c076e1568aa2170abc009b02738258799c65a698474a175484c40442b"
+        ]
+      },
+      {
+        "image_id": "0467_k",
+        "selection_rank": 41,
+        "source": "KAUSTics",
+        "paths": [
+          "data/restoration_benchmark100/images/0467_k.png",
+          "data/restoration_benchmark100/gt/0467_k.png",
+          "results/restoration/bagel_7b_mot_restoration_benchmark100x4_wandb_offline_v2/0467_k/0467_k_R0_priority_direct.png",
+          "results/restoration/internvlu_4b_restoration_benchmark100x4_wandb_v1/0467_k/0467_k_R0_priority_direct.png",
+          "results/restoration/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat1/0467_k/0467_k_R0_priority_direct.png",
+          "results/restoration/s1_omni_image_54b_restoration_benchmark100x4_wandb_v1/0467_k/0467_k_R0_priority_direct.png",
+          "results/restoration/sensenova_u1_8b_mot_sft_restoration_benchmark100x4_wandb_v1/0467_k/0467_k_R0_priority_direct.png",
+          "results/restoration/instructir_restoration_benchmark100x4_v1_repeat1/0467_k/0467_k_R0_priority_direct.png",
+          "results/restoration/promptfix_restoration_benchmark100x4_v1_repeat1/0467_k/0467_k_R0_priority_direct.png"
+        ],
+        "sha256": [
+          "e9dd96868399c89d161e058b4ae270a6a21246ad98d31f13ff81065aff9588be",
+          "7a783ac9376357c284d77ff3dd407050b5d7501b8cd6d40e0bfaf4e55b01b89e",
+          "20088bd7ac826054811083b08835e3c2136bb40b2d6ef8dc41caf921979278c8",
+          "3feabd8ea7b83090d7f5e7111d4cd6883aca302cf15872ebfa9c90b36ef14b23",
+          "fe02e0efc5979294c91677fd482c01b557b6235c77dae6562c9346967653a0df",
+          "92f74a06038984a003ca62011e99ecafe20d73b476095d759bc7f869e8608376",
+          "42eadabeb7a24fde5d12710dcc17bd9cd210b2f812135317e5f2345ca06830f5",
+          "86a7a5394f398e5cf43ad2f43c957db711042cf51c509aed08470307bb80fa96",
+          "dcda11079eb56e83d7e04c244a771a65ede6b5fbef497e73b1aa1168c022a656"
+        ]
+      },
+      {
+        "image_id": "0819_k",
+        "selection_rank": 69,
+        "source": "KAUSTics",
+        "paths": [
+          "data/restoration_benchmark100/images/0819_k.png",
+          "data/restoration_benchmark100/gt/0819_k.png",
+          "results/restoration/bagel_7b_mot_restoration_benchmark100x4_wandb_offline_v2/0819_k/0819_k_R0_priority_direct.png",
+          "results/restoration/internvlu_4b_restoration_benchmark100x4_wandb_v1/0819_k/0819_k_R0_priority_direct.png",
+          "results/restoration/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat1/0819_k/0819_k_R0_priority_direct.png",
+          "results/restoration/s1_omni_image_54b_restoration_benchmark100x4_wandb_v1/0819_k/0819_k_R0_priority_direct.png",
+          "results/restoration/sensenova_u1_8b_mot_sft_restoration_benchmark100x4_wandb_v1/0819_k/0819_k_R0_priority_direct.png",
+          "results/restoration/instructir_restoration_benchmark100x4_v1_repeat1/0819_k/0819_k_R0_priority_direct.png",
+          "results/restoration/promptfix_restoration_benchmark100x4_v1_repeat1/0819_k/0819_k_R0_priority_direct.png"
+        ],
+        "sha256": [
+          "c05a7d40c5564bc21adecb007fccab7a4cca1f39793fcdb81b7515c9c96e9b87",
+          "865af4b15fb52db386c15f386b280a6920d9c0e833294032d2ab31518fa969ec",
+          "002609b48c16fa764266d53f32d85f8288484aee9ce53e66b3329d93d4b011f5",
+          "5a58958cd1bdb2a48f32d69c5a9d8cc825d1a3bb451fb1a9ca7a65ffd8049077",
+          "b8fc40e9a3bfa772819d25e8495a5f21c561e685446c1764f876b4168a11662a",
+          "ec4ca7be1115865ddd5ee339e20bc9796b5864c4fe7ee10dfe4755300386d699",
+          "ef4062810cc2217924bf44ad611ada17ba0379656aeba3efaeabb3a86288b121",
+          "7d277046bd9852b8ba3ebabef3d23e083e12e23fd4f987aa460a0b07f249e3de",
+          "32fe050e6f6706925cd8f49e58f7acd35ed47a353282cbb50afc22c4a965a2f0"
+        ]
+      },
+      {
+        "image_id": "0237_s",
+        "selection_rank": 92,
+        "source": "Sea_Undistort",
+        "paths": [
+          "data/restoration_benchmark100/images/0237_s.png",
+          "data/restoration_benchmark100/gt/0237_s.png",
+          "results/restoration/bagel_7b_mot_restoration_benchmark100x4_wandb_offline_v2/0237_s/0237_s_R0_priority_direct.png",
+          "results/restoration/internvlu_4b_restoration_benchmark100x4_wandb_v1/0237_s/0237_s_R0_priority_direct.png",
+          "results/restoration/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat1/0237_s/0237_s_R0_priority_direct.png",
+          "results/restoration/s1_omni_image_54b_restoration_benchmark100x4_wandb_v1/0237_s/0237_s_R0_priority_direct.png",
+          "results/restoration/sensenova_u1_8b_mot_sft_restoration_benchmark100x4_wandb_v1/0237_s/0237_s_R0_priority_direct.png",
+          "results/restoration/instructir_restoration_benchmark100x4_v1_repeat1/0237_s/0237_s_R0_priority_direct.png",
+          "results/restoration/promptfix_restoration_benchmark100x4_v1_repeat1/0237_s/0237_s_R0_priority_direct.png"
+        ],
+        "sha256": [
+          "7f8bb6b256f84d7beaff4778aa8aae22b62e4d783fb9011539ba233b708c5e1d",
+          "549570ed00db2ee47b484c5aa00f69832e6a7717dd1aedbc2d1f97efe8faa6ec",
+          "2969fdb21ce0ee4507a06c716e2c9632234cc83526889d0f2051f6c5f47894d0",
+          "b4464b553013874d5931632124c882b10fb7cdf623fe7eb9309824b3ffad0d77",
+          "bb5c21280485eeaed9a5aabe66623ef4285e146269a969256852805016363194",
+          "500cc943e2eddbfea3cc6898b3032f29f22af06fc482bef8fddf6d772e92b491",
+          "c3f42afe2c3fc5e7464704725e82c0ae343e1e55c9551d4088fc820dcc1d4675",
+          "eee7171f98df5b420d15d06c1d616eedab362e7d70366358321f303a1d7796c9",
+          "f38be5b43d266f814e35383c3bb24c3541337b53f7cf406e6af8672e7589cddc"
+        ]
+      }
+    ]
+  },
+  "script_sha256": "aa938941cbfef852817aba164c9f1c338b3e927b3d9a5c5b039b53e9b83d8f27",
+  "repeat_audit": "generated/mammoth_cohort_fix/audit.json"
+}

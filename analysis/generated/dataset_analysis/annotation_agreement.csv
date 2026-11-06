@@ -1,0 +1,51 @@
+dataset,distortion,agreement_type,stratum,percentage
+KAUSTics,caustics,label_stratum,Unanimous,75.33333333333333
+KAUSTics,refraction,label_stratum,Unanimous,0.0
+KAUSTics,sun_glint,label_stratum,Unanimous,92.0
+KAUSTics,turbidity,label_stratum,Unanimous,14.499999999999998
+KAUSTics,light_absorption,label_stratum,Unanimous,90.0
+KAUSTics,caustics,label_stratum,2--1 majority,24.5
+KAUSTics,refraction,label_stratum,2--1 majority,72.66666666666667
+KAUSTics,sun_glint,label_stratum,2--1 majority,8.0
+KAUSTics,turbidity,label_stratum,2--1 majority,46.5
+KAUSTics,light_absorption,label_stratum,2--1 majority,10.0
+KAUSTics,caustics,label_stratum,No majority,0.16666666666666669
+KAUSTics,refraction,label_stratum,No majority,27.333333333333332
+KAUSTics,sun_glint,label_stratum,No majority,0.0
+KAUSTics,turbidity,label_stratum,No majority,39.0
+KAUSTics,light_absorption,label_stratum,No majority,0.0
+Sea-Undistort,caustics,label_stratum,Unanimous,100.0
+Sea-Undistort,refraction,label_stratum,Unanimous,30.75
+Sea-Undistort,sun_glint,label_stratum,Unanimous,78.0
+Sea-Undistort,turbidity,label_stratum,Unanimous,22.75
+Sea-Undistort,light_absorption,label_stratum,Unanimous,29.25
+Sea-Undistort,caustics,label_stratum,2--1 majority,0.0
+Sea-Undistort,refraction,label_stratum,2--1 majority,61.75000000000001
+Sea-Undistort,sun_glint,label_stratum,2--1 majority,22.0
+Sea-Undistort,turbidity,label_stratum,2--1 majority,63.0
+Sea-Undistort,light_absorption,label_stratum,2--1 majority,64.0
+Sea-Undistort,caustics,label_stratum,No majority,0.0
+Sea-Undistort,refraction,label_stratum,No majority,7.5
+Sea-Undistort,sun_glint,label_stratum,No majority,0.0
+Sea-Undistort,turbidity,label_stratum,No majority,14.249999999999998
+Sea-Undistort,light_absorption,label_stratum,No majority,6.75
+KAUSTics,caustics,presence_stratum,Unanimous,100.0
+KAUSTics,refraction,presence_stratum,Unanimous,99.33333333333333
+KAUSTics,sun_glint,presence_stratum,Unanimous,92.0
+KAUSTics,turbidity,presence_stratum,Unanimous,14.499999999999998
+KAUSTics,light_absorption,presence_stratum,Unanimous,93.66666666666667
+KAUSTics,caustics,presence_stratum,2--1 split,0.0
+KAUSTics,refraction,presence_stratum,2--1 split,0.6666666666666667
+KAUSTics,sun_glint,presence_stratum,2--1 split,8.0
+KAUSTics,turbidity,presence_stratum,2--1 split,85.5
+KAUSTics,light_absorption,presence_stratum,2--1 split,6.333333333333334
+Sea-Undistort,caustics,presence_stratum,Unanimous,100.0
+Sea-Undistort,refraction,presence_stratum,Unanimous,89.25
+Sea-Undistort,sun_glint,presence_stratum,Unanimous,97.25
+Sea-Undistort,turbidity,presence_stratum,Unanimous,43.25
+Sea-Undistort,light_absorption,presence_stratum,Unanimous,86.75
+Sea-Undistort,caustics,presence_stratum,2--1 split,0.0
+Sea-Undistort,refraction,presence_stratum,2--1 split,10.75
+Sea-Undistort,sun_glint,presence_stratum,2--1 split,2.75
+Sea-Undistort,turbidity,presence_stratum,2--1 split,56.75
+Sea-Undistort,light_absorption,presence_stratum,2--1 split,13.25

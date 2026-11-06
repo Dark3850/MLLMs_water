@@ -1,0 +1,15 @@
+{
+  "selection_sha256": "6b4bc6cd1a33de3d4a2b75832a619ea8a72d0c918f92cb651189d3e36e1b59b9",
+  "metrics_sha256": "467cd6180ed009c51f2a43d680d4f7dc02b2adf461af0888ec9288eb4b96b9eb",
+  "figure_sha256": "06129d96e03109ce1fa8786cffee4cfd45df3ceaaea73c4e25aed1c6051ca794",
+  "prompt": "R0_priority_direct",
+  "repeat": 1,
+  "sift_marker_area_pt2": 0.25,
+  "sift_marker_alpha": 0.65,
+  "sift_histogram_bins": 20,
+  "histogram_scale": "Shared absolute count scale across all nine columns and both axes within each image.",
+  "palette": "viridis",
+  "panels": 36,
+  "display_dpi": 300,
+  "display_jpeg_quality": 95
+}

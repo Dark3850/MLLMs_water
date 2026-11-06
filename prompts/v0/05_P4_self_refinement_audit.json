@@ -1,0 +1,51 @@
+{
+  "prompt_id": "P4_self_refinement_audit",
+  "task": "refine_distortion_diagnosis",
+  "temperature": 0,
+  "system": "You are a strict scientific reviewer checking a previous VLM diagnosis of water-induced image distortions. Return only corrected valid JSON.",
+  "user": [
+    {
+      "type": "text",
+      "text": "You are given the original image and an initial distortion diagnosis. Audit the diagnosis for possible over-detection, missed distortions, inconsistent severity levels, or low-confidence claims. Revise only when the image evidence supports the change. Keep the same schema.\n\nInitial diagnosis:\n{{INITIAL_DIAGNOSIS_JSON}}\n\nReturn the corrected final diagnosis only as valid JSON."
+    },
+    {
+      "type": "image",
+      "image": "{{IMAGE_INPUT}}"
+    }
+  ],
+  "expected_output_schema": {
+    "image_id": "{{IMAGE_ID}}",
+    "revisions": [
+      {
+        "field": "distortions.caustics.severity",
+        "old_value": "medium",
+        "new_value": "low",
+        "reason": "short evidence-based reason"
+      }
+    ],
+    "final_distortions": {
+      "caustics": {
+        "severity": "none|low|medium|high",
+        "confidence": 0.0
+      },
+      "refraction": {
+        "severity": "none|low|medium|high",
+        "confidence": 0.0
+      },
+      "sun_glint": {
+        "severity": "none|low|medium|high",
+        "confidence": 0.0
+      },
+      "turbidity": {
+        "severity": "none|low|medium|high",
+        "confidence": 0.0
+      },
+      "light_absorption": {
+        "severity": "none|low|medium|high",
+        "confidence": 0.0
+      }
+    },
+    "dominant_distortion": "caustics|refraction|sun_glint|turbidity|light_absorption|none",
+    "overall_restoration_need": "none|low|medium|high"
+  }
+}

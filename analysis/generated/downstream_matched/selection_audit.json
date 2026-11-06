@@ -1,0 +1,28 @@
+{
+  "selected_by": "User specified 0277_s and 0467_k; fixed R0 and repeat 1.",
+  "selection_sha256": "6b4bc6cd1a33de3d4a2b75832a619ea8a72d0c918f92cb651189d3e36e1b59b9",
+  "source_and_gt_identical_across_models": true,
+  "image_hashes": [
+    {
+      "image_id": "0277_s",
+      "variant": "Input",
+      "sha256": "3b2d18e0eebaa1941e85aca063999ee74abf21d3f2a86a99d148e666430470c0"
+    },
+    {
+      "image_id": "0277_s",
+      "variant": "GT",
+      "sha256": "de5ad5c19d49e67d2ed0b7ef7f1da24a75b07f541575cda903e613323142a3a1"
+    },
+    {
+      "image_id": "0467_k",
+      "variant": "Input",
+      "sha256": "e9dd96868399c89d161e058b4ae270a6a21246ad98d31f13ff81065aff9588be"
+    },
+    {
+      "image_id": "0467_k",
+      "variant": "GT",
+      "sha256": "7a783ac9376357c284d77ff3dd407050b5d7501b8cd6d40e0bfaf4e55b01b89e"
+    }
+  ],
+  "all_model_intersection_size": 100
+}

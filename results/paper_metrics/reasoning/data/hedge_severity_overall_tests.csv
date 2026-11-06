@@ -1,0 +1,3 @@
+,chi2,dof,p_value,cramers_v,n
+hedge_vs_predicted_severity,24837.81499779385,3.0,0.0,0.584229510984298,72769.0
+hedge_vs_correctness,4070.9047619363046,1.0,0.0,0.23652239485997484,72769.0

@@ -1,0 +1,121 @@
+entity,entity_type,distortion,severity,count,proportion
+Human annotations,human,caustics,none,1200,0.400000
+Human annotations,human,caustics,low,1,0.000333
+Human annotations,human,caustics,medium,203,0.067667
+Human annotations,human,caustics,high,1596,0.532000
+Human annotations,human,refraction,none,138,0.046000
+Human annotations,human,refraction,low,839,0.279667
+Human annotations,human,refraction,medium,522,0.174000
+Human annotations,human,refraction,high,1501,0.500333
+Human annotations,human,sun_glint,none,2280,0.760000
+Human annotations,human,sun_glint,low,163,0.054333
+Human annotations,human,sun_glint,medium,173,0.057667
+Human annotations,human,sun_glint,high,384,0.128000
+Human annotations,human,turbidity,none,1458,0.486000
+Human annotations,human,turbidity,low,1099,0.366333
+Human annotations,human,turbidity,medium,356,0.118667
+Human annotations,human,turbidity,high,87,0.029000
+Human annotations,human,light_absorption,none,268,0.089333
+Human annotations,human,light_absorption,low,1025,0.341667
+Human annotations,human,light_absorption,medium,903,0.301000
+Human annotations,human,light_absorption,high,804,0.268000
+BAGEL,model,caustics,none,1000,1.000000
+BAGEL,model,caustics,low,0,0.000000
+BAGEL,model,caustics,medium,0,0.000000
+BAGEL,model,caustics,high,0,0.000000
+BAGEL,model,refraction,none,646,0.646000
+BAGEL,model,refraction,low,0,0.000000
+BAGEL,model,refraction,medium,0,0.000000
+BAGEL,model,refraction,high,354,0.354000
+BAGEL,model,sun_glint,none,1000,1.000000
+BAGEL,model,sun_glint,low,0,0.000000
+BAGEL,model,sun_glint,medium,0,0.000000
+BAGEL,model,sun_glint,high,0,0.000000
+BAGEL,model,turbidity,none,623,0.623000
+BAGEL,model,turbidity,low,69,0.069000
+BAGEL,model,turbidity,medium,0,0.000000
+BAGEL,model,turbidity,high,308,0.308000
+BAGEL,model,light_absorption,none,978,0.978000
+BAGEL,model,light_absorption,low,0,0.000000
+BAGEL,model,light_absorption,medium,0,0.000000
+BAGEL,model,light_absorption,high,22,0.022000
+InternVL-U 4B,model,caustics,none,801,0.801000
+InternVL-U 4B,model,caustics,low,171,0.171000
+InternVL-U 4B,model,caustics,medium,0,0.000000
+InternVL-U 4B,model,caustics,high,28,0.028000
+InternVL-U 4B,model,refraction,none,952,0.952000
+InternVL-U 4B,model,refraction,low,43,0.043000
+InternVL-U 4B,model,refraction,medium,5,0.005000
+InternVL-U 4B,model,refraction,high,0,0.000000
+InternVL-U 4B,model,sun_glint,none,919,0.919000
+InternVL-U 4B,model,sun_glint,low,46,0.046000
+InternVL-U 4B,model,sun_glint,medium,16,0.016000
+InternVL-U 4B,model,sun_glint,high,19,0.019000
+InternVL-U 4B,model,turbidity,none,48,0.048000
+InternVL-U 4B,model,turbidity,low,300,0.300000
+InternVL-U 4B,model,turbidity,medium,277,0.277000
+InternVL-U 4B,model,turbidity,high,375,0.375000
+InternVL-U 4B,model,light_absorption,none,593,0.593000
+InternVL-U 4B,model,light_absorption,low,201,0.201000
+InternVL-U 4B,model,light_absorption,medium,197,0.197000
+InternVL-U 4B,model,light_absorption,high,9,0.009000
+MammothModa2,model,caustics,none,441,0.441000
+MammothModa2,model,caustics,low,358,0.358000
+MammothModa2,model,caustics,medium,0,0.000000
+MammothModa2,model,caustics,high,201,0.201000
+MammothModa2,model,refraction,none,940,0.940000
+MammothModa2,model,refraction,low,47,0.047000
+MammothModa2,model,refraction,medium,13,0.013000
+MammothModa2,model,refraction,high,0,0.000000
+MammothModa2,model,sun_glint,none,669,0.669000
+MammothModa2,model,sun_glint,low,208,0.208000
+MammothModa2,model,sun_glint,medium,11,0.011000
+MammothModa2,model,sun_glint,high,112,0.112000
+MammothModa2,model,turbidity,none,57,0.057000
+MammothModa2,model,turbidity,low,517,0.517000
+MammothModa2,model,turbidity,medium,409,0.409000
+MammothModa2,model,turbidity,high,17,0.017000
+MammothModa2,model,light_absorption,none,155,0.155000
+MammothModa2,model,light_absorption,low,484,0.484000
+MammothModa2,model,light_absorption,medium,238,0.238000
+MammothModa2,model,light_absorption,high,123,0.123000
+S1-Omni-Image 54B,model,caustics,none,598,0.598000
+S1-Omni-Image 54B,model,caustics,low,6,0.006000
+S1-Omni-Image 54B,model,caustics,medium,102,0.102000
+S1-Omni-Image 54B,model,caustics,high,294,0.294000
+S1-Omni-Image 54B,model,refraction,none,639,0.639000
+S1-Omni-Image 54B,model,refraction,low,114,0.114000
+S1-Omni-Image 54B,model,refraction,medium,247,0.247000
+S1-Omni-Image 54B,model,refraction,high,0,0.000000
+S1-Omni-Image 54B,model,sun_glint,none,874,0.874000
+S1-Omni-Image 54B,model,sun_glint,low,72,0.072000
+S1-Omni-Image 54B,model,sun_glint,medium,18,0.018000
+S1-Omni-Image 54B,model,sun_glint,high,36,0.036000
+S1-Omni-Image 54B,model,turbidity,none,252,0.252000
+S1-Omni-Image 54B,model,turbidity,low,327,0.327000
+S1-Omni-Image 54B,model,turbidity,medium,298,0.298000
+S1-Omni-Image 54B,model,turbidity,high,123,0.123000
+S1-Omni-Image 54B,model,light_absorption,none,331,0.331000
+S1-Omni-Image 54B,model,light_absorption,low,344,0.344000
+S1-Omni-Image 54B,model,light_absorption,medium,270,0.270000
+S1-Omni-Image 54B,model,light_absorption,high,55,0.055000
+SenseNova-U1 8B,model,caustics,none,131,0.131000
+SenseNova-U1 8B,model,caustics,low,66,0.066000
+SenseNova-U1 8B,model,caustics,medium,342,0.342000
+SenseNova-U1 8B,model,caustics,high,461,0.461000
+SenseNova-U1 8B,model,refraction,none,87,0.087000
+SenseNova-U1 8B,model,refraction,low,821,0.821000
+SenseNova-U1 8B,model,refraction,medium,92,0.092000
+SenseNova-U1 8B,model,refraction,high,0,0.000000
+SenseNova-U1 8B,model,sun_glint,none,872,0.872000
+SenseNova-U1 8B,model,sun_glint,low,66,0.066000
+SenseNova-U1 8B,model,sun_glint,medium,37,0.037000
+SenseNova-U1 8B,model,sun_glint,high,25,0.025000
+SenseNova-U1 8B,model,turbidity,none,10,0.010000
+SenseNova-U1 8B,model,turbidity,low,813,0.813000
+SenseNova-U1 8B,model,turbidity,medium,176,0.176000
+SenseNova-U1 8B,model,turbidity,high,1,0.001000
+SenseNova-U1 8B,model,light_absorption,none,96,0.096000
+SenseNova-U1 8B,model,light_absorption,low,762,0.762000
+SenseNova-U1 8B,model,light_absorption,medium,128,0.128000
+SenseNova-U1 8B,model,light_absorption,high,14,0.014000

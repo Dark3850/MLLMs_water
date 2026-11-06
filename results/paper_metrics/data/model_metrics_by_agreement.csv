@@ -1,0 +1,16 @@
+model,label_stratum,n_image_distortions,joint_rps_score,exact_agreement,within_one_agreement
+BAGEL,Unanimous,2674,0.576415,0.474196,0.583396
+BAGEL,2--1 majority,1813,0.488080,0.233131,0.483361
+BAGEL,No majority,513,0.565735,0.240416,0.582196
+InternVL-U 4B,Unanimous,2674,0.595487,0.440539,0.615931
+InternVL-U 4B,2--1 majority,1813,0.428388,0.140283,0.448612
+InternVL-U 4B,No majority,513,0.480399,0.139051,0.510721
+MammothModa2,Unanimous,2674,0.726377,0.513837,0.739716
+MammothModa2,2--1 majority,1813,0.528161,0.195440,0.598823
+MammothModa2,No majority,513,0.583712,0.211176,0.660169
+S1-Omni-Image 54B,Unanimous,2674,0.682249,0.530666,0.715782
+S1-Omni-Image 54B,2--1 majority,1813,0.566771,0.232396,0.650855
+S1-Omni-Image 54B,No majority,513,0.657353,0.271605,0.762183
+SenseNova-U1 8B,Unanimous,2674,0.745824,0.522812,0.765894
+SenseNova-U1 8B,2--1 majority,1813,0.678679,0.340504,0.723662
+SenseNova-U1 8B,No majority,513,0.716266,0.323587,0.832359

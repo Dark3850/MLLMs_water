@@ -1,0 +1,938 @@
+{
+  "schema_version": 1,
+  "selection_name": "mammothmoda2_restoration_top10",
+  "source_results": "results/json/mammothmoda2_dev_dev100_wandb_v3.jsonl",
+  "source_gt_comparisons": "results/evaluation/mammothmoda2_dev_dev100_wandb_v3_gt_comparisons.csv",
+  "assessment_model": "models/MammothModa2/checkpoints/MammothModa2-Dev",
+  "assessment_prompt_id": "P0_direct_baseline",
+  "assessment_repeat_index": 1,
+  "selection_rule": [
+    "Require at least one active ground-truth distortion unless --allow-clean is set.",
+    "Require at least one positive P*S*C correction score unless --allow-empty-plan is set.",
+    "Rank by exact severity matches descending.",
+    "Break ties by within-one matches descending, severity MAE ascending, maximum correction score descending, total correction score descending, then image_id.",
+    "Ground truth is used only for image selection and is not inserted into restoration prompts."
+  ],
+  "priority_scoring": {
+    "formula": "correction_score = base_priority * severity_score * confidence",
+    "base_priority": {
+      "sun_glint": 5,
+      "refraction": 4,
+      "caustics": 3,
+      "turbidity": 3,
+      "light_absorption": 2
+    },
+    "severity_score": {
+      "none": 0,
+      "low": 1,
+      "medium": 2,
+      "high": 3
+    }
+  },
+  "candidate_count": 100,
+  "selected_count": 10,
+  "images": [
+    {
+      "image_id": "0032_s",
+      "image_path": "data/merged/images/0032_s.png",
+      "assessment_prompt_id": "P0_direct_baseline",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 4,
+        "exact_accuracy": 0.8,
+        "within_one_matches": 5,
+        "within_one_accuracy": 1.0,
+        "severity_mae": 0.2,
+        "gt_active_distortions": 2
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "none",
+        "refraction": "none",
+        "caustics": "none",
+        "turbidity": "low",
+        "light_absorption": "high"
+      },
+      "diagnosis": {
+        "image_id": "0032_s",
+        "distortions": {
+          "caustics": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no bright lens-like patterns"
+          },
+          "refraction": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no visible bending of lines"
+          },
+          "sun_glint": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no bright specular reflection"
+          },
+          "turbidity": {
+            "severity": "medium",
+            "confidence": 0.7,
+            "evidence": "hazy appearance with scattered particles"
+          },
+          "light_absorption": {
+            "severity": "high",
+            "confidence": 0.9,
+            "evidence": "darkening with depth and reduced contrast"
+          }
+        },
+        "dominant_distortion": "light_absorption",
+        "overall_restoration_need": "medium"
+      },
+      "correction_scores": {
+        "sun_glint": 0.0,
+        "refraction": 0.0,
+        "caustics": 0.0,
+        "turbidity": 4.2,
+        "light_absorption": 5.4
+      },
+      "correction_plan": [
+        {
+          "distortion": "light_absorption",
+          "severity": "high",
+          "confidence": 0.9,
+          "base_priority": 2,
+          "severity_score": 3,
+          "correction_score": 5.4,
+          "rank": 1
+        },
+        {
+          "distortion": "turbidity",
+          "severity": "medium",
+          "confidence": 0.7,
+          "base_priority": 3,
+          "severity_score": 2,
+          "correction_score": 4.2,
+          "rank": 2
+        }
+      ],
+      "max_correction_score": 5.4,
+      "total_correction_score": 9.6,
+      "selection_rank": 1
+    },
+    {
+      "image_id": "0988_k",
+      "image_path": "data/merged/images/0988_k.png",
+      "assessment_prompt_id": "P0_direct_baseline",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 4,
+        "exact_accuracy": 0.8,
+        "within_one_matches": 4,
+        "within_one_accuracy": 0.8,
+        "severity_mae": 0.6,
+        "gt_active_distortions": 4
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "none",
+        "refraction": "high",
+        "caustics": "high",
+        "turbidity": "low",
+        "light_absorption": "low"
+      },
+      "diagnosis": {
+        "image_id": "0988_k",
+        "distortions": {
+          "caustics": {
+            "severity": "high",
+            "confidence": 0.95,
+            "evidence": "bright wavy patterns on surface"
+          },
+          "refraction": {
+            "severity": "none",
+            "confidence": 0.05,
+            "evidence": "no visible bending of submerged features"
+          },
+          "sun_glint": {
+            "severity": "none",
+            "confidence": 0.05,
+            "evidence": "no concentrated specular reflection"
+          },
+          "turbidity": {
+            "severity": "low",
+            "confidence": 0.7,
+            "evidence": "slight haze in deeper areas"
+          },
+          "light_absorption": {
+            "severity": "low",
+            "confidence": 0.7,
+            "evidence": "color fades with depth"
+          }
+        },
+        "dominant_distortion": "caustics",
+        "overall_restoration_need": "low"
+      },
+      "correction_scores": {
+        "sun_glint": 0.0,
+        "refraction": 0.0,
+        "caustics": 8.55,
+        "turbidity": 2.1,
+        "light_absorption": 1.4
+      },
+      "correction_plan": [
+        {
+          "distortion": "caustics",
+          "severity": "high",
+          "confidence": 0.95,
+          "base_priority": 3,
+          "severity_score": 3,
+          "correction_score": 8.55,
+          "rank": 1
+        },
+        {
+          "distortion": "turbidity",
+          "severity": "low",
+          "confidence": 0.7,
+          "base_priority": 3,
+          "severity_score": 1,
+          "correction_score": 2.1,
+          "rank": 2
+        },
+        {
+          "distortion": "light_absorption",
+          "severity": "low",
+          "confidence": 0.7,
+          "base_priority": 2,
+          "severity_score": 1,
+          "correction_score": 1.4,
+          "rank": 3
+        }
+      ],
+      "max_correction_score": 8.55,
+      "total_correction_score": 12.05,
+      "selection_rank": 2
+    },
+    {
+      "image_id": "0000_s",
+      "image_path": "data/merged/images/0000_s.png",
+      "assessment_prompt_id": "P0_direct_baseline",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 4,
+        "exact_accuracy": 0.8,
+        "within_one_matches": 4,
+        "within_one_accuracy": 0.8,
+        "severity_mae": 0.6,
+        "gt_active_distortions": 3
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "high",
+        "refraction": "none",
+        "caustics": "none",
+        "turbidity": "medium",
+        "light_absorption": "medium"
+      },
+      "diagnosis": {
+        "image_id": "0000_s",
+        "distortions": {
+          "caustics": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no bright lens-like patterns"
+          },
+          "refraction": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no warped shapes or lines"
+          },
+          "sun_glint": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no specular highlights"
+          },
+          "turbidity": {
+            "severity": "medium",
+            "confidence": 0.8,
+            "evidence": "hazy, grainy texture"
+          },
+          "light_absorption": {
+            "severity": "medium",
+            "confidence": 0.8,
+            "evidence": "dark blue-green color with reduced contrast"
+          }
+        },
+        "dominant_distortion": "turbidity",
+        "overall_restoration_need": "medium"
+      },
+      "correction_scores": {
+        "sun_glint": 0.0,
+        "refraction": 0.0,
+        "caustics": 0.0,
+        "turbidity": 4.8,
+        "light_absorption": 3.2
+      },
+      "correction_plan": [
+        {
+          "distortion": "turbidity",
+          "severity": "medium",
+          "confidence": 0.8,
+          "base_priority": 3,
+          "severity_score": 2,
+          "correction_score": 4.8,
+          "rank": 1
+        },
+        {
+          "distortion": "light_absorption",
+          "severity": "medium",
+          "confidence": 0.8,
+          "base_priority": 2,
+          "severity_score": 2,
+          "correction_score": 3.2,
+          "rank": 2
+        }
+      ],
+      "max_correction_score": 4.8,
+      "total_correction_score": 8.0,
+      "selection_rank": 3
+    },
+    {
+      "image_id": "0430_k",
+      "image_path": "data/merged/images/0430_k.png",
+      "assessment_prompt_id": "P0_direct_baseline",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 3,
+        "exact_accuracy": 0.6,
+        "within_one_matches": 4,
+        "within_one_accuracy": 0.8,
+        "severity_mae": 0.6,
+        "gt_active_distortions": 4
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "none",
+        "refraction": "high",
+        "caustics": "high",
+        "turbidity": "medium",
+        "light_absorption": "low"
+      },
+      "diagnosis": {
+        "image_id": "0430_k",
+        "distortions": {
+          "caustics": {
+            "severity": "high",
+            "confidence": 0.95,
+            "evidence": "intense bright patterns from light focusing"
+          },
+          "refraction": {
+            "severity": "low",
+            "confidence": 0.7,
+            "evidence": "distorted shapes of submerged objects"
+          },
+          "sun_glint": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no specular reflection visible"
+          },
+          "turbidity": {
+            "severity": "low",
+            "confidence": 0.6,
+            "evidence": "slight haze in water column"
+          },
+          "light_absorption": {
+            "severity": "low",
+            "confidence": 0.5,
+            "evidence": "color gradient from surface to bottom"
+          }
+        },
+        "dominant_distortion": "caustics",
+        "overall_restoration_need": "medium"
+      },
+      "correction_scores": {
+        "sun_glint": 0.0,
+        "refraction": 2.8,
+        "caustics": 8.55,
+        "turbidity": 1.8,
+        "light_absorption": 1.0
+      },
+      "correction_plan": [
+        {
+          "distortion": "caustics",
+          "severity": "high",
+          "confidence": 0.95,
+          "base_priority": 3,
+          "severity_score": 3,
+          "correction_score": 8.55,
+          "rank": 1
+        },
+        {
+          "distortion": "refraction",
+          "severity": "low",
+          "confidence": 0.7,
+          "base_priority": 4,
+          "severity_score": 1,
+          "correction_score": 2.8,
+          "rank": 2
+        },
+        {
+          "distortion": "turbidity",
+          "severity": "low",
+          "confidence": 0.6,
+          "base_priority": 3,
+          "severity_score": 1,
+          "correction_score": 1.8,
+          "rank": 3
+        },
+        {
+          "distortion": "light_absorption",
+          "severity": "low",
+          "confidence": 0.5,
+          "base_priority": 2,
+          "severity_score": 1,
+          "correction_score": 1.0,
+          "rank": 4
+        }
+      ],
+      "max_correction_score": 8.55,
+      "total_correction_score": 14.15,
+      "selection_rank": 4
+    },
+    {
+      "image_id": "0049_s",
+      "image_path": "data/merged/images/0049_s.png",
+      "assessment_prompt_id": "P0_direct_baseline",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 3,
+        "exact_accuracy": 0.6,
+        "within_one_matches": 4,
+        "within_one_accuracy": 0.8,
+        "severity_mae": 0.6,
+        "gt_active_distortions": 2
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "none",
+        "refraction": "none",
+        "caustics": "none",
+        "turbidity": "low",
+        "light_absorption": "low"
+      },
+      "diagnosis": {
+        "image_id": "0049_s",
+        "distortions": {
+          "caustics": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no bright lens-like patterns"
+          },
+          "refraction": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no visible bending of objects"
+          },
+          "sun_glint": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no bright specular reflection"
+          },
+          "turbidity": {
+            "severity": "medium",
+            "confidence": 0.8,
+            "evidence": "hazy appearance with suspended particles"
+          },
+          "light_absorption": {
+            "severity": "high",
+            "confidence": 0.9,
+            "evidence": "dark, uniform coloration with reduced contrast"
+          }
+        },
+        "dominant_distortion": "light_absorption",
+        "overall_restoration_need": "medium"
+      },
+      "correction_scores": {
+        "sun_glint": 0.0,
+        "refraction": 0.0,
+        "caustics": 0.0,
+        "turbidity": 4.8,
+        "light_absorption": 5.4
+      },
+      "correction_plan": [
+        {
+          "distortion": "light_absorption",
+          "severity": "high",
+          "confidence": 0.9,
+          "base_priority": 2,
+          "severity_score": 3,
+          "correction_score": 5.4,
+          "rank": 1
+        },
+        {
+          "distortion": "turbidity",
+          "severity": "medium",
+          "confidence": 0.8,
+          "base_priority": 3,
+          "severity_score": 2,
+          "correction_score": 4.8,
+          "rank": 2
+        }
+      ],
+      "max_correction_score": 5.4,
+      "total_correction_score": 10.2,
+      "selection_rank": 5
+    },
+    {
+      "image_id": "0487_k",
+      "image_path": "data/merged/images/0487_k.png",
+      "assessment_prompt_id": "P0_direct_baseline",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 3,
+        "exact_accuracy": 0.6,
+        "within_one_matches": 4,
+        "within_one_accuracy": 0.8,
+        "severity_mae": 0.6,
+        "gt_active_distortions": 4
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "none",
+        "refraction": "high",
+        "caustics": "medium",
+        "turbidity": "low",
+        "light_absorption": "low"
+      },
+      "diagnosis": {
+        "image_id": "0487_k",
+        "distortions": {
+          "caustics": {
+            "severity": "low",
+            "confidence": 0.8,
+            "evidence": "wavy light patterns on seabed"
+          },
+          "refraction": {
+            "severity": "low",
+            "confidence": 0.7,
+            "evidence": "distorted seabed shapes"
+          },
+          "sun_glint": {
+            "severity": "none",
+            "confidence": 0.1,
+            "evidence": "no bright reflective highlights"
+          },
+          "turbidity": {
+            "severity": "low",
+            "confidence": 0.6,
+            "evidence": "slight blurring of seabed features"
+          },
+          "light_absorption": {
+            "severity": "low",
+            "confidence": 0.5,
+            "evidence": "color fades with depth"
+          }
+        },
+        "dominant_distortion": "caustics",
+        "overall_restoration_need": "low"
+      },
+      "correction_scores": {
+        "sun_glint": 0.0,
+        "refraction": 2.8,
+        "caustics": 2.4,
+        "turbidity": 1.8,
+        "light_absorption": 1.0
+      },
+      "correction_plan": [
+        {
+          "distortion": "refraction",
+          "severity": "low",
+          "confidence": 0.7,
+          "base_priority": 4,
+          "severity_score": 1,
+          "correction_score": 2.8,
+          "rank": 1
+        },
+        {
+          "distortion": "caustics",
+          "severity": "low",
+          "confidence": 0.8,
+          "base_priority": 3,
+          "severity_score": 1,
+          "correction_score": 2.4,
+          "rank": 2
+        },
+        {
+          "distortion": "turbidity",
+          "severity": "low",
+          "confidence": 0.6,
+          "base_priority": 3,
+          "severity_score": 1,
+          "correction_score": 1.8,
+          "rank": 3
+        },
+        {
+          "distortion": "light_absorption",
+          "severity": "low",
+          "confidence": 0.5,
+          "base_priority": 2,
+          "severity_score": 1,
+          "correction_score": 1.0,
+          "rank": 4
+        }
+      ],
+      "max_correction_score": 2.8,
+      "total_correction_score": 8.0,
+      "selection_rank": 6
+    },
+    {
+      "image_id": "0360_s",
+      "image_path": "data/merged/images/0360_s.png",
+      "assessment_prompt_id": "P0_direct_baseline",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 3,
+        "exact_accuracy": 0.6,
+        "within_one_matches": 4,
+        "within_one_accuracy": 0.8,
+        "severity_mae": 0.8,
+        "gt_active_distortions": 4
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "high",
+        "refraction": "high",
+        "caustics": "none",
+        "turbidity": "high",
+        "light_absorption": "medium"
+      },
+      "diagnosis": {
+        "image_id": "0360_s",
+        "distortions": {
+          "caustics": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no bright lens-like patterns"
+          },
+          "refraction": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no warped shapes or lines"
+          },
+          "sun_glint": {
+            "severity": "high",
+            "confidence": 0.95,
+            "evidence": "bright scattered specks on dark water"
+          },
+          "turbidity": {
+            "severity": "medium",
+            "confidence": 0.85,
+            "evidence": "hazy water with reduced clarity"
+          },
+          "light_absorption": {
+            "severity": "medium",
+            "confidence": 0.8,
+            "evidence": "darkening with depth"
+          }
+        },
+        "dominant_distortion": "sun_glint",
+        "overall_restoration_need": "medium"
+      },
+      "correction_scores": {
+        "sun_glint": 14.25,
+        "refraction": 0.0,
+        "caustics": 0.0,
+        "turbidity": 5.1,
+        "light_absorption": 3.2
+      },
+      "correction_plan": [
+        {
+          "distortion": "sun_glint",
+          "severity": "high",
+          "confidence": 0.95,
+          "base_priority": 5,
+          "severity_score": 3,
+          "correction_score": 14.25,
+          "rank": 1
+        },
+        {
+          "distortion": "turbidity",
+          "severity": "medium",
+          "confidence": 0.85,
+          "base_priority": 3,
+          "severity_score": 2,
+          "correction_score": 5.1,
+          "rank": 2
+        },
+        {
+          "distortion": "light_absorption",
+          "severity": "medium",
+          "confidence": 0.8,
+          "base_priority": 2,
+          "severity_score": 2,
+          "correction_score": 3.2,
+          "rank": 3
+        }
+      ],
+      "max_correction_score": 14.25,
+      "total_correction_score": 22.55,
+      "selection_rank": 7
+    },
+    {
+      "image_id": "0030_s",
+      "image_path": "data/merged/images/0030_s.png",
+      "assessment_prompt_id": "P0_direct_baseline",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 3,
+        "exact_accuracy": 0.6,
+        "within_one_matches": 4,
+        "within_one_accuracy": 0.8,
+        "severity_mae": 0.8,
+        "gt_active_distortions": 4
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "high",
+        "refraction": "high",
+        "caustics": "none",
+        "turbidity": "low",
+        "light_absorption": "low"
+      },
+      "diagnosis": {
+        "image_id": "0030_s",
+        "distortions": {
+          "caustics": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no bright lens-like patterns"
+          },
+          "refraction": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no visible bending of lines"
+          },
+          "sun_glint": {
+            "severity": "high",
+            "confidence": 0.95,
+            "evidence": "intense bright speckles on water surface"
+          },
+          "turbidity": {
+            "severity": "low",
+            "confidence": 0.7,
+            "evidence": "slight haze in water"
+          },
+          "light_absorption": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no color gradient with depth"
+          }
+        },
+        "dominant_distortion": "sun_glint",
+        "overall_restoration_need": "medium"
+      },
+      "correction_scores": {
+        "sun_glint": 14.25,
+        "refraction": 0.0,
+        "caustics": 0.0,
+        "turbidity": 2.1,
+        "light_absorption": 0.0
+      },
+      "correction_plan": [
+        {
+          "distortion": "sun_glint",
+          "severity": "high",
+          "confidence": 0.95,
+          "base_priority": 5,
+          "severity_score": 3,
+          "correction_score": 14.25,
+          "rank": 1
+        },
+        {
+          "distortion": "turbidity",
+          "severity": "low",
+          "confidence": 0.7,
+          "base_priority": 3,
+          "severity_score": 1,
+          "correction_score": 2.1,
+          "rank": 2
+        }
+      ],
+      "max_correction_score": 14.25,
+      "total_correction_score": 16.35,
+      "selection_rank": 8
+    },
+    {
+      "image_id": "0866_k",
+      "image_path": "data/merged/images/0866_k.png",
+      "assessment_prompt_id": "P0_direct_baseline",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 3,
+        "exact_accuracy": 0.6,
+        "within_one_matches": 4,
+        "within_one_accuracy": 0.8,
+        "severity_mae": 0.8,
+        "gt_active_distortions": 3
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "none",
+        "refraction": "high",
+        "caustics": "high",
+        "turbidity": "none",
+        "light_absorption": "low"
+      },
+      "diagnosis": {
+        "image_id": "0866_k",
+        "distortions": {
+          "caustics": {
+            "severity": "high",
+            "confidence": 0.95,
+            "evidence": "intense bright patterns resembling light focusing"
+          },
+          "refraction": {
+            "severity": "none",
+            "confidence": 0.05,
+            "evidence": "no visible bending of lines or shapes"
+          },
+          "sun_glint": {
+            "severity": "none",
+            "confidence": 0.05,
+            "evidence": "no specular reflection visible"
+          },
+          "turbidity": {
+            "severity": "low",
+            "confidence": 0.7,
+            "evidence": "slight haze in water clarity"
+          },
+          "light_absorption": {
+            "severity": "low",
+            "confidence": 0.7,
+            "evidence": "color fading with depth"
+          }
+        },
+        "dominant_distortion": "caustics",
+        "overall_restoration_need": "medium"
+      },
+      "correction_scores": {
+        "sun_glint": 0.0,
+        "refraction": 0.0,
+        "caustics": 8.55,
+        "turbidity": 2.1,
+        "light_absorption": 1.4
+      },
+      "correction_plan": [
+        {
+          "distortion": "caustics",
+          "severity": "high",
+          "confidence": 0.95,
+          "base_priority": 3,
+          "severity_score": 3,
+          "correction_score": 8.55,
+          "rank": 1
+        },
+        {
+          "distortion": "turbidity",
+          "severity": "low",
+          "confidence": 0.7,
+          "base_priority": 3,
+          "severity_score": 1,
+          "correction_score": 2.1,
+          "rank": 2
+        },
+        {
+          "distortion": "light_absorption",
+          "severity": "low",
+          "confidence": 0.7,
+          "base_priority": 2,
+          "severity_score": 1,
+          "correction_score": 1.4,
+          "rank": 3
+        }
+      ],
+      "max_correction_score": 8.55,
+      "total_correction_score": 12.05,
+      "selection_rank": 9
+    },
+    {
+      "image_id": "0897_k",
+      "image_path": "data/merged/images/0897_k.png",
+      "assessment_prompt_id": "P0_direct_baseline",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 3,
+        "exact_accuracy": 0.6,
+        "within_one_matches": 4,
+        "within_one_accuracy": 0.8,
+        "severity_mae": 0.8,
+        "gt_active_distortions": 4
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "none",
+        "refraction": "high",
+        "caustics": "high",
+        "turbidity": "low",
+        "light_absorption": "medium"
+      },
+      "diagnosis": {
+        "image_id": "0897_k",
+        "distortions": {
+          "caustics": {
+            "severity": "high",
+            "confidence": 0.95,
+            "evidence": "密集的网状亮纹"
+          },
+          "refraction": {
+            "severity": "none",
+            "confidence": 0.05,
+            "evidence": "无明显折射变形"
+          },
+          "sun_glint": {
+            "severity": "none",
+            "confidence": 0.05,
+            "evidence": "无镜面反射高光"
+          },
+          "turbidity": {
+            "severity": "low",
+            "confidence": 0.7,
+            "evidence": "水下底质部分可见"
+          },
+          "light_absorption": {
+            "severity": "low",
+            "confidence": 0.7,
+            "evidence": "水体颜色渐变"
+          }
+        },
+        "dominant_distortion": "caustics",
+        "overall_restoration_need": "medium"
+      },
+      "correction_scores": {
+        "sun_glint": 0.0,
+        "refraction": 0.0,
+        "caustics": 8.55,
+        "turbidity": 2.1,
+        "light_absorption": 1.4
+      },
+      "correction_plan": [
+        {
+          "distortion": "caustics",
+          "severity": "high",
+          "confidence": 0.95,
+          "base_priority": 3,
+          "severity_score": 3,
+          "correction_score": 8.55,
+          "rank": 1
+        },
+        {
+          "distortion": "turbidity",
+          "severity": "low",
+          "confidence": 0.7,
+          "base_priority": 3,
+          "severity_score": 1,
+          "correction_score": 2.1,
+          "rank": 2
+        },
+        {
+          "distortion": "light_absorption",
+          "severity": "low",
+          "confidence": 0.7,
+          "base_priority": 2,
+          "severity_score": 1,
+          "correction_score": 1.4,
+          "rank": 3
+        }
+      ],
+      "max_correction_score": 8.55,
+      "total_correction_score": 12.05,
+      "selection_rank": 10
+    }
+  ]
+}

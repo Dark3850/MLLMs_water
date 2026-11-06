@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "prompt_set": "frozen_compact_non_llm_restoration_v1",
+  "derived_from": "prompts/restoration/internvlu_restoration_prompts.json",
+  "derivation_policy": "Preserve the four experimental intents and prompt IDs while removing model-specific reasoning claims and rendering each instruction within PromptFix's 77-token CLIP limit.",
+  "shared_constraints": [
+    "Use only the precomputed diagnosis and priority order; do not perform a new assessment.",
+    "Preserve source viewpoint, crop, dimensions, geometry, objects, and fine seabed structure.",
+    "Do not add, remove, relocate, or invent scene content.",
+    "Return only the restored image."
+  ],
+  "prompts": [
+    {
+      "prompt_id": "R0_priority_direct",
+      "idea": "Concise priority-guided direct restoration.",
+      "instruction_template": "Restore this UAV shallow-water image. Correct only these diagnosed artifacts in order: {{ORDERED_LABELS}}. Preserve viewpoint, crop, geometry, objects, seabed texture, and natural colors. Do not invent or remove content."
+    },
+    {
+      "prompt_id": "R1_expert_optics",
+      "idea": "Physically conservative shallow-water optics restoration.",
+      "instruction_template": "Perform physically conservative UAV through-water restoration. In order, correct: {{ORDERED_LABELS}}. Suppress optical artifacts and haze without altering seabed geometry or real objects. Preserve radiometric realism and never hallucinate hidden detail."
+    },
+    {
+      "prompt_id": "R2_reasoning_guided",
+      "idea": "Execute the already-computed restoration plan without requesting model reasoning.",
+      "instruction_template": "Apply this fixed restoration plan to the UAV image: {{ORDERED_LABELS}}. Follow the listed order and conservative strengths. Preserve the identical scene, crop, geometry, objects, and fine boundaries. Output only the restored image."
+    },
+    {
+      "prompt_id": "R3_conservative_constraints",
+      "idea": "Minimum-change evidence-preserving restoration.",
+      "instruction_template": "Make the minimum pixel changes needed to correct: {{ORDERED_LABELS}}. Keep unaffected regions unchanged. Preserve the exact UAV viewpoint, crop, geometry, object positions, seabed topology, and texture. Never invent detail or apply generic beautification."
+    }
+  ],
+  "promptfix_auxiliary_template": "UAV shallow-water image with diagnosed {{ORDERED_LABELS}}. The target is the identical scene without these water-induced artifacts. Preserve all content, crop, and geometry."
+}

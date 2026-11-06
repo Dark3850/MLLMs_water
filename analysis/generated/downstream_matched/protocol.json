@@ -1,0 +1,51 @@
+{
+  "selection_sha256": "6b4bc6cd1a33de3d4a2b75832a619ea8a72d0c918f92cb651189d3e36e1b59b9",
+  "checkpoint_sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+  "sam_source_commit": "dca509fe793f601edb92606367a655c15ac00fdf",
+  "sam_params": {
+    "points_per_side": 32,
+    "points_per_batch": 16,
+    "pred_iou_thresh": 0.88,
+    "stability_score_thresh": 0.95,
+    "stability_score_offset": 1.0,
+    "box_nms_thresh": 0.7,
+    "crop_n_layers": 0,
+    "crop_nms_thresh": 0.7,
+    "crop_overlap_ratio": 0.3413333333333333,
+    "crop_n_points_downscale_factor": 1,
+    "min_mask_region_area": 0,
+    "output_mode": "binary_mask"
+  },
+  "sift_params": {
+    "nfeatures": 0,
+    "nOctaveLayers": 3,
+    "contrastThreshold": 0.04,
+    "edgeThreshold": 10,
+    "sigma": 1.6
+  },
+  "seed": 20260912,
+  "ratio_test": 0.75,
+  "mutual_matches": true,
+  "homography_ransac_threshold_pixels": 5.0,
+  "homography_max_iters": 2000,
+  "homography_confidence": 0.995,
+  "mask_matching_iou_threshold": 0.5,
+  "size_policy": "Resize RGB input/output to each paired GT grid with PIL Lanczos; no registration or enhancement.",
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce GTX 1080 Ti",
+  "torch": "2.6.0+cu124",
+  "opencv": "4.11.0",
+  "numpy": "2.2.2",
+  "pillow": "11.1.0",
+  "selection": "Frozen shared100 analysis; selection and counts validated against the completed runs.",
+  "assembly_sources": [
+    {
+      "path": "6a7b3006f0eb75529cd37881/generated/mammoth_cohort_fix/before_adoption/generated/downstream_matched",
+      "metrics_sha256": "a76b86a0b7f1071d56fba72f21847458e12026b5c33a50c980424eeb41451236"
+    },
+    {
+      "path": "6a7b3006f0eb75529cd37881/generated/mammoth_cohort_fix/downstream_matched_two",
+      "metrics_sha256": "2c9d2186657ea496aad8096a89c85ea3c569e6c469a70cb8744819110fbcd4d2"
+    }
+  ]
+}

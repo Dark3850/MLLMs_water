@@ -1,0 +1,241 @@
+dataset,entity,distortion,severity,percentage,n
+KAUSTics,Humans,caustics,none,0.0,1800
+KAUSTics,BAGEL,caustics,none,100.0,600
+KAUSTics,InternVL-U 4B,caustics,none,81.83333333333334,600
+KAUSTics,MammothModa2,caustics,none,19.166666666666668,600
+KAUSTics,S1-Omni-Image 54B,caustics,none,45.83333333333333,600
+KAUSTics,SenseNova-U1 8B,caustics,none,0.16666666666666669,600
+KAUSTics,Humans,caustics,low,0.05555555555555555,1800
+KAUSTics,BAGEL,caustics,low,0.0,600
+KAUSTics,InternVL-U 4B,caustics,low,16.166666666666664,600
+KAUSTics,MammothModa2,caustics,low,64.5,600
+KAUSTics,S1-Omni-Image 54B,caustics,low,0.0,600
+KAUSTics,SenseNova-U1 8B,caustics,low,0.0,600
+KAUSTics,Humans,caustics,medium,11.277777777777779,1800
+KAUSTics,BAGEL,caustics,medium,0.0,600
+KAUSTics,InternVL-U 4B,caustics,medium,0.0,600
+KAUSTics,MammothModa2,caustics,medium,0.0,600
+KAUSTics,S1-Omni-Image 54B,caustics,medium,9.833333333333332,600
+KAUSTics,SenseNova-U1 8B,caustics,medium,41.16666666666667,600
+KAUSTics,Humans,caustics,high,88.66666666666667,1800
+KAUSTics,BAGEL,caustics,high,0.0,600
+KAUSTics,InternVL-U 4B,caustics,high,2.0,600
+KAUSTics,MammothModa2,caustics,high,16.333333333333332,600
+KAUSTics,S1-Omni-Image 54B,caustics,high,44.333333333333336,600
+KAUSTics,SenseNova-U1 8B,caustics,high,58.666666666666664,600
+Sea-Undistort,Humans,caustics,none,100.0,1200
+Sea-Undistort,BAGEL,caustics,none,100.0,400
+Sea-Undistort,InternVL-U 4B,caustics,none,77.5,400
+Sea-Undistort,MammothModa2,caustics,none,94.0,400
+Sea-Undistort,S1-Omni-Image 54B,caustics,none,80.75,400
+Sea-Undistort,SenseNova-U1 8B,caustics,none,37.25,400
+Sea-Undistort,Humans,caustics,low,0.0,1200
+Sea-Undistort,BAGEL,caustics,low,0.0,400
+Sea-Undistort,InternVL-U 4B,caustics,low,18.5,400
+Sea-Undistort,MammothModa2,caustics,low,5.0,400
+Sea-Undistort,S1-Omni-Image 54B,caustics,low,1.5,400
+Sea-Undistort,SenseNova-U1 8B,caustics,low,0.0,400
+Sea-Undistort,Humans,caustics,medium,0.0,1200
+Sea-Undistort,BAGEL,caustics,medium,0.0,400
+Sea-Undistort,InternVL-U 4B,caustics,medium,0.0,400
+Sea-Undistort,MammothModa2,caustics,medium,0.0,400
+Sea-Undistort,S1-Omni-Image 54B,caustics,medium,10.75,400
+Sea-Undistort,SenseNova-U1 8B,caustics,medium,42.75,400
+Sea-Undistort,Humans,caustics,high,0.0,1200
+Sea-Undistort,BAGEL,caustics,high,0.0,400
+Sea-Undistort,InternVL-U 4B,caustics,high,4.0,400
+Sea-Undistort,MammothModa2,caustics,high,1.0,400
+Sea-Undistort,S1-Omni-Image 54B,caustics,high,7.000000000000001,400
+Sea-Undistort,SenseNova-U1 8B,caustics,high,20.0,400
+KAUSTics,Humans,refraction,none,0.2222222222222222,1800
+KAUSTics,BAGEL,refraction,none,41.0,600
+KAUSTics,InternVL-U 4B,refraction,none,95.33333333333334,600
+KAUSTics,MammothModa2,refraction,none,33.33333333333333,600
+KAUSTics,S1-Omni-Image 54B,refraction,none,52.666666666666664,600
+KAUSTics,SenseNova-U1 8B,refraction,none,18.833333333333332,600
+KAUSTics,Humans,refraction,low,33.94444444444444,1800
+KAUSTics,BAGEL,refraction,low,0.0,600
+KAUSTics,InternVL-U 4B,refraction,low,4.666666666666667,600
+KAUSTics,MammothModa2,refraction,low,65.83333333333333,600
+KAUSTics,S1-Omni-Image 54B,refraction,low,9.666666666666666,600
+KAUSTics,SenseNova-U1 8B,refraction,low,22.666666666666664,600
+KAUSTics,Humans,refraction,medium,14.222222222222221,1800
+KAUSTics,BAGEL,refraction,medium,0.0,600
+KAUSTics,InternVL-U 4B,refraction,medium,0.0,600
+KAUSTics,MammothModa2,refraction,medium,0.8333333333333334,600
+KAUSTics,S1-Omni-Image 54B,refraction,medium,37.666666666666664,600
+KAUSTics,SenseNova-U1 8B,refraction,medium,58.5,600
+KAUSTics,Humans,refraction,high,51.61111111111111,1800
+KAUSTics,BAGEL,refraction,high,59.0,600
+KAUSTics,InternVL-U 4B,refraction,high,0.0,600
+KAUSTics,MammothModa2,refraction,high,0.0,600
+KAUSTics,S1-Omni-Image 54B,refraction,high,0.0,600
+KAUSTics,SenseNova-U1 8B,refraction,high,0.0,600
+Sea-Undistort,Humans,refraction,none,11.166666666666666,1200
+Sea-Undistort,BAGEL,refraction,none,100.0,400
+Sea-Undistort,InternVL-U 4B,refraction,none,95.0,400
+Sea-Undistort,MammothModa2,refraction,none,89.0,400
+Sea-Undistort,S1-Omni-Image 54B,refraction,none,80.75,400
+Sea-Undistort,SenseNova-U1 8B,refraction,none,22.75,400
+Sea-Undistort,Humans,refraction,low,19.0,1200
+Sea-Undistort,BAGEL,refraction,low,0.0,400
+Sea-Undistort,InternVL-U 4B,refraction,low,3.75,400
+Sea-Undistort,MammothModa2,refraction,low,11.0,400
+Sea-Undistort,S1-Omni-Image 54B,refraction,low,14.000000000000002,400
+Sea-Undistort,SenseNova-U1 8B,refraction,low,55.50000000000001,400
+Sea-Undistort,Humans,refraction,medium,22.166666666666668,1200
+Sea-Undistort,BAGEL,refraction,medium,0.0,400
+Sea-Undistort,InternVL-U 4B,refraction,medium,1.25,400
+Sea-Undistort,MammothModa2,refraction,medium,0.0,400
+Sea-Undistort,S1-Omni-Image 54B,refraction,medium,5.25,400
+Sea-Undistort,SenseNova-U1 8B,refraction,medium,21.75,400
+Sea-Undistort,Humans,refraction,high,47.66666666666667,1200
+Sea-Undistort,BAGEL,refraction,high,0.0,400
+Sea-Undistort,InternVL-U 4B,refraction,high,0.0,400
+Sea-Undistort,MammothModa2,refraction,high,0.0,400
+Sea-Undistort,S1-Omni-Image 54B,refraction,high,0.0,400
+Sea-Undistort,SenseNova-U1 8B,refraction,high,0.0,400
+KAUSTics,Humans,sun_glint,none,97.33333333333334,1800
+KAUSTics,BAGEL,sun_glint,none,100.0,600
+KAUSTics,InternVL-U 4B,sun_glint,none,98.16666666666667,600
+KAUSTics,MammothModa2,sun_glint,none,79.5,600
+KAUSTics,S1-Omni-Image 54B,sun_glint,none,87.5,600
+KAUSTics,SenseNova-U1 8B,sun_glint,none,97.33333333333334,600
+KAUSTics,Humans,sun_glint,low,2.611111111111111,1800
+KAUSTics,BAGEL,sun_glint,low,0.0,600
+KAUSTics,InternVL-U 4B,sun_glint,low,1.8333333333333333,600
+KAUSTics,MammothModa2,sun_glint,low,14.166666666666666,600
+KAUSTics,S1-Omni-Image 54B,sun_glint,low,10.0,600
+KAUSTics,SenseNova-U1 8B,sun_glint,low,2.5,600
+KAUSTics,Humans,sun_glint,medium,0.05555555555555555,1800
+KAUSTics,BAGEL,sun_glint,medium,0.0,600
+KAUSTics,InternVL-U 4B,sun_glint,medium,0.0,600
+KAUSTics,MammothModa2,sun_glint,medium,6.333333333333334,600
+KAUSTics,S1-Omni-Image 54B,sun_glint,medium,0.16666666666666669,600
+KAUSTics,SenseNova-U1 8B,sun_glint,medium,0.16666666666666669,600
+KAUSTics,Humans,sun_glint,high,0.0,1800
+KAUSTics,BAGEL,sun_glint,high,0.0,600
+KAUSTics,InternVL-U 4B,sun_glint,high,0.0,600
+KAUSTics,MammothModa2,sun_glint,high,0.0,600
+KAUSTics,S1-Omni-Image 54B,sun_glint,high,2.3333333333333335,600
+KAUSTics,SenseNova-U1 8B,sun_glint,high,0.0,600
+Sea-Undistort,Humans,sun_glint,none,44.0,1200
+Sea-Undistort,BAGEL,sun_glint,none,100.0,400
+Sea-Undistort,InternVL-U 4B,sun_glint,none,82.5,400
+Sea-Undistort,MammothModa2,sun_glint,none,62.0,400
+Sea-Undistort,S1-Omni-Image 54B,sun_glint,none,87.25,400
+Sea-Undistort,SenseNova-U1 8B,sun_glint,none,76.0,400
+Sea-Undistort,Humans,sun_glint,low,9.666666666666666,1200
+Sea-Undistort,BAGEL,sun_glint,low,0.0,400
+Sea-Undistort,InternVL-U 4B,sun_glint,low,8.75,400
+Sea-Undistort,MammothModa2,sun_glint,low,14.000000000000002,400
+Sea-Undistort,S1-Omni-Image 54B,sun_glint,low,3.0,400
+Sea-Undistort,SenseNova-U1 8B,sun_glint,low,9.25,400
+Sea-Undistort,Humans,sun_glint,medium,14.333333333333334,1200
+Sea-Undistort,BAGEL,sun_glint,medium,0.0,400
+Sea-Undistort,InternVL-U 4B,sun_glint,medium,4.0,400
+Sea-Undistort,MammothModa2,sun_glint,medium,1.7500000000000002,400
+Sea-Undistort,S1-Omni-Image 54B,sun_glint,medium,4.25,400
+Sea-Undistort,SenseNova-U1 8B,sun_glint,medium,4.5,400
+Sea-Undistort,Humans,sun_glint,high,32.0,1200
+Sea-Undistort,BAGEL,sun_glint,high,0.0,400
+Sea-Undistort,InternVL-U 4B,sun_glint,high,4.75,400
+Sea-Undistort,MammothModa2,sun_glint,high,22.25,400
+Sea-Undistort,S1-Omni-Image 54B,sun_glint,high,5.5,400
+Sea-Undistort,SenseNova-U1 8B,sun_glint,high,10.25,400
+KAUSTics,Humans,turbidity,none,52.27777777777778,1800
+KAUSTics,BAGEL,turbidity,none,85.16666666666667,600
+KAUSTics,InternVL-U 4B,turbidity,none,1.5,600
+KAUSTics,MammothModa2,turbidity,none,6.833333333333333,600
+KAUSTics,S1-Omni-Image 54B,turbidity,none,33.83333333333333,600
+KAUSTics,SenseNova-U1 8B,turbidity,none,0.0,600
+KAUSTics,Humans,turbidity,low,34.05555555555556,1800
+KAUSTics,BAGEL,turbidity,low,11.0,600
+KAUSTics,InternVL-U 4B,turbidity,low,36.333333333333336,600
+KAUSTics,MammothModa2,turbidity,low,79.66666666666666,600
+KAUSTics,S1-Omni-Image 54B,turbidity,low,48.66666666666667,600
+KAUSTics,SenseNova-U1 8B,turbidity,low,93.16666666666666,600
+KAUSTics,Humans,turbidity,medium,12.222222222222221,1800
+KAUSTics,BAGEL,turbidity,medium,0.0,600
+KAUSTics,InternVL-U 4B,turbidity,medium,26.833333333333332,600
+KAUSTics,MammothModa2,turbidity,medium,13.5,600
+KAUSTics,S1-Omni-Image 54B,turbidity,medium,17.5,600
+KAUSTics,SenseNova-U1 8B,turbidity,medium,6.833333333333333,600
+KAUSTics,Humans,turbidity,high,1.4444444444444444,1800
+KAUSTics,BAGEL,turbidity,high,3.833333333333333,600
+KAUSTics,InternVL-U 4B,turbidity,high,35.333333333333336,600
+KAUSTics,MammothModa2,turbidity,high,0.0,600
+KAUSTics,S1-Omni-Image 54B,turbidity,high,0.0,600
+KAUSTics,SenseNova-U1 8B,turbidity,high,0.0,600
+Sea-Undistort,Humans,turbidity,none,43.083333333333336,1200
+Sea-Undistort,BAGEL,turbidity,none,28.000000000000004,400
+Sea-Undistort,InternVL-U 4B,turbidity,none,9.75,400
+Sea-Undistort,MammothModa2,turbidity,none,0.25,400
+Sea-Undistort,S1-Omni-Image 54B,turbidity,none,12.25,400
+Sea-Undistort,SenseNova-U1 8B,turbidity,none,0.75,400
+Sea-Undistort,Humans,turbidity,low,40.5,1200
+Sea-Undistort,BAGEL,turbidity,low,0.75,400
+Sea-Undistort,InternVL-U 4B,turbidity,low,20.5,400
+Sea-Undistort,MammothModa2,turbidity,low,21.75,400
+Sea-Undistort,S1-Omni-Image 54B,turbidity,low,8.75,400
+Sea-Undistort,SenseNova-U1 8B,turbidity,low,28.749999999999996,400
+Sea-Undistort,Humans,turbidity,medium,11.333333333333332,1200
+Sea-Undistort,BAGEL,turbidity,medium,0.0,400
+Sea-Undistort,InternVL-U 4B,turbidity,medium,28.999999999999996,400
+Sea-Undistort,MammothModa2,turbidity,medium,62.74999999999999,400
+Sea-Undistort,S1-Omni-Image 54B,turbidity,medium,48.25,400
+Sea-Undistort,SenseNova-U1 8B,turbidity,medium,67.0,400
+Sea-Undistort,Humans,turbidity,high,5.083333333333333,1200
+Sea-Undistort,BAGEL,turbidity,high,71.25,400
+Sea-Undistort,InternVL-U 4B,turbidity,high,40.75,400
+Sea-Undistort,MammothModa2,turbidity,high,15.25,400
+Sea-Undistort,S1-Omni-Image 54B,turbidity,high,30.75,400
+Sea-Undistort,SenseNova-U1 8B,turbidity,high,3.5000000000000004,400
+KAUSTics,Humans,light_absorption,none,8.444444444444445,1800
+KAUSTics,BAGEL,light_absorption,none,100.0,600
+KAUSTics,InternVL-U 4B,light_absorption,none,66.5,600
+KAUSTics,MammothModa2,light_absorption,none,20.666666666666668,600
+KAUSTics,S1-Omni-Image 54B,light_absorption,none,39.166666666666664,600
+KAUSTics,SenseNova-U1 8B,light_absorption,none,0.16666666666666669,600
+KAUSTics,Humans,light_absorption,low,39.72222222222222,1800
+KAUSTics,BAGEL,light_absorption,low,0.0,600
+KAUSTics,InternVL-U 4B,light_absorption,low,18.833333333333332,600
+KAUSTics,MammothModa2,light_absorption,low,77.33333333333333,600
+KAUSTics,S1-Omni-Image 54B,light_absorption,low,48.333333333333336,600
+KAUSTics,SenseNova-U1 8B,light_absorption,low,56.833333333333336,600
+KAUSTics,Humans,light_absorption,medium,26.833333333333332,1800
+KAUSTics,BAGEL,light_absorption,medium,0.0,600
+KAUSTics,InternVL-U 4B,light_absorption,medium,14.666666666666666,600
+KAUSTics,MammothModa2,light_absorption,medium,2.0,600
+KAUSTics,S1-Omni-Image 54B,light_absorption,medium,12.5,600
+KAUSTics,SenseNova-U1 8B,light_absorption,medium,43.0,600
+KAUSTics,Humans,light_absorption,high,25.0,1800
+KAUSTics,BAGEL,light_absorption,high,0.0,600
+KAUSTics,InternVL-U 4B,light_absorption,high,0.0,600
+KAUSTics,MammothModa2,light_absorption,high,0.0,600
+KAUSTics,S1-Omni-Image 54B,light_absorption,high,0.0,600
+KAUSTics,SenseNova-U1 8B,light_absorption,high,0.0,600
+Sea-Undistort,Humans,light_absorption,none,9.666666666666666,1200
+Sea-Undistort,BAGEL,light_absorption,none,94.5,400
+Sea-Undistort,InternVL-U 4B,light_absorption,none,48.5,400
+Sea-Undistort,MammothModa2,light_absorption,none,1.7500000000000002,400
+Sea-Undistort,S1-Omni-Image 54B,light_absorption,none,24.0,400
+Sea-Undistort,SenseNova-U1 8B,light_absorption,none,0.75,400
+Sea-Undistort,Humans,light_absorption,low,25.833333333333336,1200
+Sea-Undistort,BAGEL,light_absorption,low,0.0,400
+Sea-Undistort,InternVL-U 4B,light_absorption,low,22.0,400
+Sea-Undistort,MammothModa2,light_absorption,low,35.25,400
+Sea-Undistort,S1-Omni-Image 54B,light_absorption,low,13.5,400
+Sea-Undistort,SenseNova-U1 8B,light_absorption,low,24.75,400
+Sea-Undistort,Humans,light_absorption,medium,35.0,1200
+Sea-Undistort,BAGEL,light_absorption,medium,0.0,400
+Sea-Undistort,InternVL-U 4B,light_absorption,medium,27.250000000000004,400
+Sea-Undistort,MammothModa2,light_absorption,medium,37.25,400
+Sea-Undistort,S1-Omni-Image 54B,light_absorption,medium,48.75,400
+Sea-Undistort,SenseNova-U1 8B,light_absorption,medium,47.0,400
+Sea-Undistort,Humans,light_absorption,high,29.5,1200
+Sea-Undistort,BAGEL,light_absorption,high,5.5,400
+Sea-Undistort,InternVL-U 4B,light_absorption,high,2.25,400
+Sea-Undistort,MammothModa2,light_absorption,high,25.75,400
+Sea-Undistort,S1-Omni-Image 54B,light_absorption,high,13.750000000000002,400
+Sea-Undistort,SenseNova-U1 8B,light_absorption,high,27.500000000000004,400

@@ -1,0 +1,81 @@
+{
+  "selection_metric": "Mean five-distortion pooled presence balanced accuracy",
+  "selection_scope": "All 1000 images; best of P0--P3 per model; descriptive, not held out",
+  "prompt_of": {
+    "BAGEL": "P0_direct_baseline",
+    "InternVL-U 4B": "P3_decomposed_checklist",
+    "MammothModa2": "P1_expert_role",
+    "S1-Omni-Image 54B": "P1_expert_role",
+    "SenseNova-U1 8B": "P1_expert_role"
+  },
+  "bootstrap_selection": "Prompts fixed; intervals do not correct for prompt selection",
+  "exclusion_analysis": "Remove caustics from macro average; retain same images, ratings and prompts",
+  "restoration_runs": "Unchanged; original diagnosis inputs retained",
+  "sources": {
+    "GT_Interface_Estimation/labels/ground_truth_labels_all_annotators.csv": "c6a0fd056e05abfa5ca7aa0267e4b16668c948c3ddc15621f1ddaf0dde124c5a",
+    "results/json/bagel_7b_mot_full1000_v1.jsonl": "7e58e6aee1d7d9c80ba6a8ab126b3e4608137ec600137784cc22d90d58d62fc4",
+    "results/json/internvlu_4b_full1000_v1.jsonl": "5f32c8f3dd173eb62e8cc3cb256df1e1e7c23ecf65b8e4e8ffbb5766e06b2575",
+    "results/json/mammothmoda2_dev_full1000_merged_v1.jsonl": "ba31bdeacb4f05c8f50d17834abc912ee2f5d9344c51314cd275449ae037dd6f",
+    "results/json/s1_omni_image_54b_full1000_v1.jsonl": "5cb662fdea6049c598dece1ae606f4a31c5eae8758283b42e86eabfb938b5887",
+    "results/json/sensenova_u1_8b_mot_sft_full1000_v1.jsonl": "d1b91e71859e50053a0d1324b48deffa1be92ea1c0d7239c58b612f5331de723"
+  },
+  "figure5": {
+    "source": "6a7b3006f0eb75529cd37881/generated/best_prompt_assessment/all_prompts_by_distortion.csv",
+    "sha256": "4bf50a867300c5e0a63ad077e8f9cbdeb2ab460d025ddab2c5a81f086dabbaf3",
+    "bold_rule": "Maximum unrounded model score within each metric/prompt/distortion column; exact ties retained.",
+    "cell_text_color": "white",
+    "matrix_inches": 1.3,
+    "horizontal_gap_inches": 0.09,
+    "vertical_gap_inches": 0.09,
+    "colorbar_height_inches": 4.08,
+    "cell_font_points": 6.2
+  },
+  "confusion_matrices": {
+    "sources": [
+      {
+        "path": "GT_Interface_Estimation/labels/ground_truth_labels_all_annotators.csv",
+        "sha256": "c6a0fd056e05abfa5ca7aa0267e4b16668c948c3ddc15621f1ddaf0dde124c5a"
+      },
+      {
+        "path": "results/json/bagel_7b_mot_full1000_v1.jsonl",
+        "sha256": "7e58e6aee1d7d9c80ba6a8ab126b3e4608137ec600137784cc22d90d58d62fc4"
+      },
+      {
+        "path": "results/json/internvlu_4b_full1000_v1.jsonl",
+        "sha256": "5f32c8f3dd173eb62e8cc3cb256df1e1e7c23ecf65b8e4e8ffbb5766e06b2575"
+      },
+      {
+        "path": "results/json/mammothmoda2_dev_full1000_merged_v1.jsonl",
+        "sha256": "ba31bdeacb4f05c8f50d17834abc912ee2f5d9344c51314cd275449ae037dd6f"
+      },
+      {
+        "path": "results/json/s1_omni_image_54b_full1000_v1.jsonl",
+        "sha256": "5cb662fdea6049c598dece1ae606f4a31c5eae8758283b42e86eabfb938b5887"
+      },
+      {
+        "path": "results/json/sensenova_u1_8b_mot_sft_full1000_v1.jsonl",
+        "sha256": "d1b91e71859e50053a0d1324b48deffa1be92ea1c0d7239c58b612f5331de723"
+      }
+    ],
+    "bold_rule": "Highest unrounded diagonal (correct-class) rate across models for each distortion and human severity; exact ties retained.",
+    "cell_text_color": "white",
+    "cell_font_points": 5.8,
+    "tick_font_points": 6.8,
+    "cell_text_outline_points": 0,
+    "matrix_alpha": 1,
+    "palette": "viridis, original mild 0.88 tint precomposed over gray 0.12",
+    "format": "PDF",
+    "distortion_label_weight": "bold",
+    "human_range_x_inches": 0.3,
+    "shared_axis_labels": [
+      "Model Prediction",
+      "Human range"
+    ],
+    "shared_axis_label_weight": "bold",
+    "heading_font_points": 7.0,
+    "heading_lines": 2,
+    "matrix_inches": 1.04,
+    "colorbar_height_inches": 5.62,
+    "values": "generated/figure_revisions/figure14_values_and_bold.csv"
+  }
+}

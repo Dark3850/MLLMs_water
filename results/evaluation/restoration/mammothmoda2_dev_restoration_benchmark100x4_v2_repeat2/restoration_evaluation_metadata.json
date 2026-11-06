@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "run_label": "mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2",
+  "model_label_override": "MammothModa2-Dev",
+  "records": [
+    "results/json/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2.jsonl"
+  ],
+  "record_hashes": {
+    "results/json/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2.jsonl": "f38a8ed965d6e9fe3eab2df3aa442bbda73dbc2a8843d53e89e2690e0d559074"
+  },
+  "gt_dir": "data/restoration_benchmark100/gt",
+  "metrics_requested": [
+    "psnr",
+    "ssim",
+    "ms_ssim",
+    "mae",
+    "rmse",
+    "fsim",
+    "gmsd",
+    "sharpness",
+    "entropy",
+    "colorfulness",
+    "brightness",
+    "contrast",
+    "lpips",
+    "clip_iqa",
+    "brisque"
+  ],
+  "metrics_disabled": {},
+  "metric_info": {
+    "psnr": {
+      "label": "PSNR (dB)",
+      "direction": "higher",
+      "class": "full"
+    },
+    "ssim": {
+      "label": "SSIM",
+      "direction": "higher",
+      "class": "full"
+    },
+    "ms_ssim": {
+      "label": "MS-SSIM",
+      "direction": "higher",
+      "class": "full"
+    },
+    "mae": {
+      "label": "MAE",
+      "direction": "lower",
+      "class": "full"
+    },
+    "rmse": {
+      "label": "RMSE",
+      "direction": "lower",
+      "class": "full"
+    },
+    "fsim": {
+      "label": "FSIM",
+      "direction": "higher",
+      "class": "full"
+    },
+    "gmsd": {
+      "label": "GMSD",
+      "direction": "lower",
+      "class": "full"
+    },
+    "sharpness": {
+      "label": "Sharpness",
+      "direction": "diagnostic",
+      "class": "no_ref"
+    },
+    "entropy": {
+      "label": "Entropy",
+      "direction": "diagnostic",
+      "class": "no_ref"
+    },
+    "colorfulness": {
+      "label": "Colorfulness",
+      "direction": "diagnostic",
+      "class": "no_ref"
+    },
+    "brightness": {
+      "label": "Brightness",
+      "direction": "diagnostic",
+      "class": "no_ref"
+    },
+    "contrast": {
+      "label": "Contrast",
+      "direction": "diagnostic",
+      "class": "no_ref"
+    },
+    "lpips": {
+      "label": "LPIPS",
+      "direction": "lower",
+      "class": "full"
+    },
+    "clip_iqa": {
+      "label": "CLIP-IQA",
+      "direction": "higher",
+      "class": "no_ref"
+    },
+    "brisque": {
+      "label": "BRISQUE",
+      "direction": "lower",
+      "class": "no_ref"
+    }
+  },
+  "device": "cuda",
+  "learned_size": 224,
+  "size_policy": "resize_output",
+  "images": 100,
+  "restorations": 400,
+  "python": "3.10.16",
+  "torch": "2.6.0+cu124",
+  "outputs": {
+    "per_image_csv": "results/evaluation/restoration/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/restoration_metrics_per_image.csv",
+    "aggregate_csv": "results/evaluation/restoration/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/restoration_metrics_aggregate.csv",
+    "full_reference_latex": "results/evaluation/restoration/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/restoration_full_reference_table.tex",
+    "no_reference_latex": "results/evaluation/restoration/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/restoration_no_reference_table.tex",
+    "plots": [
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/full_reference_metrics.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/no_reference_metrics.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/improvement_over_distorted_input.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0507_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0346_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0690_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0378_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0798_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0277_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0460_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0189_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0930_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0106_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0599_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0042_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0837_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0220_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0978_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0008_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0662_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0310_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0412_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0376_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0740_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0154_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0578_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0294_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0421_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0048_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0881_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0198_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0830_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0184_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0415_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0005_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0608_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0365_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0826_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0012_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0408_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0199_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0683_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0174_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0467_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0114_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0720_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0362_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0939_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0396_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0588_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0386_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0918_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0336_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0840_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0101_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0612_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0366_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0865_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0272_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0594_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0075_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0501_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0027_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0705_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0390_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0859_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0398_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0487_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0230_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0952_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0172_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0819_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0026_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0493_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0265_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0596_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0377_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0820_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0077_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0876_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0017_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0880_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0162_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0583_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0074_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0489_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0224_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0704_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0247_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0654_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0064_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0497_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0204_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0767_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0237_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0887_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0105_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0613_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0145_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0422_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0067_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0852_k_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/0312_s_restored_vs_gt.png",
+      "results/plots/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat2/quality_evaluation/restored_vs_gt/all_restored_vs_gt.png"
+    ]
+  },
+  "notes": [
+    "Distorted input is included as the full-reference baseline.",
+    "CLIP-IQA and BRISQUE are no-reference estimators.",
+    "Sharpness, entropy, colorfulness, brightness, and contrast are diagnostics, not monotonic quality scores.",
+    "Pixel metrics use native resolution; learned metrics use a fixed resized copy."
+  ]
+}

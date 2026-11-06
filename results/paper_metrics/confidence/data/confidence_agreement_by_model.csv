@@ -1,0 +1,5 @@
+model,spearman_rho_across_distortions
+InternVL-U 4B,-0.900000
+MammothModa2,-0.700000
+S1-Omni-Image 54B,0.500000
+SenseNova-U1 8B,0.100000

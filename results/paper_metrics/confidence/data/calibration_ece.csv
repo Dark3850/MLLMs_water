@@ -1,0 +1,5 @@
+model,n,expected_calibration_error
+InternVL-U 4B,20000,0.373205
+MammothModa2,20000,0.261184
+S1-Omni-Image 54B,20000,0.413473
+SenseNova-U1 8B,20000,0.316235

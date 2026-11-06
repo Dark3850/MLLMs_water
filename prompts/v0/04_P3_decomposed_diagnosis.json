@@ -1,0 +1,58 @@
+{
+  "prompt_id": "P3_decomposed_diagnosis",
+  "task": "stepwise_distortion_diagnosis",
+  "temperature": 0,
+  "system": "You are an expert evaluator of shallow-water UAV image degradation. Follow the diagnostic checklist internally, but return only the final JSON.",
+  "user": [
+    {
+      "type": "text",
+      "text": "Diagnose the water-induced distortions in this UAV shallow-water image using this checklist:\n\nA. Global radiometry: check for color cast, darkening, attenuation, or loss of contrast.\nB. Local illumination: check for bright caustic networks or localized sun-glint saturation.\nC. Geometry: check for refraction-related displacement, waviness, bending, or unstable object boundaries.\nD. Visibility: check for turbidity, haze, scattering, or poor seabed visibility.\nE. Final classification: assign severity for caustics, refraction, sun glint, turbidity, and light absorption.\n\nReturn only JSON. Do not include chain-of-thought. Use short evidence phrases only."
+    },
+    {
+      "type": "image",
+      "image": "{{IMAGE_INPUT}}"
+    }
+  ],
+  "expected_output_schema": {
+    "image_id": "{{IMAGE_ID}}",
+    "global_radiometry": {
+      "quality": "clear|slightly_degraded|degraded|severely_degraded",
+      "evidence": "short phrase"
+    },
+    "local_illumination": {
+      "quality": "clear|slightly_degraded|degraded|severely_degraded",
+      "evidence": "short phrase"
+    },
+    "geometry": {
+      "quality": "stable|slightly_distorted|distorted|severely_distorted",
+      "evidence": "short phrase"
+    },
+    "visibility": {
+      "quality": "clear|slightly_reduced|reduced|severely_reduced",
+      "evidence": "short phrase"
+    },
+    "distortions": {
+      "caustics": {
+        "severity": "none|low|medium|high",
+        "confidence": 0.0
+      },
+      "refraction": {
+        "severity": "none|low|medium|high",
+        "confidence": 0.0
+      },
+      "sun_glint": {
+        "severity": "none|low|medium|high",
+        "confidence": 0.0
+      },
+      "turbidity": {
+        "severity": "none|low|medium|high",
+        "confidence": 0.0
+      },
+      "light_absorption": {
+        "severity": "none|low|medium|high",
+        "confidence": 0.0
+      }
+    },
+    "dominant_distortion": "caustics|refraction|sun_glint|turbidity|light_absorption|none"
+  }
+}

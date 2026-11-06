@@ -1,0 +1,93 @@
+{
+  "bootstrap_replicates": 1000,
+  "assessment_seed": 20260816,
+  "dataset_counts": {
+    "KAUSTics": 600,
+    "Sea-Undistort": 400
+  },
+  "aggregation": "Same macro-over-distortions estimands as the paper; image bootstrap keeps all 3 raters and 5 distortions together; shared draws across models/prompts.",
+  "restoration_table": "Pooled best metric-specific prompt fixed before dataset split; no within-dataset retuning.",
+  "selection": "Each model: best SSIM improvement prompt per distinct image, then top 3 images in each dataset; evaluation-selected best cases, not representative.",
+  "sources": [
+    {
+      "path": "experiments/prompt_selection_dev.csv",
+      "sha256": "1856f55820542987587d3314e37743977f9ef2345906a021a98359a9f2ec4706"
+    },
+    {
+      "path": "experiments/final_benchmark.csv",
+      "sha256": "192aa92242f64cb2d0188e44b009b6378ded10bc4a8a1a5dcd384767e16c9742"
+    },
+    {
+      "path": "GT_Interface_Estimation/labels/ground_truth_labels_all_annotators.csv",
+      "sha256": "c6a0fd056e05abfa5ca7aa0267e4b16668c948c3ddc15621f1ddaf0dde124c5a"
+    },
+    {
+      "path": "results/json/bagel_7b_mot_full1000_v1.jsonl",
+      "sha256": "7e58e6aee1d7d9c80ba6a8ab126b3e4608137ec600137784cc22d90d58d62fc4"
+    },
+    {
+      "path": "results/json/internvlu_4b_full1000_v1.jsonl",
+      "sha256": "5f32c8f3dd173eb62e8cc3cb256df1e1e7c23ecf65b8e4e8ffbb5766e06b2575"
+    },
+    {
+      "path": "results/json/mammothmoda2_dev_full1000_merged_v1.jsonl",
+      "sha256": "ba31bdeacb4f05c8f50d17834abc912ee2f5d9344c51314cd275449ae037dd6f"
+    },
+    {
+      "path": "results/json/s1_omni_image_54b_full1000_v1.jsonl",
+      "sha256": "5cb662fdea6049c598dece1ae606f4a31c5eae8758283b42e86eabfb938b5887"
+    },
+    {
+      "path": "results/json/sensenova_u1_8b_mot_sft_full1000_v1.jsonl",
+      "sha256": "d1b91e71859e50053a0d1324b48deffa1be92ea1c0d7239c58b612f5331de723"
+    },
+    {
+      "path": "results/paper_metrics/reasoning/data/assessment_reasoning_full.csv",
+      "sha256": "d1a5b5f7033a0ccf3ebbab30d86c5441f5e7c79f66b6eb04e776a64695b6131d"
+    }
+  ],
+  "restoration_sources": [
+    {
+      "model": "BAGEL",
+      "aggregate": "results/evaluation/restoration/bagel_7b_mot_restoration_benchmark100x4_wandb_offline_v2/restoration_metrics_aggregate.csv",
+      "aggregate_sha256": "bc0e6c3d78804069d968ad75481075a354705f0c8dd006ab59304919adb1218c",
+      "per_image_sha256": "a4270e5afa5e8fe421940a3ac8453f495b95a7688ddd5a4b8fa30f7276b834ba"
+    },
+    {
+      "model": "InternVL-U",
+      "aggregate": "results/evaluation/restoration/internvlu_4b_restoration_benchmark100x4_wandb_v1/restoration_metrics_aggregate.csv",
+      "aggregate_sha256": "6ede8bf9756a3e28fc6504921c14ed0d9124653c87f3fd28ead82bd4acf55397",
+      "per_image_sha256": "09de7493f2c0e254763448503d111cf2506fd351d3f8c47bcd0d3e586d7bc03d"
+    },
+    {
+      "model": "MammothModa2",
+      "aggregate": "results/evaluation/restoration/mammothmoda2_dev_restoration_benchmark100x4_v2_repeat1/restoration_metrics_aggregate.csv",
+      "aggregate_sha256": "ece8494b5da2e95eaaca9b337be6711fd4789a63f4e064a35a52e80e8cfa7f63",
+      "per_image_sha256": "8545cb791c40e0afd1e56dae3fa803eb73db409b68de96b0d92cdbdd68939248"
+    },
+    {
+      "model": "S1-Omni-Image",
+      "aggregate": "results/evaluation/restoration/s1_omni_image_54b_restoration_benchmark100x4_wandb_v1/restoration_metrics_aggregate.csv",
+      "aggregate_sha256": "cbbaab427e1ed49f476f928a194f0740c96733d065200601a70feada971e969a",
+      "per_image_sha256": "c6c61d798d96148510a707994f7a7115dcb08da048c0ef4c4545fd0f172d5f90"
+    },
+    {
+      "model": "SenseNova-U1",
+      "aggregate": "results/evaluation/restoration/sensenova_u1_8b_mot_sft_restoration_benchmark100x4_wandb_v1/restoration_metrics_aggregate.csv",
+      "aggregate_sha256": "d2a4ca4be34a96f188a59b29a280b716d0c7b93ae345b721e6eba5a6f2ae76f2",
+      "per_image_sha256": "e15b2f4138895c0aab408496ab6b2fb8cfacdb12c51bed06761afd9eb40e7056"
+    },
+    {
+      "model": "InstructIR",
+      "aggregate": "results/evaluation/restoration/instructir_restoration_benchmark100x4_v1_repeat1/restoration_metrics_aggregate.csv",
+      "aggregate_sha256": "df55872edbb9034245af45f00b4a7a20133958f1237bf59e51c3426d4f5857e3",
+      "per_image_sha256": "759a712f72470bfd70e4c5f84dabc9b0d697da66806913f135a44a195add0828"
+    },
+    {
+      "model": "PromptFix",
+      "aggregate": "results/evaluation/restoration/promptfix_restoration_benchmark100x4_v1_repeat1/restoration_metrics_aggregate.csv",
+      "aggregate_sha256": "d33a1b8ec4de8405a87a7a3538aef1fcf686eccc5e05247cdacbbda6f303f641",
+      "per_image_sha256": "d6a80ec5df218b3b03644096fe105b25c25b942aac6c0cdc57a27c17d9efce47"
+    }
+  ]
+}

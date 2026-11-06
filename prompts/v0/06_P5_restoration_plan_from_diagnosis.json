@@ -1,0 +1,35 @@
+{
+  "prompt_id": "P5_restoration_plan_from_diagnosis",
+  "task": "restoration_planning",
+  "temperature": 0,
+  "system": "You are an expert in shallow-water UAV image restoration. Convert a structured distortion diagnosis into a precise restoration plan. Return only valid JSON.",
+  "user": [
+    {
+      "type": "text",
+      "text": "Given the distortion diagnosis below, generate a restoration plan. Do not invent new distortions. Use the provided severity levels and confidence values.\n\nFixed base priorities:\n- sun_glint: 5\n- refraction: 4\n- caustics: 3\n- turbidity: 3\n- light_absorption: 2\n\nSeverity scores:\n- none: 0\n- low: 1\n- medium: 2\n- high: 3\n\nFor each distortion, compute correction_score = base_priority * severity_score * confidence. Rank distortions from highest to lowest correction_score. If all severity values are none, recommend preserving the image with no restoration.\n\nDiagnosis JSON:\n{{DIAGNOSIS_JSON}}\n\nReturn only valid JSON."
+    }
+  ],
+  "expected_output_schema": {
+    "image_id": "{{IMAGE_ID}}",
+    "correction_order": [
+      {
+        "rank": 1,
+        "distortion": "sun_glint",
+        "severity": "high",
+        "confidence": 0.92,
+        "base_priority": 5,
+        "severity_score": 3,
+        "correction_score": 13.8,
+        "recommended_action": "reduce saturated surface reflections while preserving seabed texture",
+        "strength": "low|medium|high"
+      }
+    ],
+    "restoration_instruction": "single concise instruction to pass to the image restoration model",
+    "preservation_constraints": [
+      "preserve seabed structure",
+      "do not hallucinate coral, sand ripples, vegetation, or rocks",
+      "do not over-sharpen",
+      "do not change scene geometry unless correcting refraction"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+name: promptfix
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch=2.1.1
+  - torchvision=0.16.1
+  - numpy=1.25
+  - pillow=10.4
+  - pyyaml=6.0
+  - pip
+  - pip:
+      - transformers==4.36.2
+      - omegaconf==2.3.0
+      - einops==0.8.1
+      - kornia==0.6.12
+      - pytorch-lightning==1.9.0
+      - git+https://github.com/crowsonkb/k-diffusion.git@4601bf71874d3b7f1e74f6d2a52454f6b6f47d72
+      - git+https://github.com/openai/CLIP.git@d05afc88ec8df26b1f75e200e1bca6e045d4e6f1
+
+# The installed IBEX environment was cloned from resshift to reuse PyTorch/CUDA
+# packages; only inference dependencies are added (no deepspeed/training stack).

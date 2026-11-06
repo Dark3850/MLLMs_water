@@ -1,0 +1,14 @@
+{
+  "selection_sha256": "0da69e5187eb9f8356223dbd655487b0ef50cf812523d31a9c74f1d7c820e1f0",
+  "metrics_sha256": "e8bde97aa465b5dc3e2ece8ba2515baa7f18ff8e20cd75b0b6489ee855b3fe27",
+  "gallery_sha256": "9e24bb5ee67595e84bbd2fda9a4b45ac79161de9691d5e99e5270ad4868600c1",
+  "pages": 42,
+  "variants_per_page": 3,
+  "palette": "viridis",
+  "sam_overlay_alpha": 0.52,
+  "sift_bins": 20,
+  "sift_marginal_scale": "Shared absolute count limits across all variants and both axes within each case.",
+  "inference_rerun": false,
+  "display_dpi": 220,
+  "display_jpeg_quality": 92
+}

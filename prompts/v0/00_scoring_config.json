@@ -1,0 +1,31 @@
+{
+  "config_id": "water_distortion_priority_scoring_v1",
+  "description": "Fixed scoring configuration for prioritizing water-distortion correction from VLM diagnosis outputs.",
+  "severity_score": {
+    "none": 0,
+    "low": 1,
+    "medium": 2,
+    "high": 3
+  },
+  "base_priority": {
+    "sun_glint": 5,
+    "refraction": 4,
+    "turbidity": 3,
+    "caustics": 3,
+    "light_absorption": 2,
+    "none": 0
+  },
+  "correction_score_formula": "correction_score = base_priority * severity_score * confidence",
+  "notes": [
+    "Severity is predicted by the VLM/MLLM.",
+    "Confidence is predicted by the VLM/MLLM and should be constrained between 0 and 1.",
+    "Base priorities are fixed before inference to make the correction order reproducible.",
+    "Sun glint receives the highest priority because strong specular reflections can locally obscure seabed information.",
+    "Refraction receives high priority because it introduces geometric deformation of seabed structures.",
+    "Caustics and turbidity receive intermediate priority. Caustics introduce structured illumination artifacts, while turbidity is strongly severity-dependent and should dominate only when clearly visible.",
+    "Light absorption receives lower priority because it is generally a global radiometric or color-balance effect that can often be corrected after stronger geometric and visibility-related distortions.",
+    "The value 1 is intentionally left unused in this version because no considered active distortion is treated as negligible a priori. The scale should be interpreted as a set of ordinal correction weights, not as a requirement to use every integer value.",
+    "Distortions are ranked from highest to lowest correction_score.",
+    "If all severity scores are zero, no restoration is recommended."
+  ]
+}

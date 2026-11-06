@@ -1,0 +1,54 @@
+{
+  "run_name": "bagel_7b_mot_restoration_benchmark100x4_wandb_offline_v2_repeat3",
+  "created_at_utc": "2026-08-21T15:13:13.782459+00:00",
+  "task": "priority_guided_shallow_water_image_restoration",
+  "backend": "bagel",
+  "model": "models/BAGEL/checkpoints/BAGEL-7B-MoT",
+  "model_revision": "5019f57d168e5816e8f3f701b17cc816bb7cf24b",
+  "bagel_source_commit": "a2fa77dd8caeefc41e6607ae0ec17408d3f4ee9f",
+  "selection_manifest": "experiments/bagel_restoration_benchmark100.json",
+  "selection_manifest_sha256": "d137449d4840b5ee3cad23e813eab5393ddece991ab9e19dfa3a4dab364c8961",
+  "prompt_file": "prompts/restoration/internvlu_restoration_prompts.json",
+  "prompt_file_sha256": "ee40216888f9b7469da46b0213d1249d733c083ecfaffe39ba30586597ae1a3e",
+  "prompt_ids": [
+    "R0_priority_direct",
+    "R1_expert_optics",
+    "R2_reasoning_guided",
+    "R3_conservative_constraints"
+  ],
+  "image_count": 100,
+  "expected_outputs": 400,
+  "seed_policy": "seed + selection_rank - 1; identical latent seed across prompts for each image",
+  "seed": 42,
+  "dtype": "bfloat16",
+  "device": "cuda",
+  "num_inference_steps": 50,
+  "max_output_side": 1024,
+  "direct_image_cfg": {
+    "all_cfg_scale": 4.0,
+    "part_cfg_scale": 2.0
+  },
+  "reasoning_guided_cfg": {
+    "all_cfg_scale": 4.0,
+    "part_cfg_scale": 2.0,
+    "max_new_tokens": 200,
+    "num_beams": 1,
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "wandb": {
+    "project": "water-distortion-bagel-restoration",
+    "entity": null,
+    "name": "bagel_7b_mot_restoration_benchmark100x4_wandb_offline_v2_repeat3",
+    "mode": "offline"
+  },
+  "environment": {
+    "python": "3.10.20",
+    "torch": "2.5.1+cu124",
+    "transformers": "4.49.0",
+    "diffusers": null,
+    "wandb": "0.17.9",
+    "slurm_job_id": "50757684",
+    "hostname": "gpu202-02-l"
+  }
+}

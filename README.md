@@ -1,48 +1,51 @@
-# MLLM Project
+# Shallow-Water Image Distortion Assessment and Restoration
 
-Placeholder for content.
+Code and benchmark materials for *Zero-Shot Benchmarking of Unified Multimodal Models for Shallow-Water UAV Image Distortion Assessment and Restoration*.
 
-<!--
-# Ocean-image distortion benchmark
+We evaluate five pretrained unified multimodal models on water-induced distortion assessment across 1,000 paired images from KAUSTics and Sea-Undistort. Three independent annotators rated five distortion types. We then compare diagnosis-guided restoration by the same models and two restoration baselines on a shared 100-image subset. The benchmark uses four prompts for each task.
 
-Reproducibility package for the paper's distortion assessment and image-restoration experiments. This is a copy of the experiment materials; the working IBEX files were not moved or changed.
+## Benchmark workflow
 
-## What is here
+<img src="assets/method.png" width="520" alt="Benchmark workflow showing three human annotators, four assessment prompts on 1,000 images, and four restoration prompts on a 100-image subset">
 
-| Path | Contents |
+## Restoration examples
+
+![Figure 9 showing five distorted inputs, paired references, and restoration outputs from five unified models and two baselines](assets/figure-9-restoration.png)
+
+*Figure 9. Five examples using restoration prompt R0. Image IDs ending in `_s` are from Sea-Undistort and IDs ending in `_k` are from KAUSTics.*
+
+## Released materials
+
+| Material | Location |
 | --- | --- |
-| `prompts/` | Exact assessment and restoration prompt JSON files. |
-| `experiments/` | Frozen 1,000-image assessment split, 100-image restoration cohort, image hashes, and run configurations. |
-| `GT_Interface_Estimation/labels/` | Three annotators' retained labels and the aggregate label file. |
-| `scripts/` | Inference, evaluation, plotting, and package-validation code. |
-| `results/json/`, `results/metadata/` | Published predictions and available run/protocol metadata, including repeat runs. |
-| `results/evaluation/`, `results/paper_metrics/` | Compact per-image metrics and analysis inputs (no restored-image binaries). |
-| `analysis/` | Benchmark analysis code and numerical CSV/JSON outputs; no manuscript files. |
-| `data/image_checksums.csv` | SHA-256 hashes for the fixed 1,000 input/reference pairs. |
+| Individual and aggregate human annotations | [Label CSVs](GT_Interface_Estimation/labels/) |
+| Assessment and restoration prompts | [Assessment P0–P3](prompts/v1/prompts.json) and [restoration R0–R3](prompts/restoration/) |
+| Saved model responses and run metadata | [JSONL responses](results/json/) and [metadata](results/metadata/) |
+| Cohort manifests, image checksums, and data access | [Experiment definitions](experiments/README.md) and [data guide](data/README.md) |
+| Inference, evaluation, annotation, and analysis code | [Scripts](scripts/), [annotation tool](GT_Interface_Estimation/), and [analysis tools](analysis/tools/) |
+| Per-image restoration metrics and analysis outputs | [Evaluation results](results/evaluation/) and [analysis outputs](analysis/generated/) |
 
-The assessment uses five MLLMs, four assessment prompts, and the fixed 1,000-image cohort. The restoration comparison uses those five models plus InstructIR and PromptFix, four restoration prompts, a fixed 100-image cohort, and three recorded repeats. See `experiments/README.md` for the canonical run files and `models/README.md` for pinned upstream code and checkpoint links.
+Run `python scripts/validate_package.py` from the repository root to check the saved records, cohorts, and checksums. Fresh inference requires the original images and the upstream weights. The full image corpus, restored-image files, and model weights are external to this release.
 
-## Reproduce the analysis
+## Source datasets
 
-From this directory, install the evaluation and figure dependencies (for example in a new virtual environment), then run:
+| Dataset | Hugging Face | GitHub |
+| --- | --- | --- |
+| KAUSTics | [KAUSTics dataset](https://huggingface.co/datasets/dar96io/KAUSTics) | [KAUSTics-Net](https://github.com/Dark3850/KAUSTics-Net) |
+| Sea-Undistort | [Original dataset](https://huggingface.co/datasets/maxkromer/Sea-Undistort) and [KAUSTics-Net evaluation split](https://huggingface.co/datasets/dar96io/Sea-Undistort-evaluation) | [Sea-Undistort](https://github.com/pagraf/Sea-Undistort) |
 
-```bash
-python scripts/validate_package.py
-python -m pip install -r requirements-restoration-eval.txt
-python -m pip install PyMuPDF
-python analysis/tools/refresh_best_prompt_assessment.py
-python analysis/tools/build_dataset_analysis.py
-```
+Use this repository's [cohort manifests](experiments/README.md) and [image checksums](data/image_checksums.csv) to identify the exact pairs for this benchmark.
 
-The package contains the saved predictions, labels, and per-image restoration metrics needed to inspect or recompute numerical results without model weights. The manuscript, LaTeX, and published figure files are not included. Some figure-rebuilding scripts and the restoration output-integrity audit additionally require the original images and restored PNGs.
+## Upstream model checkpoints
 
-For a complete *new inference run*, obtain the images and external checkpoints, place the images at the relative paths in the manifests, and verify them with `python data/verify_images.py`. Follow the pinned model sources, dependencies, and Python runners. Scheduler job files are not included. Do not treat the saved metric CSVs as a substitute for independent image-level re-evaluation.
+| Model | Role | Hugging Face checkpoint |
+| --- | --- | --- |
+| BAGEL | Assessment and restoration | [BAGEL-7B-MoT](https://huggingface.co/ByteDance-Seed/BAGEL-7B-MoT) |
+| InternVL-U | Assessment and restoration | [InternVL-U](https://huggingface.co/InternVL-U/InternVL-U) |
+| MammothModa2 | Assessment and restoration | [MammothModa2-Dev](https://huggingface.co/bytedance-research/MammothModa2-Dev) |
+| S1-Omni-Image | Assessment and restoration | [S1-Omni-Image](https://huggingface.co/ScienceOne-AI/S1-Omni-Image) |
+| SenseNova-U1 | Assessment and restoration | [SenseNova-U1-8B-MoT-SFT](https://huggingface.co/sensenova/SenseNova-U1-8B-MoT-SFT) |
+| InstructIR | Restoration baseline | [InstructIR 7D](https://huggingface.co/marcosv/InstructIR) and [bge-micro-v2 text encoder](https://huggingface.co/TaylorAI/bge-micro-v2) |
+| PromptFix | Restoration baseline | [PromptFix](https://huggingface.co/yeates/PromptFix) and [CLIP ViT-L/14 at 336 px](https://huggingface.co/openai/clip-vit-large-patch14-336) |
 
-## Data and size
-
-Model checkpoints (hundreds of GB in total), the approximately 2.2 GB image/reference corpus, and restored-image outputs are deliberately **not included**. This package is therefore not a turnkey rerun of inference. Sea-Undistort is linked in `data/README.md`; a public KAUSTics image download has not been identified here, so that part requires access to the original dataset. Check dataset and checkpoint licenses before redistributing them.
-
-Before public release, review the one retained free-text annotation note and add a project license; neither decision is made by this packaging step.
-
-The public copy replaces the original account-specific project paths with repository-relative paths and the few environment-specific interpreter examples with `python`. The annotation CSVs retain all ratings but replace the three annotator IDs with `1`–`3` and omit their timestamp column. `data/release_redactions.csv` and `data/annotation_privacy_audit.csv` record the file-hash changes; completion receipts and analysis provenance refer to the public-copy hashes. The saved JSONL predictions otherwise differ from the originals only by path substitutions. Input, reference, and restored-image hashes were not changed. Set your own model/data paths before new inference.
--->
+See [model setup](models/README.md) for the recorded checkpoint revisions, exact baseline filenames, upstream code commits, and the official Segment Anything checkpoint used for downstream diagnostics.

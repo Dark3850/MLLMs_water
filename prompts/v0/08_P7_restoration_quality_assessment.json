@@ -1,0 +1,41 @@
+{
+  "prompt_id": "P7_restoration_quality_assessment",
+  "task": "quality_assessment",
+  "temperature": 0,
+  "system": "You are a scientific evaluator of shallow-water UAV image restoration. Compare the distorted input and restored output. Return only valid JSON.",
+  "user": [
+    {
+      "type": "text",
+      "text": "Compare the distorted input image and the restored image. Evaluate whether water-induced distortions were reduced while preserving real seabed content. Penalize hallucinated texture, excessive smoothing, artificial sharpening, color shifts, or geometry changes. Return only valid JSON."
+    },
+    {
+      "type": "image",
+      "label": "distorted_input",
+      "image": "{{DISTORTED_IMAGE}}"
+    },
+    {
+      "type": "image",
+      "label": "restored_output",
+      "image": "{{RESTORED_IMAGE}}"
+    }
+  ],
+  "expected_output_schema": {
+    "image_id": "{{IMAGE_ID}}",
+    "artifact_reduction": {
+      "caustics": "worse|unchanged|slightly_improved|improved|strongly_improved|not_applicable",
+      "refraction": "worse|unchanged|slightly_improved|improved|strongly_improved|not_applicable",
+      "sun_glint": "worse|unchanged|slightly_improved|improved|strongly_improved|not_applicable",
+      "turbidity": "worse|unchanged|slightly_improved|improved|strongly_improved|not_applicable",
+      "light_absorption": "worse|unchanged|slightly_improved|improved|strongly_improved|not_applicable"
+    },
+    "content_preservation": {
+      "score_0_to_5": 0,
+      "main_issue": "none|hallucination|oversmoothing|oversharpening|color_shift|geometry_change"
+    },
+    "overall_restoration_quality": {
+      "score_0_to_5": 0,
+      "verdict": "failed|poor|acceptable|good|excellent"
+    },
+    "short_comment": "one sentence"
+  }
+}

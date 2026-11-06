@@ -1,7 +1,10 @@
-# Initial public skeleton: keep the existing local content private.
+# Keep new local files private by default. Stage new release files explicitly.
 *
 !*/
 !/.gitignore
+!/.gitattributes
 !/README.md
 !/requirements*.txt
+!/assets/method.png
+!/assets/figure-9-restoration.png
 !**/.gitkeep

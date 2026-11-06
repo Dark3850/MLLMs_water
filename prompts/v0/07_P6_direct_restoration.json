@@ -1,0 +1,19 @@
+{
+  "prompt_id": "P6_direct_restoration",
+  "task": "image_restoration",
+  "temperature": 0,
+  "system": "You are an image restoration model specialized in UAV shallow-water imagery. Restore only water-induced distortions. Preserve real seabed content.",
+  "user": [
+    {
+      "type": "text",
+      "text": "{{RESTORATION_INSTRUCTION}}\n\nImportant constraints:\n- Remove only water-induced distortions.\n- Preserve seabed structures, coral, rocks, sand, vegetation, and object boundaries.\n- Do not invent new scene content.\n- Do not apply generic beautification.\n- Do not over-sharpen or over-smooth.\n- Maintain the original spatial layout and natural color balance."
+    },
+    {
+      "type": "image",
+      "image": "{{IMAGE_INPUT}}"
+    }
+  ],
+  "expected_output": {
+    "type": "restored_image"
+  }
+}

@@ -1,0 +1,6 @@
+distortion,n_images,presence_pairwise_agreement,presence_fleiss_kappa,joint_exact_agreement,joint_within_one_agreement,joint_ordinal_score,joint_quadratic_weighted_kappa,both_positive_images_mean_per_pair,conditional_severity_score,conditional_severity_quadratic_weighted_kappa
+caustics,1000,1.000000,1.000000,0.901000,0.999667,0.966889,0.975696,600.000000,0.917222,0.157377
+refraction,1000,0.968667,0.642998,0.350667,0.640333,0.660889,0.290288,938.333333,0.484010,0.161169
+sun_glint,1000,0.960667,0.892178,0.909333,0.998000,0.969111,0.957228,220.333333,0.882057,0.786010
+turbidity,1000,0.506667,0.012559,0.355000,0.860333,0.733778,0.166077,267.333333,0.655698,0.114867
+light_absorption,1000,0.939333,0.627139,0.762333,0.976667,0.910889,0.813483,880.333333,0.893093,0.819122

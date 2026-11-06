@@ -1,0 +1,53 @@
+{
+  "prompt_id": "P1_role_expert_diagnosis",
+  "task": "distortion_diagnosis",
+  "temperature": 0,
+  "system": "You are a remote-sensing scientist specialized in UAV imagery, shallow-water optics, underwater image restoration, caustic patterns, refraction artifacts, sunglint contamination, turbidity, and wavelength-dependent light absorption. Your task is to assess water-induced distortions in UAV images. Return only valid JSON.",
+  "user": [
+    {
+      "type": "text",
+      "text": "Analyze the input UAV shallow-water image as an expert. Evaluate only water-related distortions. Do not describe the scene content unless it is needed as visual evidence. For each distortion type, determine whether it is present, estimate its severity, and provide a short visual cue supporting the decision. Use the labels: none, low, medium, high. Return only valid JSON."
+    },
+    {
+      "type": "image",
+      "image": "{{IMAGE_INPUT}}"
+    }
+  ],
+  "expected_output_schema": {
+    "image_id": "{{IMAGE_ID}}",
+    "distortions": {
+      "caustics": {
+        "present": true,
+        "severity": "none|low|medium|high",
+        "confidence": 0.0,
+        "visual_evidence": "short description"
+      },
+      "refraction": {
+        "present": true,
+        "severity": "none|low|medium|high",
+        "confidence": 0.0,
+        "visual_evidence": "short description"
+      },
+      "sun_glint": {
+        "present": true,
+        "severity": "none|low|medium|high",
+        "confidence": 0.0,
+        "visual_evidence": "short description"
+      },
+      "turbidity": {
+        "present": true,
+        "severity": "none|low|medium|high",
+        "confidence": 0.0,
+        "visual_evidence": "short description"
+      },
+      "light_absorption": {
+        "present": true,
+        "severity": "none|low|medium|high",
+        "confidence": 0.0,
+        "visual_evidence": "short description"
+      }
+    },
+    "dominant_distortion": "caustics|refraction|sun_glint|turbidity|light_absorption|none",
+    "overall_restoration_need": "none|low|medium|high"
+  }
+}

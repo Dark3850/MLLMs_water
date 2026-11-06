@@ -1,0 +1,26 @@
+distortion,agreement_type,stratum,n,percentage
+caustics,four_class_label,Unanimous,852,85.200000
+caustics,four_class_label,2--1 majority,147,14.700000
+caustics,four_class_label,No majority,1,0.100000
+caustics,binary_presence,Unanimous,1000,100.000000
+caustics,binary_presence,2--1 split,0,0.000000
+refraction,four_class_label,Unanimous,123,12.300000
+refraction,four_class_label,2--1 majority,683,68.300000
+refraction,four_class_label,No majority,194,19.400000
+refraction,binary_presence,Unanimous,953,95.300000
+refraction,binary_presence,2--1 split,47,4.700000
+sun_glint,four_class_label,Unanimous,864,86.400000
+sun_glint,four_class_label,2--1 majority,136,13.600000
+sun_glint,four_class_label,No majority,0,0.000000
+sun_glint,binary_presence,Unanimous,941,94.100000
+sun_glint,binary_presence,2--1 split,59,5.900000
+turbidity,four_class_label,Unanimous,178,17.800000
+turbidity,four_class_label,2--1 majority,531,53.100000
+turbidity,four_class_label,No majority,291,29.100000
+turbidity,binary_presence,Unanimous,260,26.000000
+turbidity,binary_presence,2--1 split,740,74.000000
+light_absorption,four_class_label,Unanimous,657,65.700000
+light_absorption,four_class_label,2--1 majority,316,31.600000
+light_absorption,four_class_label,No majority,27,2.700000
+light_absorption,binary_presence,Unanimous,909,90.900000
+light_absorption,binary_presence,2--1 split,91,9.100000

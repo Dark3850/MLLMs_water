@@ -1,0 +1,220 @@
+{
+  "figure3": {
+    "path": "results/paper_metrics/data/agreement_strata_counts.csv",
+    "sha256": "1ea8f029ba71c31d7a96fb397f1f830ed7ae92b51d466a64c2f61e51b67e230a"
+  },
+  "figure4": [
+    {
+      "path": "results/paper_metrics/prompt_sensitivity/data/all1000_metrics_overall.csv",
+      "sha256": "e4d688303c30e639283255e89f85baea221a7ce4583603a01b179d450009ad0f"
+    },
+    {
+      "path": "results/paper_metrics/prompt_sensitivity/data/all1000_bootstrap_intervals.csv",
+      "sha256": "8943a691606854f7939d181264b1c86bd158cfdbcd623b3055d9fe1c3de2d3ad"
+    }
+  ],
+  "figure6": {
+    "path": "results/paper_metrics/reasoning/data/hedging_vs_correctness.csv",
+    "sha256": "43a6d25a8f6da957e7db4fb7a7ff65068c6c47630ec29c09a5372f6dc2c008ae"
+  },
+  "figure10": {
+    "prompt": "R0_priority_direct",
+    "repeat": 1,
+    "common_images": 21,
+    "selection": "Positions 1, 6, 11, 16, 21 of the common 21 images sorted by frozen cohort rank; no quality-based selection.",
+    "rows": [
+      {
+        "image_id": "0277_s",
+        "selection_rank": 6,
+        "source": "Sea_Undistort",
+        "paths": [
+          "data/restoration_benchmark100/images/0277_s.png",
+          "data/restoration_benchmark100/gt/0277_s.png",
+          "results/restoration/bagel_7b_mot_restoration_benchmark100x4_wandb_offline_v2/0277_s/0277_s_R0_priority_direct.png",
+          "results/restoration/internvlu_4b_restoration_benchmark100x4_wandb_v1/0277_s/0277_s_R0_priority_direct.png",
+          "results/restoration/mammothmoda2_dev_restoration_dev100x4_wandb_offline_v1/0277_s/0277_s_R0_priority_direct.png",
+          "results/restoration/s1_omni_image_54b_restoration_benchmark100x4_wandb_v1/0277_s/0277_s_R0_priority_direct.png",
+          "results/restoration/sensenova_u1_8b_mot_sft_restoration_benchmark100x4_wandb_v1/0277_s/0277_s_R0_priority_direct.png",
+          "results/restoration/instructir_restoration_benchmark100x4_v1_repeat1/0277_s/0277_s_R0_priority_direct.png",
+          "results/restoration/promptfix_restoration_benchmark100x4_v1_repeat1/0277_s/0277_s_R0_priority_direct.png"
+        ],
+        "sha256": [
+          "3b2d18e0eebaa1941e85aca063999ee74abf21d3f2a86a99d148e666430470c0",
+          "de5ad5c19d49e67d2ed0b7ef7f1da24a75b07f541575cda903e613323142a3a1",
+          "9a557401a96f494ff6b5ee98475311700da0166dd1d5d380b161635089a835dc",
+          "20fd0e34c4a361bd67ac42655ced5626d0a2dd5cf113f445f24d43ab7df288c4",
+          "29a8b5ec1be00eef0fb775857c0864ffdd9b1120a11449c877cabb40dc40b3ce",
+          "6d029bd890eb0f0ffbe0d29f99a653d1029232ad345f468137b4f312e8dd73a8",
+          "5697418a8e1261b144463b3ed630f542263e7ff2754066b1db9ffb23040df190",
+          "e922aa832e60038031157414b56546e94a4053d0ef6420e44c4f564ea46f4556",
+          "f873c85cce1c4f55798461bfaa26b5c689dd5d52a2d3d0550e7424337cc1fa3e"
+        ]
+      },
+      {
+        "image_id": "0198_s",
+        "selection_rank": 28,
+        "source": "Sea_Undistort",
+        "paths": [
+          "data/restoration_benchmark100/images/0198_s.png",
+          "data/restoration_benchmark100/gt/0198_s.png",
+          "results/restoration/bagel_7b_mot_restoration_benchmark100x4_wandb_offline_v2/0198_s/0198_s_R0_priority_direct.png",
+          "results/restoration/internvlu_4b_restoration_benchmark100x4_wandb_v1/0198_s/0198_s_R0_priority_direct.png",
+          "results/restoration/mammothmoda2_dev_restoration_dev100x4_wandb_offline_v1/0198_s/0198_s_R0_priority_direct.png",
+          "results/restoration/s1_omni_image_54b_restoration_benchmark100x4_wandb_v1/0198_s/0198_s_R0_priority_direct.png",
+          "results/restoration/sensenova_u1_8b_mot_sft_restoration_benchmark100x4_wandb_v1/0198_s/0198_s_R0_priority_direct.png",
+          "results/restoration/instructir_restoration_benchmark100x4_v1_repeat1/0198_s/0198_s_R0_priority_direct.png",
+          "results/restoration/promptfix_restoration_benchmark100x4_v1_repeat1/0198_s/0198_s_R0_priority_direct.png"
+        ],
+        "sha256": [
+          "8988dfce3cbb1d2208c202f21b3ab1c7a9df1b7700ba082c5b7075b7f47d3e42",
+          "6e126a0b5abc0d0a12d949a6df35f301e811f935dc872f6991a50e7fd0840b8a",
+          "dcec05896977353f1786840f9d1fc35a85effa0d727c59bf65b84e610830e5d3",
+          "ef01cf7b384c23d6d1b0ea828c04767b8076f477651fcc8c32ee937a7a62bdc8",
+          "42c4595379a1ca333f88c0f70231760d7d0b82070047d14324a774ab8ba19f86",
+          "d11c095af3c6580b443faed0248a9e554f32ddf54d614434a8438ccab1e28a1a",
+          "db791a700dc50173b62cf93f83e690f29836b8318c54188a1e683e1352b15b52",
+          "251d67022e4d9b7256d54a9abec0b46740f48fb6a805a2d02f6341b9a2a11520",
+          "cc71792c076e1568aa2170abc009b02738258799c65a698474a175484c40442b"
+        ]
+      },
+      {
+        "image_id": "0467_k",
+        "selection_rank": 41,
+        "source": "KAUSTics",
+        "paths": [
+          "data/restoration_benchmark100/images/0467_k.png",
+          "data/restoration_benchmark100/gt/0467_k.png",
+          "results/restoration/bagel_7b_mot_restoration_benchmark100x4_wandb_offline_v2/0467_k/0467_k_R0_priority_direct.png",
+          "results/restoration/internvlu_4b_restoration_benchmark100x4_wandb_v1/0467_k/0467_k_R0_priority_direct.png",
+          "results/restoration/mammothmoda2_dev_restoration_dev100x4_wandb_offline_v1/0467_k/0467_k_R0_priority_direct.png",
+          "results/restoration/s1_omni_image_54b_restoration_benchmark100x4_wandb_v1/0467_k/0467_k_R0_priority_direct.png",
+          "results/restoration/sensenova_u1_8b_mot_sft_restoration_benchmark100x4_wandb_v1/0467_k/0467_k_R0_priority_direct.png",
+          "results/restoration/instructir_restoration_benchmark100x4_v1_repeat1/0467_k/0467_k_R0_priority_direct.png",
+          "results/restoration/promptfix_restoration_benchmark100x4_v1_repeat1/0467_k/0467_k_R0_priority_direct.png"
+        ],
+        "sha256": [
+          "e9dd96868399c89d161e058b4ae270a6a21246ad98d31f13ff81065aff9588be",
+          "7a783ac9376357c284d77ff3dd407050b5d7501b8cd6d40e0bfaf4e55b01b89e",
+          "20088bd7ac826054811083b08835e3c2136bb40b2d6ef8dc41caf921979278c8",
+          "3feabd8ea7b83090d7f5e7111d4cd6883aca302cf15872ebfa9c90b36ef14b23",
+          "6ad65dbf32217b41a65b40a27791a0fe8996822d56dacef1dd280cc4310ad09d",
+          "92f74a06038984a003ca62011e99ecafe20d73b476095d759bc7f869e8608376",
+          "42eadabeb7a24fde5d12710dcc17bd9cd210b2f812135317e5f2345ca06830f5",
+          "86a7a5394f398e5cf43ad2f43c957db711042cf51c509aed08470307bb80fa96",
+          "dcda11079eb56e83d7e04c244a771a65ede6b5fbef497e73b1aa1168c022a656"
+        ]
+      },
+      {
+        "image_id": "0819_k",
+        "selection_rank": 69,
+        "source": "KAUSTics",
+        "paths": [
+          "data/restoration_benchmark100/images/0819_k.png",
+          "data/restoration_benchmark100/gt/0819_k.png",
+          "results/restoration/bagel_7b_mot_restoration_benchmark100x4_wandb_offline_v2/0819_k/0819_k_R0_priority_direct.png",
+          "results/restoration/internvlu_4b_restoration_benchmark100x4_wandb_v1/0819_k/0819_k_R0_priority_direct.png",
+          "results/restoration/mammothmoda2_dev_restoration_dev100x4_wandb_offline_v1/0819_k/0819_k_R0_priority_direct.png",
+          "results/restoration/s1_omni_image_54b_restoration_benchmark100x4_wandb_v1/0819_k/0819_k_R0_priority_direct.png",
+          "results/restoration/sensenova_u1_8b_mot_sft_restoration_benchmark100x4_wandb_v1/0819_k/0819_k_R0_priority_direct.png",
+          "results/restoration/instructir_restoration_benchmark100x4_v1_repeat1/0819_k/0819_k_R0_priority_direct.png",
+          "results/restoration/promptfix_restoration_benchmark100x4_v1_repeat1/0819_k/0819_k_R0_priority_direct.png"
+        ],
+        "sha256": [
+          "c05a7d40c5564bc21adecb007fccab7a4cca1f39793fcdb81b7515c9c96e9b87",
+          "865af4b15fb52db386c15f386b280a6920d9c0e833294032d2ab31518fa969ec",
+          "002609b48c16fa764266d53f32d85f8288484aee9ce53e66b3329d93d4b011f5",
+          "5a58958cd1bdb2a48f32d69c5a9d8cc825d1a3bb451fb1a9ca7a65ffd8049077",
+          "5ced8e44febf8a64e939ed98a12e37ceaadfcc807b8326bd489f7a5a4d849bbf",
+          "ec4ca7be1115865ddd5ee339e20bc9796b5864c4fe7ee10dfe4755300386d699",
+          "ef4062810cc2217924bf44ad611ada17ba0379656aeba3efaeabb3a86288b121",
+          "7d277046bd9852b8ba3ebabef3d23e083e12e23fd4f987aa460a0b07f249e3de",
+          "32fe050e6f6706925cd8f49e58f7acd35ed47a353282cbb50afc22c4a965a2f0"
+        ]
+      },
+      {
+        "image_id": "0237_s",
+        "selection_rank": 92,
+        "source": "Sea_Undistort",
+        "paths": [
+          "data/restoration_benchmark100/images/0237_s.png",
+          "data/restoration_benchmark100/gt/0237_s.png",
+          "results/restoration/bagel_7b_mot_restoration_benchmark100x4_wandb_offline_v2/0237_s/0237_s_R0_priority_direct.png",
+          "results/restoration/internvlu_4b_restoration_benchmark100x4_wandb_v1/0237_s/0237_s_R0_priority_direct.png",
+          "results/restoration/mammothmoda2_dev_restoration_dev100x4_wandb_offline_v1/0237_s/0237_s_R0_priority_direct.png",
+          "results/restoration/s1_omni_image_54b_restoration_benchmark100x4_wandb_v1/0237_s/0237_s_R0_priority_direct.png",
+          "results/restoration/sensenova_u1_8b_mot_sft_restoration_benchmark100x4_wandb_v1/0237_s/0237_s_R0_priority_direct.png",
+          "results/restoration/instructir_restoration_benchmark100x4_v1_repeat1/0237_s/0237_s_R0_priority_direct.png",
+          "results/restoration/promptfix_restoration_benchmark100x4_v1_repeat1/0237_s/0237_s_R0_priority_direct.png"
+        ],
+        "sha256": [
+          "7f8bb6b256f84d7beaff4778aa8aae22b62e4d783fb9011539ba233b708c5e1d",
+          "549570ed00db2ee47b484c5aa00f69832e6a7717dd1aedbc2d1f97efe8faa6ec",
+          "2969fdb21ce0ee4507a06c716e2c9632234cc83526889d0f2051f6c5f47894d0",
+          "b4464b553013874d5931632124c882b10fb7cdf623fe7eb9309824b3ffad0d77",
+          "54c5fb1e36abf43437e04b365d5bda65d3898edb2f3645b32e1b6c28e958877a",
+          "500cc943e2eddbfea3cc6898b3032f29f22af06fc482bef8fddf6d772e92b491",
+          "c3f42afe2c3fc5e7464704725e82c0ae343e1e55c9551d4088fc820dcc1d4675",
+          "eee7171f98df5b420d15d06c1d616eedab362e7d70366358321f303a1d7796c9",
+          "f38be5b43d266f814e35383c3bb24c3541337b53f7cf406e6af8672e7589cddc"
+        ]
+      }
+    ]
+  },
+  "figure12": {
+    "path": "results/paper_metrics/reasoning/data/evidence_word_count_by_model.csv",
+    "sha256": "abd26d57ff2f5f3113d2013f78581792c3a94c8cf491f64f5d83826fcead8587"
+  },
+  "figure13": {
+    "path": "results/paper_metrics/data/severity_distributions.csv",
+    "sha256": "f4e4981d935c8c7a999bdec3a04a57e9d95a9f318686b0f7c4ba13087acff438"
+  },
+  "figure14": {
+    "sources": [
+      {
+        "path": "GT_Interface_Estimation/labels/ground_truth_labels_all_annotators.csv",
+        "sha256": "c6a0fd056e05abfa5ca7aa0267e4b16668c948c3ddc15621f1ddaf0dde124c5a"
+      },
+      {
+        "path": "results/json/bagel_7b_mot_full1000_v1.jsonl",
+        "sha256": "7e58e6aee1d7d9c80ba6a8ab126b3e4608137ec600137784cc22d90d58d62fc4"
+      },
+      {
+        "path": "results/json/internvlu_4b_full1000_v1.jsonl",
+        "sha256": "5f32c8f3dd173eb62e8cc3cb256df1e1e7c23ecf65b8e4e8ffbb5766e06b2575"
+      },
+      {
+        "path": "results/json/mammothmoda2_dev_full1000_merged_v1.jsonl",
+        "sha256": "ba31bdeacb4f05c8f50d17834abc912ee2f5d9344c51314cd275449ae037dd6f"
+      },
+      {
+        "path": "results/json/s1_omni_image_54b_full1000_v1.jsonl",
+        "sha256": "5cb662fdea6049c598dece1ae606f4a31c5eae8758283b42e86eabfb938b5887"
+      },
+      {
+        "path": "results/json/sensenova_u1_8b_mot_sft_full1000_v1.jsonl",
+        "sha256": "d1b91e71859e50053a0d1324b48deffa1be92ea1c0d7239c58b612f5331de723"
+      }
+    ],
+    "bold_rule": "Highest unrounded diagonal (correct-class) rate across models for each distortion and human severity; exact ties retained.",
+    "cell_text_color": "white",
+    "cell_font_points": 5.8,
+    "tick_font_points": 6.8,
+    "cell_text_outline_points": 0,
+    "matrix_alpha": 1,
+    "palette": "viridis, original mild 0.88 tint precomposed over gray 0.12",
+    "format": "PDF",
+    "distortion_label_weight": "bold",
+    "human_range_x_inches": 0.3,
+    "shared_axis_labels": [
+      "Model Prediction",
+      "Human range"
+    ],
+    "shared_axis_label_weight": "bold",
+    "heading_font_points": 7.0,
+    "heading_lines": 2,
+    "matrix_inches": 1.04,
+    "colorbar_height_inches": 5.62,
+    "values": "generated/figure_revisions/figure14_values_and_bold.csv"
+  },
+  "script_sha256": "bda6efd5837f786cf8e7b2525f36bef3a3804ba7881ccfb237d027f5d9a481cc"
+}

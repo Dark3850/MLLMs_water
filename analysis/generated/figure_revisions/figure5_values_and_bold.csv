@@ -1,0 +1,301 @@
+metric,prompt_id,model,distortion,value_pct,bold
+presence_balanced_accuracy,P0_direct_baseline,BAGEL,caustics,50.0,False
+presence_balanced_accuracy,P0_direct_baseline,BAGEL,refraction,68.17366997842798,True
+presence_balanced_accuracy,P0_direct_baseline,BAGEL,sun_glint,50.0,False
+presence_balanced_accuracy,P0_direct_baseline,BAGEL,turbidity,49.97771586256959,False
+presence_balanced_accuracy,P0_direct_baseline,BAGEL,light_absorption,49.978693647429026,False
+presence_balanced_accuracy,P0_direct_baseline,InternVL-U 4B,caustics,46.666666666666664,False
+presence_balanced_accuracy,P0_direct_baseline,InternVL-U 4B,refraction,50.314465408805034,False
+presence_balanced_accuracy,P0_direct_baseline,InternVL-U 4B,sun_glint,60.35087719298245,False
+presence_balanced_accuracy,P0_direct_baseline,InternVL-U 4B,turbidity,49.265157216591135,False
+presence_balanced_accuracy,P0_direct_baseline,InternVL-U 4B,light_absorption,48.42332990974847,False
+presence_balanced_accuracy,P0_direct_baseline,MammothModa2,caustics,91.58333333333331,True
+presence_balanced_accuracy,P0_direct_baseline,MammothModa2,refraction,44.409503843466105,False
+presence_balanced_accuracy,P0_direct_baseline,MammothModa2,sun_glint,66.875,False
+presence_balanced_accuracy,P0_direct_baseline,MammothModa2,turbidity,50.45996060911755,True
+presence_balanced_accuracy,P0_direct_baseline,MammothModa2,light_absorption,52.7575337077424,True
+presence_balanced_accuracy,P0_direct_baseline,S1-Omni-Image 54B,caustics,69.29166666666666,False
+presence_balanced_accuracy,P0_direct_baseline,S1-Omni-Image 54B,refraction,55.60113025248382,False
+presence_balanced_accuracy,P0_direct_baseline,S1-Omni-Image 54B,sun_glint,57.25877192982456,False
+presence_balanced_accuracy,P0_direct_baseline,S1-Omni-Image 54B,turbidity,49.65212726777793,False
+presence_balanced_accuracy,P0_direct_baseline,S1-Omni-Image 54B,light_absorption,51.57994799064706,False
+presence_balanced_accuracy,P0_direct_baseline,SenseNova-U1 8B,caustics,64.70833333333333,False
+presence_balanced_accuracy,P0_direct_baseline,SenseNova-U1 8B,refraction,52.656245252635735,False
+presence_balanced_accuracy,P0_direct_baseline,SenseNova-U1 8B,sun_glint,69.72222222222221,True
+presence_balanced_accuracy,P0_direct_baseline,SenseNova-U1 8B,turbidity,49.360832225798355,False
+presence_balanced_accuracy,P0_direct_baseline,SenseNova-U1 8B,light_absorption,48.00703655951574,False
+presence_balanced_accuracy,P1_expert_role,BAGEL,caustics,50.0,False
+presence_balanced_accuracy,P1_expert_role,BAGEL,refraction,50.0524109014675,False
+presence_balanced_accuracy,P1_expert_role,BAGEL,sun_glint,50.0,False
+presence_balanced_accuracy,P1_expert_role,BAGEL,turbidity,50.64343778855957,False
+presence_balanced_accuracy,P1_expert_role,BAGEL,light_absorption,50.0,False
+presence_balanced_accuracy,P1_expert_role,InternVL-U 4B,caustics,50.0,False
+presence_balanced_accuracy,P1_expert_role,InternVL-U 4B,refraction,50.0,False
+presence_balanced_accuracy,P1_expert_role,InternVL-U 4B,sun_glint,53.125,False
+presence_balanced_accuracy,P1_expert_role,InternVL-U 4B,turbidity,47.23823477606443,False
+presence_balanced_accuracy,P1_expert_role,InternVL-U 4B,light_absorption,43.47124188719652,False
+presence_balanced_accuracy,P1_expert_role,MammothModa2,caustics,87.41666666666667,True
+presence_balanced_accuracy,P1_expert_role,MammothModa2,refraction,56.559718044541675,False
+presence_balanced_accuracy,P1_expert_role,MammothModa2,sun_glint,73.48318713450293,True
+presence_balanced_accuracy,P1_expert_role,MammothModa2,turbidity,51.58550970627639,False
+presence_balanced_accuracy,P1_expert_role,MammothModa2,light_absorption,58.17262516116344,True
+presence_balanced_accuracy,P1_expert_role,S1-Omni-Image 54B,caustics,67.45833333333333,False
+presence_balanced_accuracy,P1_expert_role,S1-Omni-Image 54B,refraction,57.526661197703035,True
+presence_balanced_accuracy,P1_expert_role,S1-Omni-Image 54B,sun_glint,56.2390350877193,False
+presence_balanced_accuracy,P1_expert_role,S1-Omni-Image 54B,turbidity,52.77444182906065,True
+presence_balanced_accuracy,P1_expert_role,S1-Omni-Image 54B,light_absorption,57.43509757216844,False
+presence_balanced_accuracy,P1_expert_role,SenseNova-U1 8B,caustics,68.54166666666667,False
+presence_balanced_accuracy,P1_expert_role,SenseNova-U1 8B,refraction,51.46142861483304,False
+presence_balanced_accuracy,P1_expert_role,SenseNova-U1 8B,sun_glint,67.48538011695906,False
+presence_balanced_accuracy,P1_expert_role,SenseNova-U1 8B,turbidity,49.841609154910785,False
+presence_balanced_accuracy,P1_expert_role,SenseNova-U1 8B,light_absorption,49.780380673499266,False
+presence_balanced_accuracy,P2_physical_rubric,BAGEL,caustics,50.0,False
+presence_balanced_accuracy,P2_physical_rubric,BAGEL,refraction,50.0,False
+presence_balanced_accuracy,P2_physical_rubric,BAGEL,sun_glint,50.0,False
+presence_balanced_accuracy,P2_physical_rubric,BAGEL,turbidity,49.82479597337646,False
+presence_balanced_accuracy,P2_physical_rubric,BAGEL,light_absorption,50.0,False
+presence_balanced_accuracy,P2_physical_rubric,InternVL-U 4B,caustics,50.083333333333336,False
+presence_balanced_accuracy,P2_physical_rubric,InternVL-U 4B,refraction,50.0524109014675,False
+presence_balanced_accuracy,P2_physical_rubric,InternVL-U 4B,sun_glint,50.208333333333336,False
+presence_balanced_accuracy,P2_physical_rubric,InternVL-U 4B,turbidity,49.89151494771901,False
+presence_balanced_accuracy,P2_physical_rubric,InternVL-U 4B,light_absorption,49.64516728218351,False
+presence_balanced_accuracy,P2_physical_rubric,MammothModa2,caustics,87.29166666666667,True
+presence_balanced_accuracy,P2_physical_rubric,MammothModa2,refraction,58.89314252726886,True
+presence_balanced_accuracy,P2_physical_rubric,MammothModa2,sun_glint,65.5592105263158,True
+presence_balanced_accuracy,P2_physical_rubric,MammothModa2,turbidity,52.6305957203781,True
+presence_balanced_accuracy,P2_physical_rubric,MammothModa2,light_absorption,55.441314656585305,True
+presence_balanced_accuracy,P2_physical_rubric,S1-Omni-Image 54B,caustics,65.08333333333334,False
+presence_balanced_accuracy,P2_physical_rubric,S1-Omni-Image 54B,refraction,52.37520128824477,False
+presence_balanced_accuracy,P2_physical_rubric,S1-Omni-Image 54B,sun_glint,50.208333333333336,False
+presence_balanced_accuracy,P2_physical_rubric,S1-Omni-Image 54B,turbidity,51.66477184779534,False
+presence_balanced_accuracy,P2_physical_rubric,S1-Omni-Image 54B,light_absorption,50.71376281112738,False
+presence_balanced_accuracy,P2_physical_rubric,SenseNova-U1 8B,caustics,84.70833333333334,False
+presence_balanced_accuracy,P2_physical_rubric,SenseNova-U1 8B,refraction,50.157232704402524,False
+presence_balanced_accuracy,P2_physical_rubric,SenseNova-U1 8B,sun_glint,51.87500000000001,False
+presence_balanced_accuracy,P2_physical_rubric,SenseNova-U1 8B,turbidity,49.42848526578171,False
+presence_balanced_accuracy,P2_physical_rubric,SenseNova-U1 8B,light_absorption,49.46652171062695,False
+presence_balanced_accuracy,P3_decomposed_checklist,BAGEL,caustics,50.0,False
+presence_balanced_accuracy,P3_decomposed_checklist,BAGEL,refraction,50.0,False
+presence_balanced_accuracy,P3_decomposed_checklist,BAGEL,sun_glint,50.0,False
+presence_balanced_accuracy,P3_decomposed_checklist,BAGEL,turbidity,49.82479597337646,False
+presence_balanced_accuracy,P3_decomposed_checklist,BAGEL,light_absorption,50.0,False
+presence_balanced_accuracy,P3_decomposed_checklist,InternVL-U 4B,caustics,47.83333333333333,False
+presence_balanced_accuracy,P3_decomposed_checklist,InternVL-U 4B,refraction,50.23698842402698,False
+presence_balanced_accuracy,P3_decomposed_checklist,InternVL-U 4B,sun_glint,62.8545321637427,True
+presence_balanced_accuracy,P3_decomposed_checklist,InternVL-U 4B,turbidity,48.86684493976611,False
+presence_balanced_accuracy,P3_decomposed_checklist,InternVL-U 4B,light_absorption,55.342158169620426,True
+presence_balanced_accuracy,P3_decomposed_checklist,MammothModa2,caustics,83.70833333333334,True
+presence_balanced_accuracy,P3_decomposed_checklist,MammothModa2,refraction,54.522529091848206,True
+presence_balanced_accuracy,P3_decomposed_checklist,MammothModa2,sun_glint,59.981725146198826,False
+presence_balanced_accuracy,P3_decomposed_checklist,MammothModa2,turbidity,50.51853986859031,False
+presence_balanced_accuracy,P3_decomposed_checklist,MammothModa2,light_absorption,52.60675028954787,False
+presence_balanced_accuracy,P3_decomposed_checklist,S1-Omni-Image 54B,caustics,60.375,False
+presence_balanced_accuracy,P3_decomposed_checklist,S1-Omni-Image 54B,refraction,50.524109014675055,False
+presence_balanced_accuracy,P3_decomposed_checklist,S1-Omni-Image 54B,sun_glint,51.45833333333333,False
+presence_balanced_accuracy,P3_decomposed_checklist,S1-Omni-Image 54B,turbidity,52.365454516340805,True
+presence_balanced_accuracy,P3_decomposed_checklist,S1-Omni-Image 54B,light_absorption,50.68016433207316,False
+presence_balanced_accuracy,P3_decomposed_checklist,SenseNova-U1 8B,caustics,62.916666666666664,False
+presence_balanced_accuracy,P3_decomposed_checklist,SenseNova-U1 8B,refraction,50.0,False
+presence_balanced_accuracy,P3_decomposed_checklist,SenseNova-U1 8B,sun_glint,51.87500000000001,False
+presence_balanced_accuracy,P3_decomposed_checklist,SenseNova-U1 8B,turbidity,45.19970323400213,False
+presence_balanced_accuracy,P3_decomposed_checklist,SenseNova-U1 8B,light_absorption,46.207469242367964,False
+joint_exact_agreement,P0_direct_baseline,BAGEL,caustics,40.0,False
+joint_exact_agreement,P0_direct_baseline,BAGEL,refraction,23.03333333333333,False
+joint_exact_agreement,P0_direct_baseline,BAGEL,sun_glint,76.0,False
+joint_exact_agreement,P0_direct_baseline,BAGEL,turbidity,33.233333333333334,False
+joint_exact_agreement,P0_direct_baseline,BAGEL,light_absorption,9.13333333333333,False
+joint_exact_agreement,P0_direct_baseline,InternVL-U 4B,caustics,29.799999999999997,False
+joint_exact_agreement,P0_direct_baseline,InternVL-U 4B,refraction,4.8,False
+joint_exact_agreement,P0_direct_baseline,InternVL-U 4B,sun_glint,76.56666666666668,False
+joint_exact_agreement,P0_direct_baseline,InternVL-U 4B,turbidity,42.03333333333333,True
+joint_exact_agreement,P0_direct_baseline,InternVL-U 4B,light_absorption,18.6,False
+joint_exact_agreement,P0_direct_baseline,MammothModa2,caustics,55.63333333333333,True
+joint_exact_agreement,P0_direct_baseline,MammothModa2,refraction,5.8999999999999995,False
+joint_exact_agreement,P0_direct_baseline,MammothModa2,sun_glint,64.9,False
+joint_exact_agreement,P0_direct_baseline,MammothModa2,turbidity,25.56666666666666,False
+joint_exact_agreement,P0_direct_baseline,MammothModa2,light_absorption,31.66666666666666,True
+joint_exact_agreement,P0_direct_baseline,S1-Omni-Image 54B,caustics,46.26666666666666,False
+joint_exact_agreement,P0_direct_baseline,S1-Omni-Image 54B,refraction,13.33333333333333,False
+joint_exact_agreement,P0_direct_baseline,S1-Omni-Image 54B,sun_glint,76.73333333333333,True
+joint_exact_agreement,P0_direct_baseline,S1-Omni-Image 54B,turbidity,35.3,False
+joint_exact_agreement,P0_direct_baseline,S1-Omni-Image 54B,light_absorption,26.333333333333332,False
+joint_exact_agreement,P0_direct_baseline,SenseNova-U1 8B,caustics,53.666666666666664,False
+joint_exact_agreement,P0_direct_baseline,SenseNova-U1 8B,refraction,25.86666666666666,True
+joint_exact_agreement,P0_direct_baseline,SenseNova-U1 8B,sun_glint,75.9,False
+joint_exact_agreement,P0_direct_baseline,SenseNova-U1 8B,turbidity,31.33333333333333,False
+joint_exact_agreement,P0_direct_baseline,SenseNova-U1 8B,light_absorption,31.36666666666666,False
+joint_exact_agreement,P1_expert_role,BAGEL,caustics,40.0,False
+joint_exact_agreement,P1_expert_role,BAGEL,refraction,4.63333333333333,False
+joint_exact_agreement,P1_expert_role,BAGEL,sun_glint,76.0,False
+joint_exact_agreement,P1_expert_role,BAGEL,turbidity,17.63333333333333,False
+joint_exact_agreement,P1_expert_role,BAGEL,light_absorption,8.93333333333333,False
+joint_exact_agreement,P1_expert_role,InternVL-U 4B,caustics,40.0,False
+joint_exact_agreement,P1_expert_role,InternVL-U 4B,refraction,4.6,False
+joint_exact_agreement,P1_expert_role,InternVL-U 4B,sun_glint,76.13333333333333,False
+joint_exact_agreement,P1_expert_role,InternVL-U 4B,turbidity,40.5,True
+joint_exact_agreement,P1_expert_role,InternVL-U 4B,light_absorption,19.06666666666666,False
+joint_exact_agreement,P1_expert_role,MammothModa2,caustics,46.13333333333333,False
+joint_exact_agreement,P1_expert_role,MammothModa2,refraction,18.0,True
+joint_exact_agreement,P1_expert_role,MammothModa2,sun_glint,71.76666666666667,False
+joint_exact_agreement,P1_expert_role,MammothModa2,turbidity,26.200000000000003,False
+joint_exact_agreement,P1_expert_role,MammothModa2,light_absorption,33.56666666666666,True
+joint_exact_agreement,P1_expert_role,S1-Omni-Image 54B,caustics,55.300000000000004,True
+joint_exact_agreement,P1_expert_role,S1-Omni-Image 54B,refraction,11.166666666666659,False
+joint_exact_agreement,P1_expert_role,S1-Omni-Image 54B,sun_glint,70.76666666666667,False
+joint_exact_agreement,P1_expert_role,S1-Omni-Image 54B,turbidity,28.03333333333333,False
+joint_exact_agreement,P1_expert_role,S1-Omni-Image 54B,light_absorption,32.7,False
+joint_exact_agreement,P1_expert_role,SenseNova-U1 8B,caustics,46.7,False
+joint_exact_agreement,P1_expert_role,SenseNova-U1 8B,refraction,17.53333333333333,False
+joint_exact_agreement,P1_expert_role,SenseNova-U1 8B,sun_glint,77.56666666666666,True
+joint_exact_agreement,P1_expert_role,SenseNova-U1 8B,turbidity,27.333333333333332,False
+joint_exact_agreement,P1_expert_role,SenseNova-U1 8B,light_absorption,32.63333333333333,False
+joint_exact_agreement,P2_physical_rubric,BAGEL,caustics,40.0,False
+joint_exact_agreement,P2_physical_rubric,BAGEL,refraction,4.6,False
+joint_exact_agreement,P2_physical_rubric,BAGEL,sun_glint,76.0,False
+joint_exact_agreement,P2_physical_rubric,BAGEL,turbidity,48.4,False
+joint_exact_agreement,P2_physical_rubric,BAGEL,light_absorption,8.93333333333333,False
+joint_exact_agreement,P2_physical_rubric,InternVL-U 4B,caustics,40.0,False
+joint_exact_agreement,P2_physical_rubric,InternVL-U 4B,refraction,4.6,False
+joint_exact_agreement,P2_physical_rubric,InternVL-U 4B,sun_glint,76.03333333333333,False
+joint_exact_agreement,P2_physical_rubric,InternVL-U 4B,turbidity,48.43333333333333,True
+joint_exact_agreement,P2_physical_rubric,InternVL-U 4B,light_absorption,8.9,False
+joint_exact_agreement,P2_physical_rubric,MammothModa2,caustics,39.93333333333333,False
+joint_exact_agreement,P2_physical_rubric,MammothModa2,refraction,19.400000000000002,True
+joint_exact_agreement,P2_physical_rubric,MammothModa2,sun_glint,77.93333333333334,True
+joint_exact_agreement,P2_physical_rubric,MammothModa2,turbidity,43.36666666666666,False
+joint_exact_agreement,P2_physical_rubric,MammothModa2,light_absorption,17.599999999999998,True
+joint_exact_agreement,P2_physical_rubric,S1-Omni-Image 54B,caustics,46.1,False
+joint_exact_agreement,P2_physical_rubric,S1-Omni-Image 54B,refraction,8.6,False
+joint_exact_agreement,P2_physical_rubric,S1-Omni-Image 54B,sun_glint,76.1,False
+joint_exact_agreement,P2_physical_rubric,S1-Omni-Image 54B,turbidity,47.73333333333333,False
+joint_exact_agreement,P2_physical_rubric,S1-Omni-Image 54B,light_absorption,9.46666666666666,False
+joint_exact_agreement,P2_physical_rubric,SenseNova-U1 8B,caustics,75.36666666666667,True
+joint_exact_agreement,P2_physical_rubric,SenseNova-U1 8B,refraction,4.73333333333333,False
+joint_exact_agreement,P2_physical_rubric,SenseNova-U1 8B,sun_glint,76.23333333333333,False
+joint_exact_agreement,P2_physical_rubric,SenseNova-U1 8B,turbidity,47.266666666666666,False
+joint_exact_agreement,P2_physical_rubric,SenseNova-U1 8B,light_absorption,12.56666666666666,False
+joint_exact_agreement,P3_decomposed_checklist,BAGEL,caustics,40.0,False
+joint_exact_agreement,P3_decomposed_checklist,BAGEL,refraction,4.6,False
+joint_exact_agreement,P3_decomposed_checklist,BAGEL,sun_glint,76.0,False
+joint_exact_agreement,P3_decomposed_checklist,BAGEL,turbidity,48.36666666666667,True
+joint_exact_agreement,P3_decomposed_checklist,BAGEL,light_absorption,8.93333333333333,False
+joint_exact_agreement,P3_decomposed_checklist,InternVL-U 4B,caustics,32.06666666666666,False
+joint_exact_agreement,P3_decomposed_checklist,InternVL-U 4B,refraction,5.6000000000000005,False
+joint_exact_agreement,P3_decomposed_checklist,InternVL-U 4B,sun_glint,76.43333333333334,False
+joint_exact_agreement,P3_decomposed_checklist,InternVL-U 4B,turbidity,15.233333333333329,False
+joint_exact_agreement,P3_decomposed_checklist,InternVL-U 4B,light_absorption,21.033333333333328,False
+joint_exact_agreement,P3_decomposed_checklist,MammothModa2,caustics,39.733333333333334,False
+joint_exact_agreement,P3_decomposed_checklist,MammothModa2,refraction,9.83333333333333,True
+joint_exact_agreement,P3_decomposed_checklist,MammothModa2,sun_glint,76.73333333333333,True
+joint_exact_agreement,P3_decomposed_checklist,MammothModa2,turbidity,26.53333333333333,False
+joint_exact_agreement,P3_decomposed_checklist,MammothModa2,light_absorption,19.23333333333333,False
+joint_exact_agreement,P3_decomposed_checklist,S1-Omni-Image 54B,caustics,49.26666666666666,True
+joint_exact_agreement,P3_decomposed_checklist,S1-Omni-Image 54B,refraction,5.0,False
+joint_exact_agreement,P3_decomposed_checklist,S1-Omni-Image 54B,sun_glint,76.2,False
+joint_exact_agreement,P3_decomposed_checklist,S1-Omni-Image 54B,turbidity,39.2,False
+joint_exact_agreement,P3_decomposed_checklist,S1-Omni-Image 54B,light_absorption,16.43333333333333,False
+joint_exact_agreement,P3_decomposed_checklist,SenseNova-U1 8B,caustics,45.800000000000004,False
+joint_exact_agreement,P3_decomposed_checklist,SenseNova-U1 8B,refraction,4.6,False
+joint_exact_agreement,P3_decomposed_checklist,SenseNova-U1 8B,sun_glint,76.26666666666667,False
+joint_exact_agreement,P3_decomposed_checklist,SenseNova-U1 8B,turbidity,34.733333333333334,False
+joint_exact_agreement,P3_decomposed_checklist,SenseNova-U1 8B,light_absorption,23.633333333333333,True
+joint_rps_score,P0_direct_baseline,BAGEL,caustics,42.27777777777778,False
+joint_rps_score,P0_direct_baseline,BAGEL,refraction,45.28888888888889,False
+joint_rps_score,P0_direct_baseline,BAGEL,sun_glint,81.54444444444444,False
+joint_rps_score,P0_direct_baseline,BAGEL,turbidity,60.544444444444444,False
+joint_rps_score,P0_direct_baseline,BAGEL,light_absorption,41.98888888888888,False
+joint_rps_score,P0_direct_baseline,InternVL-U 4B,caustics,42.64444444444445,False
+joint_rps_score,P0_direct_baseline,InternVL-U 4B,refraction,29.24444444444445,False
+joint_rps_score,P0_direct_baseline,InternVL-U 4B,sun_glint,83.24444444444444,False
+joint_rps_score,P0_direct_baseline,InternVL-U 4B,turbidity,74.9,True
+joint_rps_score,P0_direct_baseline,InternVL-U 4B,light_absorption,51.644444444444446,False
+joint_rps_score,P0_direct_baseline,MammothModa2,caustics,71.06666666666666,False
+joint_rps_score,P0_direct_baseline,MammothModa2,refraction,30.47777777777778,False
+joint_rps_score,P0_direct_baseline,MammothModa2,sun_glint,82.76666666666667,False
+joint_rps_score,P0_direct_baseline,MammothModa2,turbidity,66.77777777777779,False
+joint_rps_score,P0_direct_baseline,MammothModa2,light_absorption,68.84444444444443,True
+joint_rps_score,P0_direct_baseline,S1-Omni-Image 54B,caustics,62.40000000000001,False
+joint_rps_score,P0_direct_baseline,S1-Omni-Image 54B,refraction,40.88888888888888,False
+joint_rps_score,P0_direct_baseline,S1-Omni-Image 54B,sun_glint,83.13333333333334,False
+joint_rps_score,P0_direct_baseline,S1-Omni-Image 54B,turbidity,72.83333333333333,False
+joint_rps_score,P0_direct_baseline,S1-Omni-Image 54B,light_absorption,56.92222222222223,False
+joint_rps_score,P0_direct_baseline,SenseNova-U1 8B,caustics,74.8888888888889,True
+joint_rps_score,P0_direct_baseline,SenseNova-U1 8B,refraction,57.87777777777778,True
+joint_rps_score,P0_direct_baseline,SenseNova-U1 8B,sun_glint,85.2,True
+joint_rps_score,P0_direct_baseline,SenseNova-U1 8B,turbidity,73.17777777777779,False
+joint_rps_score,P0_direct_baseline,SenseNova-U1 8B,light_absorption,68.07777777777777,False
+joint_rps_score,P1_expert_role,BAGEL,caustics,42.27777777777778,False
+joint_rps_score,P1_expert_role,BAGEL,refraction,29.07777777777777,False
+joint_rps_score,P1_expert_role,BAGEL,sun_glint,81.54444444444444,False
+joint_rps_score,P1_expert_role,BAGEL,turbidity,43.73333333333333,False
+joint_rps_score,P1_expert_role,BAGEL,light_absorption,41.74444444444444,False
+joint_rps_score,P1_expert_role,InternVL-U 4B,caustics,42.27777777777778,False
+joint_rps_score,P1_expert_role,InternVL-U 4B,refraction,29.04444444444444,False
+joint_rps_score,P1_expert_role,InternVL-U 4B,sun_glint,82.04444444444444,False
+joint_rps_score,P1_expert_role,InternVL-U 4B,turbidity,72.7,True
+joint_rps_score,P1_expert_role,InternVL-U 4B,light_absorption,49.022222222222226,False
+joint_rps_score,P1_expert_role,MammothModa2,caustics,63.06666666666667,False
+joint_rps_score,P1_expert_role,MammothModa2,refraction,42.855555555555554,False
+joint_rps_score,P1_expert_role,MammothModa2,sun_glint,84.67777777777778,False
+joint_rps_score,P1_expert_role,MammothModa2,turbidity,67.0,False
+joint_rps_score,P1_expert_role,MammothModa2,light_absorption,69.16666666666667,False
+joint_rps_score,P1_expert_role,S1-Omni-Image 54B,caustics,63.92222222222222,False
+joint_rps_score,P1_expert_role,S1-Omni-Image 54B,refraction,42.955555555555556,False
+joint_rps_score,P1_expert_role,S1-Omni-Image 54B,sun_glint,80.72222222222221,False
+joint_rps_score,P1_expert_role,S1-Omni-Image 54B,turbidity,65.75555555555555,False
+joint_rps_score,P1_expert_role,S1-Omni-Image 54B,light_absorption,65.55555555555554,False
+joint_rps_score,P1_expert_role,SenseNova-U1 8B,caustics,71.16666666666667,True
+joint_rps_score,P1_expert_role,SenseNova-U1 8B,refraction,58.08888888888888,True
+joint_rps_score,P1_expert_role,SenseNova-U1 8B,sun_glint,85.28888888888889,True
+joint_rps_score,P1_expert_role,SenseNova-U1 8B,turbidity,69.71111111111111,False
+joint_rps_score,P1_expert_role,SenseNova-U1 8B,light_absorption,72.72222222222223,True
+joint_rps_score,P2_physical_rubric,BAGEL,caustics,42.27777777777778,False
+joint_rps_score,P2_physical_rubric,BAGEL,refraction,29.04444444444444,False
+joint_rps_score,P2_physical_rubric,BAGEL,sun_glint,81.54444444444444,False
+joint_rps_score,P2_physical_rubric,BAGEL,turbidity,76.78888888888889,False
+joint_rps_score,P2_physical_rubric,BAGEL,light_absorption,41.74444444444444,False
+joint_rps_score,P2_physical_rubric,InternVL-U 4B,caustics,42.31111111111111,False
+joint_rps_score,P2_physical_rubric,InternVL-U 4B,refraction,29.08888888888888,False
+joint_rps_score,P2_physical_rubric,InternVL-U 4B,sun_glint,81.6,False
+joint_rps_score,P2_physical_rubric,InternVL-U 4B,turbidity,76.91111111111111,False
+joint_rps_score,P2_physical_rubric,InternVL-U 4B,light_absorption,41.73333333333333,False
+joint_rps_score,P2_physical_rubric,MammothModa2,caustics,58.74444444444444,False
+joint_rps_score,P2_physical_rubric,MammothModa2,refraction,45.777777777777764,True
+joint_rps_score,P2_physical_rubric,MammothModa2,sun_glint,84.71111111111111,True
+joint_rps_score,P2_physical_rubric,MammothModa2,turbidity,76.57777777777778,False
+joint_rps_score,P2_physical_rubric,MammothModa2,light_absorption,55.64444444444445,True
+joint_rps_score,P2_physical_rubric,S1-Omni-Image 54B,caustics,62.24444444444443,False
+joint_rps_score,P2_physical_rubric,S1-Omni-Image 54B,refraction,34.95555555555555,False
+joint_rps_score,P2_physical_rubric,S1-Omni-Image 54B,sun_glint,81.61111111111111,False
+joint_rps_score,P2_physical_rubric,S1-Omni-Image 54B,turbidity,77.58888888888889,True
+joint_rps_score,P2_physical_rubric,S1-Omni-Image 54B,light_absorption,42.37777777777778,False
+joint_rps_score,P2_physical_rubric,SenseNova-U1 8B,caustics,87.1888888888889,True
+joint_rps_score,P2_physical_rubric,SenseNova-U1 8B,refraction,29.17777777777778,False
+joint_rps_score,P2_physical_rubric,SenseNova-U1 8B,sun_glint,81.87777777777778,False
+joint_rps_score,P2_physical_rubric,SenseNova-U1 8B,turbidity,76.71111111111111,False
+joint_rps_score,P2_physical_rubric,SenseNova-U1 8B,light_absorption,46.52222222222222,False
+joint_rps_score,P3_decomposed_checklist,BAGEL,caustics,42.27777777777778,False
+joint_rps_score,P3_decomposed_checklist,BAGEL,refraction,29.04444444444444,False
+joint_rps_score,P3_decomposed_checklist,BAGEL,sun_glint,81.54444444444444,False
+joint_rps_score,P3_decomposed_checklist,BAGEL,turbidity,76.72222222222223,True
+joint_rps_score,P3_decomposed_checklist,BAGEL,light_absorption,41.74444444444444,False
+joint_rps_score,P3_decomposed_checklist,InternVL-U 4B,caustics,42.55555555555556,False
+joint_rps_score,P3_decomposed_checklist,InternVL-U 4B,refraction,30.65555555555556,False
+joint_rps_score,P3_decomposed_checklist,InternVL-U 4B,sun_glint,83.66666666666667,True
+joint_rps_score,P3_decomposed_checklist,InternVL-U 4B,turbidity,50.63333333333333,False
+joint_rps_score,P3_decomposed_checklist,InternVL-U 4B,light_absorption,54.03333333333333,False
+joint_rps_score,P3_decomposed_checklist,MammothModa2,caustics,56.76666666666668,False
+joint_rps_score,P3_decomposed_checklist,MammothModa2,refraction,34.24444444444444,True
+joint_rps_score,P3_decomposed_checklist,MammothModa2,sun_glint,83.45555555555555,False
+joint_rps_score,P3_decomposed_checklist,MammothModa2,turbidity,68.15555555555555,False
+joint_rps_score,P3_decomposed_checklist,MammothModa2,light_absorption,55.55555555555556,True
+joint_rps_score,P3_decomposed_checklist,S1-Omni-Image 54B,caustics,53.12222222222223,False
+joint_rps_score,P3_decomposed_checklist,S1-Omni-Image 54B,refraction,29.41111111111111,False
+joint_rps_score,P3_decomposed_checklist,S1-Omni-Image 54B,sun_glint,81.87777777777778,False
+joint_rps_score,P3_decomposed_checklist,S1-Omni-Image 54B,turbidity,68.27777777777777,False
+joint_rps_score,P3_decomposed_checklist,S1-Omni-Image 54B,light_absorption,49.48888888888888,False
+joint_rps_score,P3_decomposed_checklist,SenseNova-U1 8B,caustics,69.23333333333332,True
+joint_rps_score,P3_decomposed_checklist,SenseNova-U1 8B,refraction,29.04444444444444,False
+joint_rps_score,P3_decomposed_checklist,SenseNova-U1 8B,sun_glint,81.84444444444445,False
+joint_rps_score,P3_decomposed_checklist,SenseNova-U1 8B,turbidity,73.41111111111111,False
+joint_rps_score,P3_decomposed_checklist,SenseNova-U1 8B,light_absorption,54.29999999999999,False

@@ -1,0 +1,7 @@
+{
+  "records": 42,
+  "cases": 14,
+  "metrics_sha256": "467cd6180ed009c51f2a43d680d4f7dc02b2adf461af0888ec9288eb4b96b9eb",
+  "protocol_sha256": "625c8c8ed28832b7db4f9aa011ae3f54e89bc1eab2db834fe7c3d2d74daf8b9b",
+  "assembled_from_validated_runs": true
+}

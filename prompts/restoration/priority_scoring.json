@@ -1,0 +1,21 @@
+{
+  "config_id": "water_distortion_priority_scoring_table1_v1",
+  "source": "Attached manuscript Table I and Equation (1)",
+  "formula": "correction_score = base_priority * severity_score * confidence",
+  "severity_score": {
+    "none": 0,
+    "low": 1,
+    "medium": 2,
+    "high": 3
+  },
+  "base_priority": {
+    "sun_glint": 5,
+    "refraction": 4,
+    "caustics": 3,
+    "turbidity": 3,
+    "light_absorption": 2,
+    "none": 0
+  },
+  "ordering": "Sort active distortions by decreasing correction score. A zero score receives no correction.",
+  "research_note": "Weights determine restoration order and are not physical measurements. Ground-truth labels may select examples but are not passed to the restoration model."
+}

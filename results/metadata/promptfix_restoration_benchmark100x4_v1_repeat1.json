@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "run_name": "promptfix_restoration_benchmark100x4_v1_repeat1",
+  "created_at_utc": "2026-09-02T11:31:17.317247+00:00",
+  "task": "restoration_only",
+  "explicitly_excluded": [
+    "distortion assessment",
+    "ground-truth access",
+    "training",
+    "fine-tuning",
+    "hyperparameter selection"
+  ],
+  "model_label": "PromptFix",
+  "backend": "promptfix_official_frozen",
+  "repeat_index": 1,
+  "image_count": 100,
+  "prompt_count": 4,
+  "expected_outputs": 400,
+  "protocol_fingerprint": "4180050bc436fcea293f67444f1248bdc1be6b57411ef8e8784b730c9ed8b740",
+  "protocol": {
+    "backend": "promptfix",
+    "repeat_index": 1,
+    "base_seed": 42,
+    "seed_policy": "base_seed + selection_rank - 1; same seeds and hyperparameters in repeats 1-3",
+    "manifest_sha256": "821c897868d20bda9c184f4a213790c9fed360b6193d07add8b0d47923992166",
+    "compact_prompt_sha256": "b062b7d155e3576131d52fd18c879eff56137e7082d92e08915f06334b3be6e8",
+    "original_prompt_sha256": "ee40216888f9b7469da46b0213d1249d733c083ecfaffe39ba30586597ae1a3e",
+    "prompt_ids": [
+      "R0_priority_direct",
+      "R1_expert_optics",
+      "R2_reasoning_guided",
+      "R3_conservative_constraints"
+    ],
+    "source_commit": "5c8a34db6a38b865a28ec194b1c1765b910cf102",
+    "promptfix_resolution": 640,
+    "promptfix_steps": 20,
+    "promptfix_text_cfg": 6.5,
+    "promptfix_image_cfg": 1.25,
+    "size_policy": "official PromptFix 640-pixel preprocessing plus declared Lanczos return to source size",
+    "model_revision": "d259cfcd53012cb93c535bfd920bb439c3cd99d3ac07317bd83dcf8a70e21e49",
+    "weight_hashes": {
+      "models/PromptFix/checkpoints/promptfix.ckpt": "d259cfcd53012cb93c535bfd920bb439c3cd99d3ac07317bd83dcf8a70e21e49"
+    },
+    "checkpoint_load_notes": {
+      "accepted_missing_keys": [
+        "alphas_cumprod",
+        "alphas_cumprod_prev",
+        "betas",
+        "log_one_minus_alphas_cumprod",
+        "posterior_log_variance_clipped",
+        "posterior_mean_coef1",
+        "posterior_mean_coef2",
+        "posterior_variance",
+        "sqrt_alphas_cumprod",
+        "sqrt_one_minus_alphas_cumprod",
+        "sqrt_recip_alphas_cumprod",
+        "sqrt_recipm1_alphas_cumprod"
+      ],
+      "reason": "Diffusion schedule buffers are reconstructed deterministically from the pinned YAML before checkpoint loading."
+    }
+  },
+  "weight_hashes": {
+    "models/PromptFix/checkpoints/promptfix.ckpt": "d259cfcd53012cb93c535bfd920bb439c3cd99d3ac07317bd83dcf8a70e21e49"
+  },
+  "prompt_adaptation_note": "The same four prompt intents/IDs are rendered compactly for non-LLM restoration encoders. R2 executes the precomputed plan and does not claim model reasoning. PromptFix receives a second compact flaw description derived from the same frozen diagnosis.",
+  "inference_manifest": "experiments/restoration_benchmark100_inference_only.json",
+  "prompt_file": "prompts/restoration/non_llm_restoration_prompts.json",
+  "output_dir": "results/restoration/promptfix_restoration_benchmark100x4_v1_repeat1",
+  "environment": {
+    "python": "3.10.19",
+    "torch": "2.1.1",
+    "transformers": "4.36.2",
+    "numpy": "1.25.2",
+    "pillow": "10.4.0",
+    "k_diffusion": "0.2.0.dev0",
+    "hostname": "gpu214-06",
+    "slurm_job_id": "51209536",
+    "cuda_visible_devices": "0",
+    "cublas_workspace_config": ":4096:8"
+  }
+}

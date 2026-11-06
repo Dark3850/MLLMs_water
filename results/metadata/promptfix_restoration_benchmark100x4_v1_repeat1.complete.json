@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "run_name": "promptfix_restoration_benchmark100x4_v1_repeat1",
+  "completed_at_utc": "2026-09-02T12:48:51.134829+00:00",
+  "protocol_fingerprint": "4180050bc436fcea293f67444f1248bdc1be6b57411ef8e8784b730c9ed8b740",
+  "completed_outputs": 400,
+  "expected_outputs": 400,
+  "results_file": "results/json/promptfix_restoration_benchmark100x4_v1_repeat1.jsonl",
+  "results_sha256": "b2997470bc7eb4cc09ca02e6fe99d406606eac08f58a614c09ae9eca439cccd9",
+  "ground_truth_accessed": false
+}

@@ -1,0 +1,99 @@
+model,distortion,metric,minimum,maximum,range,best_prompt_id,best_prompt
+BAGEL,caustics,presence_balanced_accuracy,0.500000,0.500000,0.000000,P0_direct_baseline,P0
+BAGEL,caustics,joint_rps_score,0.422778,0.422778,0.000000,P0_direct_baseline,P0
+BAGEL,caustics,severity_detection_coverage,0.000000,0.000000,0.000000,P0_direct_baseline,P0
+BAGEL,refraction,presence_balanced_accuracy,0.500000,0.681737,0.181737,P0_direct_baseline,P0
+BAGEL,refraction,joint_rps_score,0.290444,0.452889,0.162444,P0_direct_baseline,P0
+BAGEL,refraction,conditional_severity_rps_score,0.500000,0.595193,0.095193,P0_direct_baseline,P0
+BAGEL,refraction,severity_detection_coverage,0.000000,0.369906,0.369906,P0_direct_baseline,P0
+BAGEL,sun_glint,presence_balanced_accuracy,0.500000,0.500000,0.000000,P0_direct_baseline,P0
+BAGEL,sun_glint,joint_rps_score,0.815444,0.815444,0.000000,P0_direct_baseline,P0
+BAGEL,sun_glint,severity_detection_coverage,0.000000,0.000000,0.000000,P0_direct_baseline,P0
+BAGEL,turbidity,presence_balanced_accuracy,0.498248,0.506434,0.008186,P1_expert_role,P1
+BAGEL,turbidity,joint_rps_score,0.437333,0.767889,0.330556,P2_physical_rubric,P2
+BAGEL,turbidity,conditional_severity_rps_score,0.278119,0.337813,0.059694,P1_expert_role,P1
+BAGEL,turbidity,severity_detection_coverage,0.000000,0.832765,0.832765,P1_expert_role,P1
+BAGEL,light_absorption,presence_balanced_accuracy,0.499787,0.500000,0.000213,P1_expert_role,P1
+BAGEL,light_absorption,joint_rps_score,0.417444,0.419889,0.002444,P0_direct_baseline,P0
+BAGEL,light_absorption,conditional_severity_rps_score,0.423729,0.423729,0.000000,P0_direct_baseline,P0
+BAGEL,light_absorption,severity_detection_coverage,0.000000,0.021763,0.021763,P0_direct_baseline,P0
+InternVL-U 4B,caustics,presence_balanced_accuracy,0.466667,0.500833,0.034167,P2_physical_rubric,P2
+InternVL-U 4B,caustics,joint_rps_score,0.422778,0.426444,0.003667,P0_direct_baseline,P0
+InternVL-U 4B,caustics,conditional_severity_rps_score,0.000000,0.168196,0.168196,P3_decomposed_checklist,P3
+InternVL-U 4B,caustics,severity_detection_coverage,0.000000,0.188333,0.188333,P0_direct_baseline,P0
+InternVL-U 4B,refraction,presence_balanced_accuracy,0.500000,0.503145,0.003145,P0_direct_baseline,P0
+InternVL-U 4B,refraction,joint_rps_score,0.290444,0.306556,0.016111,P3_decomposed_checklist,P3
+InternVL-U 4B,refraction,conditional_severity_rps_score,0.420290,0.500000,0.079710,P2_physical_rubric,P2
+InternVL-U 4B,refraction,severity_detection_coverage,0.000000,0.048067,0.048067,P3_decomposed_checklist,P3
+InternVL-U 4B,sun_glint,presence_balanced_accuracy,0.502083,0.628545,0.126462,P3_decomposed_checklist,P3
+InternVL-U 4B,sun_glint,joint_rps_score,0.816000,0.836667,0.020667,P3_decomposed_checklist,P3
+InternVL-U 4B,sun_glint,conditional_severity_rps_score,0.366667,0.666667,0.300000,P2_physical_rubric,P2
+InternVL-U 4B,sun_glint,severity_detection_coverage,0.004484,0.291480,0.286996,P3_decomposed_checklist,P3
+InternVL-U 4B,turbidity,presence_balanced_accuracy,0.472382,0.498915,0.026533,P2_physical_rubric,P2
+InternVL-U 4B,turbidity,joint_rps_score,0.506333,0.769111,0.262778,P2_physical_rubric,P2
+InternVL-U 4B,turbidity,conditional_severity_rps_score,0.473466,0.783962,0.310496,P0_direct_baseline,P0
+InternVL-U 4B,turbidity,severity_detection_coverage,0.001706,0.948805,0.947099,P3_decomposed_checklist,P3
+InternVL-U 4B,light_absorption,presence_balanced_accuracy,0.434712,0.553422,0.118709,P3_decomposed_checklist,P3
+InternVL-U 4B,light_absorption,joint_rps_score,0.417333,0.540333,0.123000,P3_decomposed_checklist,P3
+InternVL-U 4B,light_absorption,conditional_severity_rps_score,0.545635,0.701172,0.155537,P1_expert_role,P1
+InternVL-U 4B,light_absorption,severity_detection_coverage,0.000000,0.417845,0.417845,P3_decomposed_checklist,P3
+MammothModa2,caustics,presence_balanced_accuracy,0.837083,0.915833,0.078750,P0_direct_baseline,P0
+MammothModa2,caustics,joint_rps_score,0.567667,0.710667,0.143000,P0_direct_baseline,P0
+MammothModa2,caustics,conditional_severity_rps_score,0.089774,0.393146,0.303373,P0_direct_baseline,P0
+MammothModa2,caustics,severity_detection_coverage,0.711667,0.891667,0.180000,P0_direct_baseline,P0
+MammothModa2,refraction,presence_balanced_accuracy,0.444095,0.588931,0.144836,P2_physical_rubric,P2
+MammothModa2,refraction,joint_rps_score,0.304778,0.457778,0.153000,P2_physical_rubric,P2
+MammothModa2,refraction,conditional_severity_rps_score,0.430350,0.583871,0.153521,P0_direct_baseline,P0
+MammothModa2,refraction,severity_detection_coverage,0.055381,0.539185,0.483804,P2_physical_rubric,P2
+MammothModa2,sun_glint,presence_balanced_accuracy,0.599817,0.734832,0.135015,P1_expert_role,P1
+MammothModa2,sun_glint,joint_rps_score,0.827667,0.847111,0.019444,P2_physical_rubric,P2
+MammothModa2,sun_glint,conditional_severity_rps_score,0.431111,0.702020,0.270909,P0_direct_baseline,P0
+MammothModa2,sun_glint,severity_detection_coverage,0.219731,0.654709,0.434978,P1_expert_role,P1
+MammothModa2,turbidity,presence_balanced_accuracy,0.504600,0.526306,0.021706,P2_physical_rubric,P2
+MammothModa2,turbidity,joint_rps_score,0.667778,0.765778,0.098000,P2_physical_rubric,P2
+MammothModa2,turbidity,conditional_severity_rps_score,0.687104,0.761006,0.073902,P2_physical_rubric,P2
+MammothModa2,turbidity,severity_detection_coverage,0.474403,0.986348,0.511945,P1_expert_role,P1
+MammothModa2,light_absorption,presence_balanced_accuracy,0.526068,0.581726,0.055659,P1_expert_role,P1
+MammothModa2,light_absorption,joint_rps_score,0.555556,0.691667,0.136111,P1_expert_role,P1
+MammothModa2,light_absorption,conditional_severity_rps_score,0.476704,0.604758,0.128054,P0_direct_baseline,P0
+MammothModa2,light_absorption,severity_detection_coverage,0.430903,0.883569,0.452666,P1_expert_role,P1
+S1-Omni-Image 54B,caustics,presence_balanced_accuracy,0.603750,0.692917,0.089167,P0_direct_baseline,P0
+S1-Omni-Image 54B,caustics,joint_rps_score,0.531222,0.639222,0.108000,P1_expert_role,P1
+S1-Omni-Image 54B,caustics,conditional_severity_rps_score,0.688060,0.866213,0.178153,P3_decomposed_checklist,P3
+S1-Omni-Image 54B,caustics,severity_detection_coverage,0.245000,0.651667,0.406667,P2_physical_rubric,P2
+S1-Omni-Image 54B,refraction,presence_balanced_accuracy,0.505241,0.575267,0.070026,P1_expert_role,P1
+S1-Omni-Image 54B,refraction,joint_rps_score,0.294111,0.429556,0.135444,P1_expert_role,P1
+S1-Omni-Image 54B,refraction,conditional_severity_rps_score,0.447917,0.583333,0.135417,P3_decomposed_checklist,P3
+S1-Omni-Image 54B,refraction,severity_detection_coverage,0.010449,0.368861,0.358412,P1_expert_role,P1
+S1-Omni-Image 54B,sun_glint,presence_balanced_accuracy,0.502083,0.572588,0.070504,P0_direct_baseline,P0
+S1-Omni-Image 54B,sun_glint,joint_rps_score,0.807222,0.831333,0.024111,P0_direct_baseline,P0
+S1-Omni-Image 54B,sun_glint,conditional_severity_rps_score,0.571429,1.000000,0.428571,P2_physical_rubric,P2
+S1-Omni-Image 54B,sun_glint,severity_detection_coverage,0.004484,0.219731,0.215247,P1_expert_role,P1
+S1-Omni-Image 54B,turbidity,presence_balanced_accuracy,0.496521,0.527744,0.031223,P1_expert_role,P1
+S1-Omni-Image 54B,turbidity,joint_rps_score,0.657556,0.775889,0.118333,P2_physical_rubric,P2
+S1-Omni-Image 54B,turbidity,conditional_severity_rps_score,0.379357,0.776786,0.397429,P2_physical_rubric,P2
+S1-Omni-Image 54B,turbidity,severity_detection_coverage,0.168942,0.786689,0.617747,P1_expert_role,P1
+S1-Omni-Image 54B,light_absorption,presence_balanced_accuracy,0.506802,0.574351,0.067549,P1_expert_role,P1
+S1-Omni-Image 54B,light_absorption,joint_rps_score,0.423778,0.655556,0.231778,P1_expert_role,P1
+S1-Omni-Image 54B,light_absorption,conditional_severity_rps_score,0.662558,0.705128,0.042570,P2_physical_rubric,P2
+S1-Omni-Image 54B,light_absorption,severity_detection_coverage,0.014146,0.684440,0.670294,P1_expert_role,P1
+SenseNova-U1 8B,caustics,presence_balanced_accuracy,0.629167,0.847083,0.217917,P2_physical_rubric,P2
+SenseNova-U1 8B,caustics,joint_rps_score,0.692333,0.871889,0.179556,P2_physical_rubric,P2
+SenseNova-U1 8B,caustics,conditional_severity_rps_score,0.765442,0.849099,0.083657,P2_physical_rubric,P2
+SenseNova-U1 8B,caustics,severity_detection_coverage,0.986667,0.998333,0.011667,P1_expert_role,P1
+SenseNova-U1 8B,refraction,presence_balanced_accuracy,0.500000,0.526562,0.026562,P0_direct_baseline,P0
+SenseNova-U1 8B,refraction,joint_rps_score,0.290444,0.580889,0.290444,P1_expert_role,P1
+SenseNova-U1 8B,refraction,conditional_severity_rps_score,0.406298,0.611111,0.204813,P2_physical_rubric,P2
+SenseNova-U1 8B,refraction,severity_detection_coverage,0.000000,0.914316,0.914316,P0_direct_baseline,P0
+SenseNova-U1 8B,sun_glint,presence_balanced_accuracy,0.518750,0.697222,0.178472,P0_direct_baseline,P0
+SenseNova-U1 8B,sun_glint,joint_rps_score,0.818444,0.852889,0.034444,P1_expert_role,P1
+SenseNova-U1 8B,sun_glint,conditional_severity_rps_score,0.466997,0.592593,0.125596,P3_decomposed_checklist,P3
+SenseNova-U1 8B,sun_glint,severity_detection_coverage,0.040359,0.452915,0.412556,P0_direct_baseline,P0
+SenseNova-U1 8B,turbidity,presence_balanced_accuracy,0.451997,0.498416,0.046419,P1_expert_role,P1
+SenseNova-U1 8B,turbidity,joint_rps_score,0.697111,0.767111,0.070000,P2_physical_rubric,P2
+SenseNova-U1 8B,turbidity,conditional_severity_rps_score,0.734443,0.779762,0.045319,P2_physical_rubric,P2
+SenseNova-U1 8B,turbidity,severity_detection_coverage,0.059727,0.994881,0.935154,P1_expert_role,P1
+SenseNova-U1 8B,light_absorption,presence_balanced_accuracy,0.462075,0.497804,0.035729,P1_expert_role,P1
+SenseNova-U1 8B,light_absorption,joint_rps_score,0.465222,0.727222,0.262000,P1_expert_role,P1
+SenseNova-U1 8B,light_absorption,conditional_severity_rps_score,0.561909,0.680090,0.118182,P3_decomposed_checklist,P3
+SenseNova-U1 8B,light_absorption,severity_detection_coverage,0.144723,0.995647,0.850925,P1_expert_role,P1

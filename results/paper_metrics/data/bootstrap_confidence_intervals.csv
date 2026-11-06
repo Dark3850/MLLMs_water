@@ -1,0 +1,31 @@
+model,metric,bootstrap_replicates,ci_lower,ci_upper
+BAGEL,presence_soft_agreement,1000,0.425067,0.440207
+BAGEL,presence_balanced_accuracy,1000,0.530756,0.541572
+BAGEL,joint_rps_score,1000,0.536332,0.549689
+BAGEL,severity_detection_coverage,1000,0.140461,0.157596
+BAGEL,refpositive_e2e_ordinal_score,1000,0.300874,0.318714
+BAGEL,conditional_severity_rps_score,1000,0.387799,0.478745
+InternVL-U 4B,presence_soft_agreement,1000,0.442395,0.463335
+InternVL-U 4B,presence_balanced_accuracy,1000,0.517629,0.542806
+InternVL-U 4B,joint_rps_score,1000,0.516177,0.531067
+InternVL-U 4B,severity_detection_coverage,1000,0.361494,0.395310
+InternVL-U 4B,refpositive_e2e_ordinal_score,1000,0.359863,0.380730
+InternVL-U 4B,conditional_severity_rps_score,1000,0.409057,0.457849
+MammothModa2,presence_soft_agreement,1000,0.594530,0.614735
+MammothModa2,presence_balanced_accuracy,1000,0.597124,0.627697
+MammothModa2,joint_rps_score,1000,0.633867,0.646024
+MammothModa2,severity_detection_coverage,1000,0.653673,0.683779
+MammothModa2,refpositive_e2e_ordinal_score,1000,0.556151,0.579191
+MammothModa2,conditional_severity_rps_score,1000,0.580572,0.614495
+S1-Omni-Image 54B,presence_soft_agreement,1000,0.580265,0.607535
+S1-Omni-Image 54B,presence_balanced_accuracy,1000,0.565582,0.599151
+S1-Omni-Image 54B,joint_rps_score,1000,0.627955,0.646624
+S1-Omni-Image 54B,severity_detection_coverage,1000,0.495479,0.544117
+S1-Omni-Image 54B,refpositive_e2e_ordinal_score,1000,0.495274,0.526136
+S1-Omni-Image 54B,conditional_severity_rps_score,1000,0.634642,0.675201
+SenseNova-U1 8B,presence_soft_agreement,1000,0.741465,0.764200
+SenseNova-U1 8B,presence_balanced_accuracy,1000,0.556978,0.580001
+SenseNova-U1 8B,joint_rps_score,1000,0.710488,0.726292
+SenseNova-U1 8B,severity_detection_coverage,1000,0.834249,0.860671
+SenseNova-U1 8B,refpositive_e2e_ordinal_score,1000,0.663751,0.684700
+SenseNova-U1 8B,conditional_severity_rps_score,1000,0.593929,0.623130

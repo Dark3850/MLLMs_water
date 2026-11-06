@@ -1,0 +1,9 @@
+# Preserve the recorded hashes of benchmark files across operating systems.
+/GT_Interface_Estimation/** -text
+/analysis/** -text
+/data/** -text
+/experiments/** -text
+/models/** -text
+/prompts/** -text
+/results/** -text
+/scripts/** -text

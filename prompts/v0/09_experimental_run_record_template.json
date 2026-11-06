@@ -1,0 +1,31 @@
+{
+  "template_id": "experimental_run_record_v1",
+  "description": "Template for logging each image-level experiment in the VLM/MLLM water-distortion restoration benchmark.",
+  "record": {
+    "project": "MLLM_VLM_water_distortion_restoration_benchmark",
+    "dataset": "{{DATASET_NAME}}",
+    "image_id": "{{IMAGE_ID}}",
+    "model": "{{MODEL_NAME}}",
+    "model_version": "{{MODEL_VERSION}}",
+    "prompt_id": "{{PROMPT_ID}}",
+    "prompt_family": "{{PROMPT_FAMILY}}",
+    "temperature": 0,
+    "input_image_path": "{{INPUT_IMAGE_PATH}}",
+    "ground_truth_image_path": "{{GROUND_TRUTH_IMAGE_PATH_OR_NULL}}",
+    "diagnosis_json": {},
+    "restoration_plan_json": {},
+    "restoration_instruction": "",
+    "restored_image_path": "{{RESTORED_IMAGE_PATH_OR_NULL}}",
+    "metrics": {
+      "psnr": null,
+      "ssim": null,
+      "lpips": null,
+      "niqe": null,
+      "brisque": null,
+      "clip_iqa": null,
+      "musiq": null,
+      "liqe": null
+    },
+    "notes": ""
+  }
+}

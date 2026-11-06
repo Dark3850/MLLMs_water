@@ -1,0 +1,2 @@
+scope,name,n,spearman_rho,spearman_ci_lower,spearman_ci_upper,spearman_p,pearson_r,pearson_p
+aggregate_model_distortion,"Distortion-mean confidence vs. annotator agreement (n=20: 4 models x 5 distortions, cluster-bootstrapped over distortions)",20,-0.055183,-0.264135,0.179315,,-0.105742,

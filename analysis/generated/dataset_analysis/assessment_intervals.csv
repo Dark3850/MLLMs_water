@@ -1,0 +1,161 @@
+dataset,model,prompt_id,metric,ci_lower,ci_upper,bootstrap_replicates,finite_replicates,n_images
+KAUSTics,BAGEL,P0_direct_baseline,presence_balanced_accuracy,0.4502952295035887,0.5759931497132919,1000,1000,600
+KAUSTics,BAGEL,P0_direct_baseline,joint_rps_score,0.5479240740740741,0.5632601851851852,1000,1000,600
+KAUSTics,BAGEL,P0_direct_baseline,conditional_severity_rps_score,0.5599757174861281,0.643615260394049,1000,1000,600
+KAUSTics,BAGEL,P0_direct_baseline,severity_detection_coverage,0.17044677073774145,0.19717582153301522,1000,1000,600
+KAUSTics,BAGEL,P1_expert_role,presence_balanced_accuracy,0.49563976220844075,0.5037393883022595,1000,1000,600
+KAUSTics,BAGEL,P1_expert_role,joint_rps_score,0.4431083333333333,0.4558148148148148,1000,1000,600
+KAUSTics,BAGEL,P1_expert_role,conditional_severity_rps_score,0.3673970713073005,0.46586434078036504,1000,1000,600
+KAUSTics,BAGEL,P1_expert_role,severity_detection_coverage,0.17365493664800044,0.19600650042625747,1000,1000,600
+KAUSTics,BAGEL,P2_physical_rubric,presence_balanced_accuracy,0.5,0.5,1000,1000,600
+KAUSTics,BAGEL,P2_physical_rubric,joint_rps_score,0.49992499999999995,0.5132962962962963,1000,1000,600
+KAUSTics,BAGEL,P2_physical_rubric,conditional_severity_rps_score,,,1000,0,600
+KAUSTics,BAGEL,P2_physical_rubric,severity_detection_coverage,0.0,0.0,1000,1000,600
+KAUSTics,BAGEL,P3_decomposed_checklist,presence_balanced_accuracy,0.5,0.5,1000,1000,600
+KAUSTics,BAGEL,P3_decomposed_checklist,joint_rps_score,0.49992499999999995,0.5132962962962963,1000,1000,600
+KAUSTics,BAGEL,P3_decomposed_checklist,conditional_severity_rps_score,,,1000,0,600
+KAUSTics,BAGEL,P3_decomposed_checklist,severity_detection_coverage,0.0,0.0,1000,1000,600
+KAUSTics,InternVL-U 4B,P0_direct_baseline,presence_balanced_accuracy,0.47750347895982637,0.516838577481961,1000,1000,600
+KAUSTics,InternVL-U 4B,P0_direct_baseline,joint_rps_score,0.5313314814814813,0.544148148148148,1000,1000,600
+KAUSTics,InternVL-U 4B,P0_direct_baseline,conditional_severity_rps_score,0.4301117444949062,0.49793118300329653,1000,1000,600
+KAUSTics,InternVL-U 4B,P0_direct_baseline,severity_detection_coverage,0.21558285858583484,0.264781597832629,1000,1000,600
+KAUSTics,InternVL-U 4B,P1_expert_role,presence_balanced_accuracy,0.4586401628228157,0.4985341227841036,1000,1000,600
+KAUSTics,InternVL-U 4B,P1_expert_role,joint_rps_score,0.512925925925926,0.5257787037037036,1000,1000,600
+KAUSTics,InternVL-U 4B,P1_expert_role,conditional_severity_rps_score,0.6968331272495447,0.7650772311076782,1000,1000,600
+KAUSTics,InternVL-U 4B,P1_expert_role,severity_detection_coverage,0.14070009489741955,0.1826408489204618,1000,1000,600
+KAUSTics,InternVL-U 4B,P2_physical_rubric,presence_balanced_accuracy,0.5,0.5011311534647187,1000,1000,600
+KAUSTics,InternVL-U 4B,P2_physical_rubric,joint_rps_score,0.5002212962962962,0.5137037037037036,1000,1000,600
+KAUSTics,InternVL-U 4B,P2_physical_rubric,conditional_severity_rps_score,0.4166666666666667,0.4166666666666667,1000,643,600
+KAUSTics,InternVL-U 4B,P2_physical_rubric,severity_detection_coverage,0.0,0.004745508982035928,1000,1000,600
+KAUSTics,InternVL-U 4B,P3_decomposed_checklist,presence_balanced_accuracy,0.5219709247959985,0.5544731311132417,1000,1000,600
+KAUSTics,InternVL-U 4B,P3_decomposed_checklist,joint_rps_score,0.4831101851851852,0.4958527777777778,1000,1000,600
+KAUSTics,InternVL-U 4B,P3_decomposed_checklist,conditional_severity_rps_score,0.4049296269159185,0.445249031824533,1000,1000,600
+KAUSTics,InternVL-U 4B,P3_decomposed_checklist,severity_detection_coverage,0.37895442695224674,0.40903938342011736,1000,1000,600
+KAUSTics,MammothModa2,P0_direct_baseline,presence_balanced_accuracy,0.5309171316921248,0.5827058541377403,1000,1000,600
+KAUSTics,MammothModa2,P0_direct_baseline,joint_rps_score,0.6191481481481482,0.6337796296296296,1000,1000,600
+KAUSTics,MammothModa2,P0_direct_baseline,conditional_severity_rps_score,0.5527069297654872,0.5858432087420211,1000,1000,600
+KAUSTics,MammothModa2,P0_direct_baseline,severity_detection_coverage,0.6578757589246629,0.6846533960041303,1000,1000,600
+KAUSTics,MammothModa2,P1_expert_role,presence_balanced_accuracy,0.5038782900400572,0.6437182301364075,1000,1000,600
+KAUSTics,MammothModa2,P1_expert_role,joint_rps_score,0.638924074074074,0.6558907407407408,1000,1000,600
+KAUSTics,MammothModa2,P1_expert_role,conditional_severity_rps_score,0.48797311679226646,0.5134360560776148,1000,1000,600
+KAUSTics,MammothModa2,P1_expert_role,severity_detection_coverage,0.7999010912357236,0.8338055971394752,1000,1000,600
+KAUSTics,MammothModa2,P2_physical_rubric,presence_balanced_accuracy,0.6102380666144271,0.6253516076109071,1000,1000,600
+KAUSTics,MammothModa2,P2_physical_rubric,joint_rps_score,0.6157379629629629,0.6317833333333334,1000,1000,600
+KAUSTics,MammothModa2,P2_physical_rubric,conditional_severity_rps_score,0.34406920843832084,0.3760687634574778,1000,1000,600
+KAUSTics,MammothModa2,P2_physical_rubric,severity_detection_coverage,0.4725793917901926,0.5082305816095473,1000,1000,600
+KAUSTics,MammothModa2,P3_decomposed_checklist,presence_balanced_accuracy,0.5510292346167392,0.5744526934729125,1000,1000,600
+KAUSTics,MammothModa2,P3_decomposed_checklist,joint_rps_score,0.5707712962962963,0.5857444444444445,1000,1000,600
+KAUSTics,MammothModa2,P3_decomposed_checklist,conditional_severity_rps_score,0.3672342120044667,0.4134668134389219,1000,1000,600
+KAUSTics,MammothModa2,P3_decomposed_checklist,severity_detection_coverage,0.49840119111579084,0.5324249333987477,1000,1000,600
+KAUSTics,S1-Omni-Image 54B,P0_direct_baseline,presence_balanced_accuracy,0.5486678388052132,0.5994167189620866,1000,1000,600
+KAUSTics,S1-Omni-Image 54B,P0_direct_baseline,joint_rps_score,0.6354416666666667,0.6614444444444445,1000,1000,600
+KAUSTics,S1-Omni-Image 54B,P0_direct_baseline,conditional_severity_rps_score,0.6442396006971913,0.6767941263444359,1000,1000,600
+KAUSTics,S1-Omni-Image 54B,P0_direct_baseline,severity_detection_coverage,0.477683041551502,0.5583451203385795,1000,1000,600
+KAUSTics,S1-Omni-Image 54B,P1_expert_role,presence_balanced_accuracy,0.4552257757178644,0.5798394909849699,1000,1000,600
+KAUSTics,S1-Omni-Image 54B,P1_expert_role,joint_rps_score,0.6462185185185184,0.6709685185185186,1000,1000,600
+KAUSTics,S1-Omni-Image 54B,P1_expert_role,conditional_severity_rps_score,0.7000548149867805,0.7237660180975959,1000,1000,600
+KAUSTics,S1-Omni-Image 54B,P1_expert_role,severity_detection_coverage,0.5571992112412016,0.6265245005497504,1000,1000,600
+KAUSTics,S1-Omni-Image 54B,P2_physical_rubric,presence_balanced_accuracy,0.5189480806120649,0.5307659154286226,1000,1000,600
+KAUSTics,S1-Omni-Image 54B,P2_physical_rubric,joint_rps_score,0.6129962962962964,0.632712037037037,1000,1000,600
+KAUSTics,S1-Omni-Image 54B,P2_physical_rubric,conditional_severity_rps_score,0.6677256830536338,0.7095752238339824,1000,1000,600
+KAUSTics,S1-Omni-Image 54B,P2_physical_rubric,severity_detection_coverage,0.22842654125514858,0.2682280073392651,1000,1000,600
+KAUSTics,S1-Omni-Image 54B,P3_decomposed_checklist,presence_balanced_accuracy,0.4925095450883087,0.5081006001014421,1000,1000,600
+KAUSTics,S1-Omni-Image 54B,P3_decomposed_checklist,joint_rps_score,0.5395175925925927,0.5601481481481482,1000,1000,600
+KAUSTics,S1-Omni-Image 54B,P3_decomposed_checklist,conditional_severity_rps_score,0.7221706983351578,0.7942177967429843,1000,1000,600
+KAUSTics,S1-Omni-Image 54B,P3_decomposed_checklist,severity_detection_coverage,0.0764561056012049,0.10664142806579507,1000,1000,600
+KAUSTics,SenseNova-U1 8B,P0_direct_baseline,presence_balanced_accuracy,0.49187030673743815,0.5160120331956828,1000,1000,600
+KAUSTics,SenseNova-U1 8B,P0_direct_baseline,joint_rps_score,0.7794805555555555,0.789037962962963,1000,1000,600
+KAUSTics,SenseNova-U1 8B,P0_direct_baseline,conditional_severity_rps_score,0.6478670408751336,0.6673384316229515,1000,1000,600
+KAUSTics,SenseNova-U1 8B,P0_direct_baseline,severity_detection_coverage,0.9545968019540412,0.9697342358220856,1000,1000,600
+KAUSTics,SenseNova-U1 8B,P1_expert_role,presence_balanced_accuracy,0.49301656759148565,0.619986206735028,1000,1000,600
+KAUSTics,SenseNova-U1 8B,P1_expert_role,joint_rps_score,0.7791064814814814,0.7913777777777777,1000,1000,600
+KAUSTics,SenseNova-U1 8B,P1_expert_role,conditional_severity_rps_score,0.6737409110423954,0.6930042114308785,1000,1000,600
+KAUSTics,SenseNova-U1 8B,P1_expert_role,severity_detection_coverage,0.9441436277412699,0.9603747219905476,1000,1000,600
+KAUSTics,SenseNova-U1 8B,P2_physical_rubric,presence_balanced_accuracy,0.48992139449067545,0.5034056749574333,1000,1000,600
+KAUSTics,SenseNova-U1 8B,P2_physical_rubric,joint_rps_score,0.6713333333333333,0.6843009259259261,1000,1000,600
+KAUSTics,SenseNova-U1 8B,P2_physical_rubric,conditional_severity_rps_score,0.5502745273204959,0.805261199782502,1000,1000,600
+KAUSTics,SenseNova-U1 8B,P2_physical_rubric,severity_detection_coverage,0.24794359666893004,0.2584622765501427,1000,1000,600
+KAUSTics,SenseNova-U1 8B,P3_decomposed_checklist,presence_balanced_accuracy,0.4401754549236507,0.47477713229124363,1000,1000,600
+KAUSTics,SenseNova-U1 8B,P3_decomposed_checklist,joint_rps_score,0.6685546296296296,0.6811148148148148,1000,1000,600
+KAUSTics,SenseNova-U1 8B,P3_decomposed_checklist,conditional_severity_rps_score,0.7762278115301622,0.8245907736333938,1000,1000,600
+KAUSTics,SenseNova-U1 8B,P3_decomposed_checklist,severity_detection_coverage,0.3668335945206751,0.4026999551856564,1000,1000,600
+Sea-Undistort,BAGEL,P0_direct_baseline,presence_balanced_accuracy,0.47684307827530126,0.4988452644908734,1000,1000,400
+Sea-Undistort,BAGEL,P0_direct_baseline,joint_rps_score,0.5124972222222222,0.5378333333333334,1000,1000,400
+Sea-Undistort,BAGEL,P0_direct_baseline,conditional_severity_rps_score,0.23376566188615777,0.384534321947782,1000,1000,400
+Sea-Undistort,BAGEL,P0_direct_baseline,severity_detection_coverage,0.16089043493558114,0.192984801763109,1000,1000,400
+Sea-Undistort,BAGEL,P1_expert_role,presence_balanced_accuracy,0.4946879192166288,0.49947520929034767,1000,1000,400
+Sea-Undistort,BAGEL,P1_expert_role,joint_rps_score,0.5049972222222222,0.5304458333333334,1000,1000,400
+Sea-Undistort,BAGEL,P1_expert_role,conditional_severity_rps_score,0.24746283483216314,0.3214539961713328,1000,1000,400
+Sea-Undistort,BAGEL,P1_expert_role,severity_detection_coverage,0.23734084503560127,0.2477880957925788,1000,1000,400
+Sea-Undistort,BAGEL,P2_physical_rubric,presence_balanced_accuracy,0.4967454642960209,0.5,1000,1000,400
+Sea-Undistort,BAGEL,P2_physical_rubric,joint_rps_score,0.579275,0.6134472222222223,1000,1000,400
+Sea-Undistort,BAGEL,P2_physical_rubric,conditional_severity_rps_score,,,1000,0,400
+Sea-Undistort,BAGEL,P2_physical_rubric,severity_detection_coverage,0.0,0.0,1000,1000,400
+Sea-Undistort,BAGEL,P3_decomposed_checklist,presence_balanced_accuracy,0.4967454642960209,0.5,1000,1000,400
+Sea-Undistort,BAGEL,P3_decomposed_checklist,joint_rps_score,0.5789416666666667,0.613113888888889,1000,1000,400
+Sea-Undistort,BAGEL,P3_decomposed_checklist,conditional_severity_rps_score,,,1000,0,400
+Sea-Undistort,BAGEL,P3_decomposed_checklist,severity_detection_coverage,0.0,0.0,1000,1000,400
+Sea-Undistort,InternVL-U 4B,P0_direct_baseline,presence_balanced_accuracy,0.49276375578587417,0.541026535675315,1000,1000,400
+Sea-Undistort,InternVL-U 4B,P0_direct_baseline,joint_rps_score,0.5849958333333333,0.6167777777777778,1000,1000,400
+Sea-Undistort,InternVL-U 4B,P0_direct_baseline,conditional_severity_rps_score,0.5281955221121766,0.6029593622470365,1000,1000,400
+Sea-Undistort,InternVL-U 4B,P0_direct_baseline,severity_detection_coverage,0.23290341296379857,0.29711797018554104,1000,1000,400
+Sea-Undistort,InternVL-U 4B,P1_expert_role,presence_balanced_accuracy,0.4598714486270199,0.5026191225751847,1000,1000,400
+Sea-Undistort,InternVL-U 4B,P1_expert_role,joint_rps_score,0.5794972222222222,0.6122305555555555,1000,1000,400
+Sea-Undistort,InternVL-U 4B,P1_expert_role,conditional_severity_rps_score,0.4778219820991921,0.6055680239434796,1000,1000,400
+Sea-Undistort,InternVL-U 4B,P1_expert_role,severity_detection_coverage,0.11169483291761345,0.16049758365285582,1000,1000,400
+Sea-Undistort,InternVL-U 4B,P2_physical_rubric,presence_balanced_accuracy,0.4915274506044534,0.5006454104877408,1000,1000,400
+Sea-Undistort,InternVL-U 4B,P2_physical_rubric,joint_rps_score,0.5807180555555556,0.6148347222222222,1000,1000,400
+Sea-Undistort,InternVL-U 4B,P2_physical_rubric,conditional_severity_rps_score,0.6666666666666667,0.6666666666666667,1000,632,400
+Sea-Undistort,InternVL-U 4B,P2_physical_rubric,severity_detection_coverage,0.0,0.003623628113127902,1000,1000,400
+Sea-Undistort,InternVL-U 4B,P3_decomposed_checklist,presence_balanced_accuracy,0.5097467327872419,0.5521635969024277,1000,1000,400
+Sea-Undistort,InternVL-U 4B,P3_decomposed_checklist,joint_rps_score,0.5594986111111111,0.5869458333333334,1000,1000,400
+Sea-Undistort,InternVL-U 4B,P3_decomposed_checklist,conditional_severity_rps_score,0.45310702210200826,0.5311842621919759,1000,1000,400
+Sea-Undistort,InternVL-U 4B,P3_decomposed_checklist,severity_detection_coverage,0.41030668301873596,0.4605593213170936,1000,1000,400
+Sea-Undistort,MammothModa2,P0_direct_baseline,presence_balanced_accuracy,0.5312999807833723,0.5630927139570935,1000,1000,400
+Sea-Undistort,MammothModa2,P0_direct_baseline,joint_rps_score,0.6491666666666667,0.6695583333333334,1000,1000,400
+Sea-Undistort,MammothModa2,P0_direct_baseline,conditional_severity_rps_score,0.6483676863359753,0.7260661588130416,1000,1000,400
+Sea-Undistort,MammothModa2,P0_direct_baseline,severity_detection_coverage,0.6197169879016037,0.6548475575480937,1000,1000,400
+Sea-Undistort,MammothModa2,P1_expert_role,presence_balanced_accuracy,0.5337428336220877,0.5740708134049396,1000,1000,400
+Sea-Undistort,MammothModa2,P1_expert_role,joint_rps_score,0.651161111111111,0.6735013888888889,1000,1000,400
+Sea-Undistort,MammothModa2,P1_expert_role,conditional_severity_rps_score,0.5538158573294165,0.6302285098461452,1000,1000,400
+Sea-Undistort,MammothModa2,P1_expert_role,severity_detection_coverage,0.6637337322871635,0.69903908983219,1000,1000,400
+Sea-Undistort,MammothModa2,P2_physical_rubric,presence_balanced_accuracy,0.4977445674333167,0.5501101545136389,1000,1000,400
+Sea-Undistort,MammothModa2,P2_physical_rubric,joint_rps_score,0.6569430555555555,0.6864472222222222,1000,1000,400
+Sea-Undistort,MammothModa2,P2_physical_rubric,conditional_severity_rps_score,0.5387252006192305,0.6018482616584786,1000,1000,400
+Sea-Undistort,MammothModa2,P2_physical_rubric,severity_detection_coverage,0.5191509120763708,0.5563432492233265,1000,1000,400
+Sea-Undistort,MammothModa2,P3_decomposed_checklist,presence_balanced_accuracy,0.49719540164065473,0.529653127664857,1000,1000,400
+Sea-Undistort,MammothModa2,P3_decomposed_checklist,joint_rps_score,0.6105,0.6353986111111111,1000,1000,400
+Sea-Undistort,MammothModa2,P3_decomposed_checklist,conditional_severity_rps_score,0.4022741164202121,0.628553825453663,1000,1000,400
+Sea-Undistort,MammothModa2,P3_decomposed_checklist,severity_detection_coverage,0.5151227294068736,0.5391934932886624,1000,1000,400
+Sea-Undistort,S1-Omni-Image 54B,P0_direct_baseline,presence_balanced_accuracy,0.4802308591296855,0.5394018777185648,1000,1000,400
+Sea-Undistort,S1-Omni-Image 54B,P0_direct_baseline,joint_rps_score,0.5907763888888888,0.6230611111111112,1000,1000,400
+Sea-Undistort,S1-Omni-Image 54B,P0_direct_baseline,conditional_severity_rps_score,0.5652249791899645,0.6401852826573705,1000,1000,400
+Sea-Undistort,S1-Omni-Image 54B,P0_direct_baseline,severity_detection_coverage,0.28738286379465044,0.35655836026008764,1000,1000,400
+Sea-Undistort,S1-Omni-Image 54B,P1_expert_role,presence_balanced_accuracy,0.5238706161368302,0.5787878676005684,1000,1000,400
+Sea-Undistort,S1-Omni-Image 54B,P1_expert_role,joint_rps_score,0.5919958333333333,0.620951388888889,1000,1000,400
+Sea-Undistort,S1-Omni-Image 54B,P1_expert_role,conditional_severity_rps_score,0.5179481313497158,0.5744471269099818,1000,1000,400
+Sea-Undistort,S1-Omni-Image 54B,P1_expert_role,severity_detection_coverage,0.4897780741280026,0.5471104403208844,1000,1000,400
+Sea-Undistort,S1-Omni-Image 54B,P2_physical_rubric,presence_balanced_accuracy,0.5008339474655841,0.5326250107253874,1000,1000,400
+Sea-Undistort,S1-Omni-Image 54B,P2_physical_rubric,joint_rps_score,0.539775,0.5785555555555555,1000,1000,400
+Sea-Undistort,S1-Omni-Image 54B,P2_physical_rubric,conditional_severity_rps_score,0.5525182339399175,0.7185802980982502,1000,1000,400
+Sea-Undistort,S1-Omni-Image 54B,P2_physical_rubric,severity_detection_coverage,0.08056338912805502,0.12463024578639334,1000,1000,400
+Sea-Undistort,S1-Omni-Image 54B,P3_decomposed_checklist,presence_balanced_accuracy,0.492801752843547,0.5371130718230219,1000,1000,400
+Sea-Undistort,S1-Omni-Image 54B,P3_decomposed_checklist,joint_rps_score,0.5697152777777778,0.6023375000000001,1000,1000,400
+Sea-Undistort,S1-Omni-Image 54B,P3_decomposed_checklist,conditional_severity_rps_score,0.41963439345118425,0.5883203168740588,1000,1000,400
+Sea-Undistort,S1-Omni-Image 54B,P3_decomposed_checklist,severity_detection_coverage,0.25803986317567496,0.31148493144851835,1000,1000,400
+Sea-Undistort,SenseNova-U1 8B,P0_direct_baseline,presence_balanced_accuracy,0.5208886593223053,0.5513275631024103,1000,1000,400
+Sea-Undistort,SenseNova-U1 8B,P0_direct_baseline,joint_rps_score,0.6053861111111112,0.6330569444444445,1000,1000,400
+Sea-Undistort,SenseNova-U1 8B,P0_direct_baseline,conditional_severity_rps_score,0.5057068228875011,0.5515959531287373,1000,1000,400
+Sea-Undistort,SenseNova-U1 8B,P0_direct_baseline,severity_detection_coverage,0.7647140517504093,0.8036135510745056,1000,1000,400
+Sea-Undistort,SenseNova-U1 8B,P1_expert_role,presence_balanced_accuracy,0.5271591635339457,0.557373620025422,1000,1000,400
+Sea-Undistort,SenseNova-U1 8B,P1_expert_role,joint_rps_score,0.5947194444444444,0.6211208333333332,1000,1000,400
+Sea-Undistort,SenseNova-U1 8B,P1_expert_role,conditional_severity_rps_score,0.548338430508586,0.5957901027566144,1000,1000,400
+Sea-Undistort,SenseNova-U1 8B,P1_expert_role,severity_detection_coverage,0.7662570911331641,0.8067586798406071,1000,1000,400
+Sea-Undistort,SenseNova-U1 8B,P2_physical_rubric,presence_balanced_accuracy,0.48144720143123915,0.5203986200142454,1000,1000,400
+Sea-Undistort,SenseNova-U1 8B,P2_physical_rubric,joint_rps_score,0.57005,0.6095013888888888,1000,1000,400
+Sea-Undistort,SenseNova-U1 8B,P2_physical_rubric,conditional_severity_rps_score,0.5535325997036443,0.6938917939589457,1000,1000,400
+Sea-Undistort,SenseNova-U1 8B,P2_physical_rubric,severity_detection_coverage,0.11027210524783476,0.1517919377662292,1000,1000,400
+Sea-Undistort,SenseNova-U1 8B,P3_decomposed_checklist,presence_balanced_accuracy,0.48932762016807496,0.5264273618145666,1000,1000,400
+Sea-Undistort,SenseNova-U1 8B,P3_decomposed_checklist,joint_rps_score,0.5077208333333333,0.5445555555555555,1000,1000,400
+Sea-Undistort,SenseNova-U1 8B,P3_decomposed_checklist,conditional_severity_rps_score,0.5741400141226941,0.6975819913758148,1000,1000,400
+Sea-Undistort,SenseNova-U1 8B,P3_decomposed_checklist,severity_detection_coverage,0.3621210038446547,0.40693546977227923,1000,1000,400

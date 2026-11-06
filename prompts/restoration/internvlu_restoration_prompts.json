@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "prompt_set": "internvlu_shallow_water_restoration_v1",
+  "description": "Four priority-guided prompts for controlled restoration of UAV shallow-water images with InternVL-U.",
+  "template_variables": [
+    "{{IMAGE_ID}}",
+    "{{DIAGNOSIS_JSON}}",
+    "{{PRIORITY_PLAN_JSON}}",
+    "{{ORDERED_ACTIONS}}"
+  ],
+  "common_constraints": [
+    "Preserve the original camera viewpoint, crop, image dimensions, seabed geometry, objects, vegetation, coral, rocks, and sand structures.",
+    "Correct only water-induced distortions supported by the supplied diagnosis.",
+    "Do not add, remove, relocate, or redesign scene content.",
+    "Do not invent detail in fully saturated or occluded regions.",
+    "Avoid generic beautification, dramatic recoloring, excessive contrast, over-sharpening, and over-smoothing.",
+    "Produce one natural-looking restored image with no text, annotations, borders, or split-screen comparison."
+  ],
+  "prompts": [
+    {
+      "prompt_id": "R0_priority_direct",
+      "idea": "Direct baseline that states the score-derived correction order and preservation constraints without an expert role or explicit reasoning stage.",
+      "generation_mode": "image",
+      "system": "You edit UAV shallow-water images. Follow the supplied distortion diagnosis and correction order exactly, applying only the minimum restoration needed.",
+      "user_template": "Restore image {{IMAGE_ID}} into a plausible undistorted view of the same scene. Apply the following corrections from highest to lowest priority:\n{{ORDERED_ACTIONS}}\n\nInternVL-U assessment:\n{{DIAGNOSIS_JSON}}\n\nComputed priority plan:\n{{PRIORITY_PLAN_JSON}}\n\nPreserve the original viewpoint, crop, dimensions, scene geometry, seabed structures, rocks, coral, vegetation, sand texture, and object boundaries. Correct only diagnosed water-induced artifacts. Do not invent hidden detail, add or remove objects, apply generic beautification, over-sharpen, over-smooth, or produce text and annotations. Return only one natural restored image."
+    },
+    {
+      "prompt_id": "R1_expert_optics",
+      "idea": "Expert-role prompting grounded in shallow-water optics and physically conservative, distortion-specific corrections.",
+      "generation_mode": "image",
+      "system": "You are a senior underwater-optics scientist and remote-sensing image-restoration engineer. Produce physically conservative corrections suitable for scientific UAV imagery.",
+      "user_template": "Create a scientifically plausible undistorted version of UAV image {{IMAGE_ID}}. Use the assessment and priority plan below as fixed evidence, correcting higher-scoring distortions first.\n\nAssessment:\n{{DIAGNOSIS_JSON}}\n\nPriority plan:\n{{PRIORITY_PLAN_JSON}}\n\nRequired ordered operations:\n{{ORDERED_ACTIONS}}\n\nTreat each artifact according to its physical cause: suppress sun-glint saturation without fabricating occluded seabed; restore refraction-deformed edges toward locally continuous geometry; flatten caustic illumination while retaining albedo texture; reduce turbidity veil while keeping natural depth-dependent contrast; and correct light-absorption color imbalance only after stronger artifacts. Preserve radiometric realism, camera geometry, spatial layout, all real scene content, and the source dimensions. Do not hallucinate detail or apply a stylized enhancement. Output one restored image only."
+    },
+    {
+      "prompt_id": "R2_reasoning_guided",
+      "idea": "InternVL-U native text+image mode: reason from the diagnosis and P*S*C ordering before executing the edit.",
+      "generation_mode": "text_image",
+      "system": "You are a shallow-water restoration specialist. First formulate a concise restoration plan from the supplied evidence, then generate the restored image that follows it.",
+      "user_template": "Reason through restoration of UAV image {{IMAGE_ID}} before editing it. Verify how each diagnosed artifact should be corrected, follow the computed order, and choose conservative correction strengths consistent with severity and confidence. Then generate the final undistorted image.\n\nAssessment:\n{{DIAGNOSIS_JSON}}\n\nComputed priority plan:\n{{PRIORITY_PLAN_JSON}}\n\nOrdered operations:\n{{ORDERED_ACTIONS}}\n\nDuring planning, explicitly protect real seabed content and distinguish correction from invention. In the generated result, preserve the original viewpoint, crop, dimensions, geometry, objects, vegetation, coral, rocks, sand structures, and boundaries. Correct only diagnosed water artifacts; do not hallucinate occluded detail, add or remove content, over-sharpen, over-smooth, stylize, annotate, or create a comparison layout."
+    },
+    {
+      "prompt_id": "R3_conservative_constraints",
+      "idea": "Minimal-change counterfactual prompting: asks for the closest image consistent with the same scene viewed without the diagnosed water distortions.",
+      "generation_mode": "image",
+      "system": "You are a forensic image-restoration editor. The source image is evidence: change as few pixels and structures as possible while removing only supported water distortions.",
+      "user_template": "Generate the closest possible counterfactual of image {{IMAGE_ID}} showing the identical scene at the identical moment and viewpoint, but without the diagnosed water-induced distortions.\n\nDiagnosis:\n{{DIAGNOSIS_JSON}}\n\nPriority order:\n{{PRIORITY_PLAN_JSON}}\n\nApply only these ordered operations:\n{{ORDERED_ACTIONS}}\n\nUse a strict minimal-change policy. Unaffected regions must remain visually unchanged. Preserve fine boundaries, natural texture, object count and positions, seabed topology, shadows that belong to real objects, source crop, and dimensions. Never reconstruct unsupported detail in saturated or invisible areas. Reject changes that resemble generic color grading, denoising, artistic enhancement, synthetic texture, sharpening halos, or smoothing. Output exactly one clean restored image with no labels or panels."
+    }
+  ]
+}

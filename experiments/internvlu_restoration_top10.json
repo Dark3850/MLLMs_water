@@ -1,0 +1,875 @@
+{
+  "schema_version": 1,
+  "selection_name": "internvlu_restoration_top10",
+  "source_results": "results/json/internvlu_4b_dev100_wandb_offline_v2.jsonl",
+  "source_gt_comparisons": "results/evaluation/internvlu_4b_dev100_wandb_offline_v2_gt_comparisons.csv",
+  "assessment_model": "models/InternVL-U/checkpoints/InternVL-U",
+  "assessment_prompt_id": "P3_decomposed_checklist",
+  "assessment_repeat_index": 1,
+  "selection_rule": [
+    "Require at least one active ground-truth distortion unless --allow-clean is set.",
+    "Require at least one positive P*S*C correction score unless --allow-empty-plan is set.",
+    "Rank by exact severity matches descending.",
+    "Break ties by within-one matches descending, severity MAE ascending, maximum correction score descending, total correction score descending, then image_id.",
+    "Ground truth is used only for image selection and is not inserted into restoration prompts."
+  ],
+  "priority_scoring": {
+    "formula": "correction_score = base_priority * severity_score * confidence",
+    "base_priority": {
+      "sun_glint": 5,
+      "refraction": 4,
+      "caustics": 3,
+      "turbidity": 3,
+      "light_absorption": 2
+    },
+    "severity_score": {
+      "none": 0,
+      "low": 1,
+      "medium": 2,
+      "high": 3
+    }
+  },
+  "candidate_count": 61,
+  "selected_count": 10,
+  "images": [
+    {
+      "image_id": "0032_s",
+      "image_path": "data/merged/images/0032_s.png",
+      "assessment_prompt_id": "P3_decomposed_checklist",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 4,
+        "exact_accuracy": 0.8,
+        "within_one_matches": 4,
+        "within_one_accuracy": 0.8,
+        "severity_mae": 0.4,
+        "gt_active_distortions": 2
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "none",
+        "refraction": "none",
+        "caustics": "none",
+        "turbidity": "low",
+        "light_absorption": "high"
+      },
+      "diagnosis": {
+        "image_id": "0032_s",
+        "distortions": {
+          "caustics": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No bright caustic networks visible."
+          },
+          "refraction": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No stable seabed edges or structures displaced by refraction."
+          },
+          "sun_glint": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No saturated mirror-like sun-glint regions."
+          },
+          "turbidity": {
+            "severity": "high",
+            "confidence": 0.9,
+            "evidence": "Widespread darkening and loss of warm spectral components indicate high turbidity."
+          },
+          "light_absorption": {
+            "severity": "high",
+            "confidence": 0.9,
+            "evidence": "Global darkening and color imbalance suggest light absorption by sediment."
+          }
+        },
+        "dominant_distortion": "turbidity|light_absorption",
+        "overall_restoration_need": "high"
+      },
+      "correction_scores": {
+        "sun_glint": 0.0,
+        "refraction": 0.0,
+        "caustics": 0.0,
+        "turbidity": 8.1,
+        "light_absorption": 5.4
+      },
+      "correction_plan": [
+        {
+          "distortion": "turbidity",
+          "severity": "high",
+          "confidence": 0.9,
+          "base_priority": 3,
+          "severity_score": 3,
+          "correction_score": 8.1,
+          "rank": 1
+        },
+        {
+          "distortion": "light_absorption",
+          "severity": "high",
+          "confidence": 0.9,
+          "base_priority": 2,
+          "severity_score": 3,
+          "correction_score": 5.4,
+          "rank": 2
+        }
+      ],
+      "max_correction_score": 8.1,
+      "total_correction_score": 13.5,
+      "selection_rank": 1
+    },
+    {
+      "image_id": "0303_s",
+      "image_path": "data/merged/images/0303_s.png",
+      "assessment_prompt_id": "P3_decomposed_checklist",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 4,
+        "exact_accuracy": 0.8,
+        "within_one_matches": 4,
+        "within_one_accuracy": 0.8,
+        "severity_mae": 0.6,
+        "gt_active_distortions": 3
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "none",
+        "refraction": "high",
+        "caustics": "none",
+        "turbidity": "medium",
+        "light_absorption": "low"
+      },
+      "diagnosis": {
+        "image_id": "0303_s",
+        "distortions": {
+          "caustics": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no bright caustic networks visible"
+          },
+          "refraction": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no stable seabed edges or structures displaced by refraction"
+          },
+          "sun_glint": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no saturated mirror-like sun-glint regions"
+          },
+          "turbidity": {
+            "severity": "medium",
+            "confidence": 0.5,
+            "evidence": "visible haze and reduced contrast in seabed areas"
+          },
+          "light_absorption": {
+            "severity": "low",
+            "confidence": 0.3,
+            "evidence": "gradual darkening in deeper water regions"
+          }
+        },
+        "dominant_distortion": "turbidity",
+        "overall_restoration_need": "medium"
+      },
+      "correction_scores": {
+        "sun_glint": 0.0,
+        "refraction": 0.0,
+        "caustics": 0.0,
+        "turbidity": 3.0,
+        "light_absorption": 0.6
+      },
+      "correction_plan": [
+        {
+          "distortion": "turbidity",
+          "severity": "medium",
+          "confidence": 0.5,
+          "base_priority": 3,
+          "severity_score": 2,
+          "correction_score": 3.0,
+          "rank": 1
+        },
+        {
+          "distortion": "light_absorption",
+          "severity": "low",
+          "confidence": 0.3,
+          "base_priority": 2,
+          "severity_score": 1,
+          "correction_score": 0.6,
+          "rank": 2
+        }
+      ],
+      "max_correction_score": 3.0,
+      "total_correction_score": 3.6,
+      "selection_rank": 2
+    },
+    {
+      "image_id": "0049_s",
+      "image_path": "data/merged/images/0049_s.png",
+      "assessment_prompt_id": "P3_decomposed_checklist",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 3,
+        "exact_accuracy": 0.6,
+        "within_one_matches": 4,
+        "within_one_accuracy": 0.8,
+        "severity_mae": 0.6,
+        "gt_active_distortions": 2
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "none",
+        "refraction": "none",
+        "caustics": "none",
+        "turbidity": "low",
+        "light_absorption": "low"
+      },
+      "diagnosis": {
+        "image_id": "0049_s",
+        "distortions": {
+          "caustics": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No bright caustic networks visible."
+          },
+          "refraction": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No stable seabed edges or structures displaced by refraction."
+          },
+          "sun_glint": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No saturated mirror-like sun-glint regions."
+          },
+          "turbidity": {
+            "severity": "high",
+            "confidence": 0.9,
+            "evidence": "High density of dark, murky areas with low local contrast, indicating significant turbidity."
+          },
+          "light_absorption": {
+            "severity": "medium",
+            "confidence": 0.7,
+            "evidence": "Broad darkening and attenuation across the image, suggesting light absorption by sediment."
+          }
+        },
+        "dominant_distortion": "turbidity",
+        "overall_restoration_need": "high"
+      },
+      "correction_scores": {
+        "sun_glint": 0.0,
+        "refraction": 0.0,
+        "caustics": 0.0,
+        "turbidity": 8.1,
+        "light_absorption": 2.8
+      },
+      "correction_plan": [
+        {
+          "distortion": "turbidity",
+          "severity": "high",
+          "confidence": 0.9,
+          "base_priority": 3,
+          "severity_score": 3,
+          "correction_score": 8.1,
+          "rank": 1
+        },
+        {
+          "distortion": "light_absorption",
+          "severity": "medium",
+          "confidence": 0.7,
+          "base_priority": 2,
+          "severity_score": 2,
+          "correction_score": 2.8,
+          "rank": 2
+        }
+      ],
+      "max_correction_score": 8.1,
+      "total_correction_score": 10.9,
+      "selection_rank": 3
+    },
+    {
+      "image_id": "0300_s",
+      "image_path": "data/merged/images/0300_s.png",
+      "assessment_prompt_id": "P3_decomposed_checklist",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 3,
+        "exact_accuracy": 0.6,
+        "within_one_matches": 4,
+        "within_one_accuracy": 0.8,
+        "severity_mae": 0.8,
+        "gt_active_distortions": 3
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "none",
+        "refraction": "high",
+        "caustics": "none",
+        "turbidity": "medium",
+        "light_absorption": "medium"
+      },
+      "diagnosis": {
+        "image_id": "0300_s",
+        "distortions": {
+          "caustics": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No bright caustic networks visible."
+          },
+          "refraction": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No stable seabed edges or structures displaced by refraction."
+          },
+          "sun_glint": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No saturated mirror-like sun-glint regions."
+          },
+          "turbidity": {
+            "severity": "high",
+            "confidence": 0.9,
+            "evidence": "Widespread greenish-blue haze and low local contrast indicate high turbidity."
+          },
+          "light_absorption": {
+            "severity": "medium",
+            "confidence": 0.7,
+            "evidence": "Color imbalance and loss of warm spectral components suggest light absorption."
+          }
+        },
+        "dominant_distortion": "turbidity",
+        "overall_restoration_need": "high"
+      },
+      "correction_scores": {
+        "sun_glint": 0.0,
+        "refraction": 0.0,
+        "caustics": 0.0,
+        "turbidity": 8.1,
+        "light_absorption": 2.8
+      },
+      "correction_plan": [
+        {
+          "distortion": "turbidity",
+          "severity": "high",
+          "confidence": 0.9,
+          "base_priority": 3,
+          "severity_score": 3,
+          "correction_score": 8.1,
+          "rank": 1
+        },
+        {
+          "distortion": "light_absorption",
+          "severity": "medium",
+          "confidence": 0.7,
+          "base_priority": 2,
+          "severity_score": 2,
+          "correction_score": 2.8,
+          "rank": 2
+        }
+      ],
+      "max_correction_score": 8.1,
+      "total_correction_score": 10.9,
+      "selection_rank": 4
+    },
+    {
+      "image_id": "0000_s",
+      "image_path": "data/merged/images/0000_s.png",
+      "assessment_prompt_id": "P3_decomposed_checklist",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 3,
+        "exact_accuracy": 0.6,
+        "within_one_matches": 4,
+        "within_one_accuracy": 0.8,
+        "severity_mae": 0.8,
+        "gt_active_distortions": 3
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "high",
+        "refraction": "none",
+        "caustics": "none",
+        "turbidity": "medium",
+        "light_absorption": "medium"
+      },
+      "diagnosis": {
+        "image_id": "0000_s",
+        "distortions": {
+          "caustics": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no visible bright caustic networks"
+          },
+          "refraction": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no visible seabed edges or structures displaced by refraction"
+          },
+          "sun_glint": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no visible saturated mirror-like sun-glint regions"
+          },
+          "turbidity": {
+            "severity": "medium",
+            "confidence": 0.8,
+            "evidence": "visible grainy texture and reduced contrast in the water"
+          },
+          "light_absorption": {
+            "severity": "low",
+            "confidence": 0.6,
+            "evidence": "slight darkening in deeper areas of the water"
+          }
+        },
+        "dominant_distortion": "turbidity",
+        "overall_restoration_need": "medium"
+      },
+      "correction_scores": {
+        "sun_glint": 0.0,
+        "refraction": 0.0,
+        "caustics": 0.0,
+        "turbidity": 4.8,
+        "light_absorption": 1.2
+      },
+      "correction_plan": [
+        {
+          "distortion": "turbidity",
+          "severity": "medium",
+          "confidence": 0.8,
+          "base_priority": 3,
+          "severity_score": 2,
+          "correction_score": 4.8,
+          "rank": 1
+        },
+        {
+          "distortion": "light_absorption",
+          "severity": "low",
+          "confidence": 0.6,
+          "base_priority": 2,
+          "severity_score": 1,
+          "correction_score": 1.2,
+          "rank": 2
+        }
+      ],
+      "max_correction_score": 4.8,
+      "total_correction_score": 6.0,
+      "selection_rank": 5
+    },
+    {
+      "image_id": "0234_s",
+      "image_path": "data/merged/images/0234_s.png",
+      "assessment_prompt_id": "P3_decomposed_checklist",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 3,
+        "exact_accuracy": 0.6,
+        "within_one_matches": 3,
+        "within_one_accuracy": 0.6,
+        "severity_mae": 1.0,
+        "gt_active_distortions": 3
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "none",
+        "refraction": "high",
+        "caustics": "none",
+        "turbidity": "low",
+        "light_absorption": "medium"
+      },
+      "diagnosis": {
+        "image_id": "0234_s",
+        "distortions": {
+          "caustics": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No bright caustic networks visible."
+          },
+          "refraction": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No stable seabed edges or structures displaced by refraction."
+          },
+          "sun_glint": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No saturated mirror-like sun-glint regions."
+          },
+          "turbidity": {
+            "severity": "high",
+            "confidence": 0.9,
+            "evidence": "High turbidity with visible sediment particles and reduced seabed visibility."
+          },
+          "light_absorption": {
+            "severity": "medium",
+            "confidence": 0.7,
+            "evidence": "Light absorption causing color imbalance and loss of warm spectral components."
+          }
+        },
+        "dominant_distortion": "turbidity",
+        "overall_restoration_need": "high"
+      },
+      "correction_scores": {
+        "sun_glint": 0.0,
+        "refraction": 0.0,
+        "caustics": 0.0,
+        "turbidity": 8.1,
+        "light_absorption": 2.8
+      },
+      "correction_plan": [
+        {
+          "distortion": "turbidity",
+          "severity": "high",
+          "confidence": 0.9,
+          "base_priority": 3,
+          "severity_score": 3,
+          "correction_score": 8.1,
+          "rank": 1
+        },
+        {
+          "distortion": "light_absorption",
+          "severity": "medium",
+          "confidence": 0.7,
+          "base_priority": 2,
+          "severity_score": 2,
+          "correction_score": 2.8,
+          "rank": 2
+        }
+      ],
+      "max_correction_score": 8.1,
+      "total_correction_score": 10.9,
+      "selection_rank": 6
+    },
+    {
+      "image_id": "0337_s",
+      "image_path": "data/merged/images/0337_s.png",
+      "assessment_prompt_id": "P3_decomposed_checklist",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 3,
+        "exact_accuracy": 0.6,
+        "within_one_matches": 3,
+        "within_one_accuracy": 0.6,
+        "severity_mae": 1.0,
+        "gt_active_distortions": 4
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "medium",
+        "refraction": "high",
+        "caustics": "none",
+        "turbidity": "high",
+        "light_absorption": "medium"
+      },
+      "diagnosis": {
+        "image_id": "0337_s",
+        "distortions": {
+          "caustics": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No bright caustic networks visible."
+          },
+          "refraction": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No stable seabed edges or structures displaced by refraction."
+          },
+          "sun_glint": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No saturated mirror-like sun-glint regions."
+          },
+          "turbidity": {
+            "severity": "high",
+            "confidence": 0.9,
+            "evidence": "Widespread dark green water with low local contrast and reduced seabed visibility."
+          },
+          "light_absorption": {
+            "severity": "medium",
+            "confidence": 0.7,
+            "evidence": "Broad darkening and color imbalance due to water absorption."
+          }
+        },
+        "dominant_distortion": "turbidity",
+        "overall_restoration_need": "high"
+      },
+      "correction_scores": {
+        "sun_glint": 0.0,
+        "refraction": 0.0,
+        "caustics": 0.0,
+        "turbidity": 8.1,
+        "light_absorption": 2.8
+      },
+      "correction_plan": [
+        {
+          "distortion": "turbidity",
+          "severity": "high",
+          "confidence": 0.9,
+          "base_priority": 3,
+          "severity_score": 3,
+          "correction_score": 8.1,
+          "rank": 1
+        },
+        {
+          "distortion": "light_absorption",
+          "severity": "medium",
+          "confidence": 0.7,
+          "base_priority": 2,
+          "severity_score": 2,
+          "correction_score": 2.8,
+          "rank": 2
+        }
+      ],
+      "max_correction_score": 8.1,
+      "total_correction_score": 10.9,
+      "selection_rank": 7
+    },
+    {
+      "image_id": "0325_s",
+      "image_path": "data/merged/images/0325_s.png",
+      "assessment_prompt_id": "P3_decomposed_checklist",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 3,
+        "exact_accuracy": 0.6,
+        "within_one_matches": 3,
+        "within_one_accuracy": 0.6,
+        "severity_mae": 1.2,
+        "gt_active_distortions": 2
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "none",
+        "refraction": "high",
+        "caustics": "none",
+        "turbidity": "none",
+        "light_absorption": "medium"
+      },
+      "diagnosis": {
+        "image_id": "0325_s",
+        "distortions": {
+          "caustics": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No bright caustic networks visible."
+          },
+          "refraction": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No stable seabed edges or structures displaced by refraction."
+          },
+          "sun_glint": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No saturated mirror-like sun-glint regions."
+          },
+          "turbidity": {
+            "severity": "high",
+            "confidence": 0.9,
+            "evidence": "Widespread darkening and loss of warm spectral components indicate high turbidity."
+          },
+          "light_absorption": {
+            "severity": "medium",
+            "confidence": 0.7,
+            "evidence": "Reduced local contrast and visibility of seabed structures suggest light absorption."
+          }
+        },
+        "dominant_distortion": "turbidity",
+        "overall_restoration_need": "high"
+      },
+      "correction_scores": {
+        "sun_glint": 0.0,
+        "refraction": 0.0,
+        "caustics": 0.0,
+        "turbidity": 8.1,
+        "light_absorption": 2.8
+      },
+      "correction_plan": [
+        {
+          "distortion": "turbidity",
+          "severity": "high",
+          "confidence": 0.9,
+          "base_priority": 3,
+          "severity_score": 3,
+          "correction_score": 8.1,
+          "rank": 1
+        },
+        {
+          "distortion": "light_absorption",
+          "severity": "medium",
+          "confidence": 0.7,
+          "base_priority": 2,
+          "severity_score": 2,
+          "correction_score": 2.8,
+          "rank": 2
+        }
+      ],
+      "max_correction_score": 8.1,
+      "total_correction_score": 10.9,
+      "selection_rank": 8
+    },
+    {
+      "image_id": "0430_k",
+      "image_path": "data/merged/images/0430_k.png",
+      "assessment_prompt_id": "P3_decomposed_checklist",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 3,
+        "exact_accuracy": 0.6,
+        "within_one_matches": 3,
+        "within_one_accuracy": 0.6,
+        "severity_mae": 1.2,
+        "gt_active_distortions": 4
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "none",
+        "refraction": "high",
+        "caustics": "high",
+        "turbidity": "medium",
+        "light_absorption": "low"
+      },
+      "diagnosis": {
+        "image_id": "0430_k",
+        "distortions": {
+          "caustics": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No bright caustic networks visible."
+          },
+          "refraction": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No stable seabed edges or structures displaced by refraction."
+          },
+          "sun_glint": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "No saturated mirror-like sun-glint regions."
+          },
+          "turbidity": {
+            "severity": "medium",
+            "confidence": 0.8,
+            "evidence": "Visible haze and reduced contrast in the water, indicating turbidity."
+          },
+          "light_absorption": {
+            "severity": "low",
+            "confidence": 0.6,
+            "evidence": "Subtle darkening in the water, suggesting light absorption."
+          }
+        },
+        "dominant_distortion": "turbidity",
+        "overall_restoration_need": "medium"
+      },
+      "correction_scores": {
+        "sun_glint": 0.0,
+        "refraction": 0.0,
+        "caustics": 0.0,
+        "turbidity": 4.8,
+        "light_absorption": 1.2
+      },
+      "correction_plan": [
+        {
+          "distortion": "turbidity",
+          "severity": "medium",
+          "confidence": 0.8,
+          "base_priority": 3,
+          "severity_score": 2,
+          "correction_score": 4.8,
+          "rank": 1
+        },
+        {
+          "distortion": "light_absorption",
+          "severity": "low",
+          "confidence": 0.6,
+          "base_priority": 2,
+          "severity_score": 1,
+          "correction_score": 1.2,
+          "rank": 2
+        }
+      ],
+      "max_correction_score": 4.8,
+      "total_correction_score": 6.0,
+      "selection_rank": 9
+    },
+    {
+      "image_id": "0825_k",
+      "image_path": "data/merged/images/0825_k.png",
+      "assessment_prompt_id": "P3_decomposed_checklist",
+      "assessment_repeat_index": 1,
+      "assessment_metrics": {
+        "exact_matches": 2,
+        "exact_accuracy": 0.4,
+        "within_one_matches": 4,
+        "within_one_accuracy": 0.8,
+        "severity_mae": 0.8,
+        "gt_active_distortions": 4
+      },
+      "ground_truth_severities_selection_only": {
+        "sun_glint": "none",
+        "refraction": "high",
+        "caustics": "high",
+        "turbidity": "medium",
+        "light_absorption": "high"
+      },
+      "diagnosis": {
+        "image_id": "0825_k",
+        "distortions": {
+          "caustics": {
+            "severity": "high",
+            "confidence": 0.9,
+            "evidence": "dense, irregular dark patterns resembling underwater shadows or light refraction effects"
+          },
+          "refraction": {
+            "severity": "low",
+            "confidence": 0.0,
+            "evidence": "no visible seabed edges or structures displaced by water refraction"
+          },
+          "sun_glint": {
+            "severity": "none",
+            "confidence": 0.0,
+            "evidence": "no bright, reflective sun-glint regions"
+          },
+          "turbidity": {
+            "severity": "high",
+            "confidence": 0.9,
+            "evidence": "extensive dark, grainy areas indicating suspended particles or sediment"
+          },
+          "light_absorption": {
+            "severity": "medium",
+            "confidence": 0.7,
+            "evidence": "gradual darkening in the center of the image suggesting light absorption by water"
+          }
+        },
+        "dominant_distortion": "caustics|turbidity",
+        "overall_restoration_need": "high"
+      },
+      "correction_scores": {
+        "sun_glint": 0.0,
+        "refraction": 0.0,
+        "caustics": 8.1,
+        "turbidity": 8.1,
+        "light_absorption": 2.8
+      },
+      "correction_plan": [
+        {
+          "distortion": "caustics",
+          "severity": "high",
+          "confidence": 0.9,
+          "base_priority": 3,
+          "severity_score": 3,
+          "correction_score": 8.1,
+          "rank": 1
+        },
+        {
+          "distortion": "turbidity",
+          "severity": "high",
+          "confidence": 0.9,
+          "base_priority": 3,
+          "severity_score": 3,
+          "correction_score": 8.1,
+          "rank": 2
+        },
+        {
+          "distortion": "light_absorption",
+          "severity": "medium",
+          "confidence": 0.7,
+          "base_priority": 2,
+          "severity_score": 2,
+          "correction_score": 2.8,
+          "rank": 3
+        }
+      ],
+      "max_correction_score": 8.1,
+      "total_correction_score": 19.0,
+      "selection_rank": 10
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "prompt_id": "P0_direct_baseline_diagnosis",
+  "task": "distortion_diagnosis",
+  "temperature": 0,
+  "system": "You are an image analysis assistant. Return only valid JSON.",
+  "user": [
+    {
+      "type": "text",
+      "text": "Analyze this UAV shallow-water image. Identify whether the image contains caustics, refraction, sun glint, turbidity, light absorption, or no visible distortion. For each distortion, assign a severity level: none, low, medium, or high. Return only valid JSON using the provided schema."
+    },
+    {
+      "type": "image",
+      "image": "{{IMAGE_INPUT}}"
+    }
+  ],
+  "expected_output_schema": {
+    "image_id": "{{IMAGE_ID}}",
+    "distortions": {
+      "caustics": {
+        "present": true,
+        "severity": "none|low|medium|high",
+        "confidence": 0.0
+      },
+      "refraction": {
+        "present": true,
+        "severity": "none|low|medium|high",
+        "confidence": 0.0
+      },
+      "sun_glint": {
+        "present": true,
+        "severity": "none|low|medium|high",
+        "confidence": 0.0
+      },
+      "turbidity": {
+        "present": true,
+        "severity": "none|low|medium|high",
+        "confidence": 0.0
+      },
+      "light_absorption": {
+        "present": true,
+        "severity": "none|low|medium|high",
+        "confidence": 0.0
+      },
+      "none": {
+        "present": false,
+        "confidence": 0.0
+      }
+    },
+    "overall_quality": {
+      "restoration_needed": true,
+      "severity": "none|low|medium|high"
+    }
+  }
+}
